@@ -1,10 +1,10 @@
 # Implementation Plan
 
-- [ ] 1. Scaffold with `npx create-next-app@16.4.6` exactly as in Part 2 §2.3. Then add:
+- [x] 1. Scaffold with `npx create-next-app@16.4.6` exactly as in Part 2 §2.3. Then add:
      - `.npmrc` (`save-exact=true`, `engine-strict=true`), `.nvmrc` (`22`)
      - `engines`, and `packageManager: npm@10`
      - the `tsconfig.json` flags from Part 2 §2.5
-- [ ] 2. Install every pinned dependency in the order of Part 2 §2.3:
+- [x] 2. Install every pinned dependency in the order of Part 2 §2.3:
      - Vendor `xlsx-0.20.3.tgz` into `vendor/`.
      - Vendor the Noto Sans TTF and `OFL.txt`.
      - Write `scripts/copy-pdfjs.mjs` (postinstall) and add `public/pdfjs/` to `.gitignore`.

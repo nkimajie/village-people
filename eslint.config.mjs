@@ -2,6 +2,7 @@ import { defineConfig, globalIgnores } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
 import nextTs from "eslint-config-next/typescript";
 import tseslint from "typescript-eslint";
+import village from "./eslint/plugin.js";
 
 const SERVER_ONLY_PACKAGES = [
   "@ai-sdk/*",
@@ -39,6 +40,12 @@ export default defineConfig([
     rules: {
       "no-restricted-imports": ["error", { patterns: SERVER_ONLY_PACKAGES }],
     },
+  },
+  {
+    // User-facing text lives in messages/*.json. Tests and the design page may use literals.
+    files: ["src/**/*.tsx"],
+    plugins: { village },
+    rules: { "village/no-literal-jsx-text": "error" },
   },
   {
     files: ["**/*.{js,mjs,cjs}"],

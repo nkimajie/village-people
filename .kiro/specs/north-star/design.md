@@ -12,4 +12,8 @@
 
 ## Decisions made during build
 
-_(none yet)_
+- create-next-app 16.4.6 generated a Tailwind setup through `@tailwindcss/turbopack` plus `cacheComponents` and `partialPrefetching`. BUILD.md Part 2 §2.1 pins `@tailwindcss/postcss`, and neither flag is in the architecture, so `next.config.ts` drops all three and `postcss.config.mjs` wires Tailwind.
+- vitest 5.1.2 needs `@types/node` ^22 or >=24 and the template shipped ^20, so `@types/node` is pinned to 22.20.7 (matches Node 22 LTS).
+- The scaffold ran in a temp directory and was copied into the repo, because create-next-app refuses to write into a non-empty directory.
+- `package.json` has `"type": "module"` so the Vite and ESLint configs load as ESM.
+- The `no-literal-jsx-text` rule (i18n task 6) was built during north-star task 4 because the ESLint config references it. i18n task 6 adds its remaining coverage.
