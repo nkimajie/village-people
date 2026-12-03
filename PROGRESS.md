@@ -1,10 +1,10 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-03T05:25:25Z
+Last updated: 2026-12-03T13:03:24Z
 
 ## Current position
-Spec: north-star · Task: 9 · Status: TODO (task 10 next; task 14 BLOCKED)
+Spec: north-star · Task: 10 · Status: DOING (task 10 next; task 14 BLOCKED)
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
@@ -36,6 +36,7 @@ Spec: north-star · Task: 9 · Status: TODO (task 10 next; task 14 BLOCKED)
 | north-star#11 | DONE | a84ad94 | secret-scan.mjs, pre-commit-audit.mjs (+git hooks), .env.example; BUILD.md exempt from content scan (quotes a fake key) |
 | north-star#12 | DONE | 5f9dd46 | ci.yml (verify, e2e, lighthouse, build-without-secrets), health.yml, lighthouserc.json, check-bundle.mjs; baseline / first-load 131.4 KB gz of 170 |
 | north-star#13 | DONE | e407660 | kiro-stats.mjs with --check; README skeleton with real sections only |
+| north-star#9 | DONE | cca3b5c | layout shell, 4 fonts (Inter+Grenze preloaded), 404/error, manifest, icons via playwright |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |
