@@ -1,15 +1,15 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-03T04:40:46Z
+Last updated: 2026-12-03T04:42:39Z
 
 ## Current position
-Spec: north-star · Task: 3 · Status: DOING
+Spec: north-star · Task: 5 · Status: DOING
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
-| 1 | north-star | 2/14 | DOING |
+| 1 | north-star | 4/14 | DOING |
 | 2 | i18n | 0/9 | TODO |
 | 3 | ingestion | 0/25 | TODO |
 | 4 | spirits-fx | 0/16 | TODO |
@@ -26,6 +26,8 @@ Spec: north-star · Task: 3 · Status: DOING
 |---|---|---|---|
 | north-star#1 | DONE | 92c9141 | scaffolded with create-next-app@16.4.6 in /tmp then copied; tailwind via @tailwindcss/postcss |
 | north-star#2 | DONE | 92c9141 | all pins installed; @types/node 22.20.7 added for vitest peer; xlsx vendored |
+| north-star#3 | DONE | a53fd9a | check-stubs, check-copy, check-i18n, check-glyphs with failing-sample tests |
+| north-star#4 | DONE | a53fd9a | eslint flat config + no-literal-jsx-text, vitest projects, playwright 4 projects + smoke |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |

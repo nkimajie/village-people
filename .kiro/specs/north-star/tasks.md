@@ -9,7 +9,7 @@
      - Vendor the Noto Sans TTF and `OFL.txt`.
      - Write `scripts/copy-pdfjs.mjs` (postinstall) and add `public/pdfjs/` to `.gitignore`.
      - Record the exact versions of the "resolved at scaffold" packages in `tech.md`.
-- [ ] 3. Write the `package.json` scripts exactly as in Part 2 §2.4, plus these:
+- [x] 3. Write the `package.json` scripts exactly as in Part 2 §2.4, plus these:
      - `"check:copy": "node scripts/check-copy.mjs"`
      - `"check:bundle": "node scripts/check-bundle.mjs"`
      - `"kiro:stats": "node scripts/kiro-stats.mjs"`
@@ -21,7 +21,7 @@
      - `scripts/check-i18n.ts`, a first version over empty message files.
      - `scripts/check-glyphs.ts`.
      Each checker has a unit test that proves it fails on a bad sample.
-- [ ] 4. Configure ESLint (flat config, the custom rules from Part 2 §2.5, and `no-literal-jsx-text` from Part 1 §5.0.3). Then configure:
+- [x] 4. Configure ESLint (flat config, the custom rules from Part 2 §2.5, and `no-literal-jsx-text` from Part 1 §5.0.3). Then configure:
      - `vitest.config.ts` with the projects `unit-node`, `unit-dom` and `pbt`, the coverage thresholds, and the fetch guard in `tests/setup-node.ts` / `tests/setup-dom.ts`
      - `playwright.config.ts` with the 4 projects, and `playwright.smoke.config.ts` (base URL from `--url` / `SMOKE_URL`)
 - [ ] 5. Server foundation:
