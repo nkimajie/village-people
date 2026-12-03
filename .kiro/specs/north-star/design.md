@@ -19,3 +19,5 @@
 - The `no-literal-jsx-text` rule (i18n task 6) was built during north-star task 4 because the ESLint config references it. i18n task 6 adds its remaining coverage.
 - `scripts/hooks/secret-scan.mjs` skips content rules for `docs/BUILD.md` only, because the build document quotes one obviously fake key inside a test description and must stay unchanged.
 - Kiro hook payload shape for `--stdin` is unverified; the extractor reads `path`, `file`, `content`, `text`, `newStr` and `new_str` at any depth and exits 0 on anything else, as BUILD.md specifies. The PostToolUse `--changed` entry is the backstop.
+- `check-bundle.mjs` counts the gzipped scripts that the prerendered HTML loads and ignores `noModule` polyfills, which modern browsers never fetch. The empty shell measures 131.4 KB of the 170 KB first-load budget, so later specs have about 38 KB for fonts, i18n runtime and the shell.
+- `health.yml` reads the live URL from the repository variable `LIVE_URL` and the `HEALTH_TOKEN` secret, and does nothing until both exist.

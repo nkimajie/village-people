@@ -47,7 +47,7 @@
       - `.env.example` (exact content in §6.2)
       - `.gitignore`: `.env*` except `.env.example`, `/private-statements/`, `public/pdfjs/`, `.next`, `node_modules`, `test-results`, `playwright-report`, `.lighthouseci`. It must **not** ignore `.kiro`.
       - a git-native pre-commit hook: `.githooks/pre-commit` runs `node scripts/hooks/pre-commit-audit.mjs --staged`, set with `git config core.hooksPath .githooks` (a `prepare` script does this)
-- [ ] 12. CI workflows:
+- [x] 12. CI workflows:
       - `.github/workflows/ci.yml`
       - `.github/workflows/health.yml` (daily 06:17 UTC; opens a GitHub issue through `gh` when unhealthy)
       - `lighthouserc.json`
