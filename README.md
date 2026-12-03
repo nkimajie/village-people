@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Village People: Who Dey Chop My Money? 🏮
 
-## Getting Started
+**Your village people no be person. Na charges, apps and habits.**
 
-First, run the development server:
+Drop any bank statement (PDF, Excel, CSV or pasted SMS alerts) and the village wakes up. Every money leak becomes a spirit sized by what it costs you each month. Maigadi, a lantern-carrying watchman twin, helps you banish them. There is no bank login, and the raw file never leaves your device.
+
+Kiroween 2026 entry, Costume Contest category. The full build document is [docs/BUILD.md](docs/BUILD.md).
+
+## Status
+
+The project is being built spec by spec. [PROGRESS.md](PROGRESS.md) lists every task with its commit, and the sections below grow as features land.
+
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+nvm use 22 && npm ci && npm run dev   # works with zero env vars
+cp .env.example .env.local            # add a provider key for live AI
+npm run verify && npm run test:e2e
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+With no AI key the app still works: Maigadi answers with deterministic "Elders answers". With no Upstash credentials the server uses an in-memory rate limiter.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Architecture
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- One Next.js 16 app on Vercel. Route Handlers only: `/api/ai/*`, `/api/fx`, `/api/health`.
+- Statements are parsed on the device in a Web Worker and stored in IndexedDB (Dexie). There is no server database for user data.
+- Upstash Redis holds only rate-limit counters, AI spend counters and the FX cache.
+- Pinned stack and versions: [.kiro/steering/tech.md](.kiro/steering/tech.md).
 
-## Learn More
+## How we used Kiro
 
-To learn more about Next.js, take a look at the following resources:
+<!-- KIRO-STATS:START -->
+| Kiro feature | Count | Where |
+|---|---|---|
+| Specs | 11 (84 requirements, 135 EARS criteria, 10/144 tasks done) | `.kiro/specs/` |
+| Steering | 15 (7 always, 8 fileMatch) | `.kiro/steering/` |
+| Agent hooks | 14 (1 PostFileCreate, 1 PostFileDelete, 5 PostFileSave, 1 PostTaskExec, 1 PostToolUse, 2 PreToolUse, 1 SessionStart, 2 Stop) | `.kiro/hooks/` |
+| MCP servers | 4 (context7, chrome-devtools, fetch, village-oracle; village-oracle has 0 tools) | `.kiro/settings/mcp.json`, `mcp/village-oracle` |
+| Property-based test files | 0 | `tests/pbt/` |
+<!-- KIRO-STATS:END -->
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## What's next
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Accounts and encrypted cloud sync, opt-in and end-to-end encrypted
+- Curfew enforcement with an OS-level app blocker and bank card controls
+- Bank and open-banking APIs (Mono and Okra in Nigeria, PSD2 in the EU) as an extra input
+- More languages: Yoruba, Igbo, Hausa, French, Brazilian Portuguese. Each is one message file.
+- Community-verified fee rules per bank with automatic `lastVerified` refresh
 
-## Deploy on Vercel
+## Credits and licence
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Fonts under the SIL OFL 1.1: Grenze Gotisch, Fraunces, Inter, IBM Plex Mono and Noto Sans (specimens). Art and sound are generated in code. Frankfurter provides reference FX rates.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**MIT License.** See [LICENSE](LICENSE).
