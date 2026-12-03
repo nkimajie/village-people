@@ -41,7 +41,7 @@
      - `src/app/layout.tsx` with fonts (`src/app/fonts.ts`) and the dark lantern shell for a fast LCP
      - `error.tsx`, `not-found.tsx` (in-world copy keys)
      - `manifest.ts` and generated icons (`scripts/build-icons.ts` renders the lantern SVG to PNG at 192/512 and maskable)
-- [ ] 10. Service worker `public/sw.js` and its registration component, per Part 2 §3.1. Version injection happens at build. Add `tests/e2e/offline.spec.ts` with a skeleton assertion that the shell loads offline. It is extended in later specs, and is complete at this point.
+- [x] 10. Service worker `public/sw.js` and its registration component, per Part 2 §3.1. Version injection happens at build. Add `tests/e2e/offline.spec.ts` with a skeleton assertion that the shell loads offline. It is extended in later specs, and is complete at this point.
 - [x] 11. Repo hygiene:
       - `LICENSE` (MIT)
       - `.env.example` (exact content in §6.2)
