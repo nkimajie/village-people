@@ -30,7 +30,7 @@
      - `src/server/ratelimit.ts` (Upstash sliding window, in-memory fallback, IP hashed `sha256(ip+salt)` truncated to 16 hex)
      Tests cover missing env, the fallback limiter, and hashing.
 - [x] 6. `next.config.ts` security headers, plus `tests/e2e/headers.spec.ts` and `tests/e2e/pdfjs-assets.spec.ts`.
-- [ ] 7. Architecture tests:
+- [x] 7. Architecture tests:
      - `tests/arch/no-upload.test.ts`
      - `tests/arch/imports.test.ts`
      - `tests/arch/env.test.ts` (no `NEXT_PUBLIC_` name contains KEY/TOKEN/SECRET, and no `process.env` access outside `src/server/env.ts` and `next.config.ts`)

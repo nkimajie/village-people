@@ -41,6 +41,7 @@ const schema = z.object({
   FX_PROVIDER_BASE: text(DEFAULT_FX_BASE),
   PRIVACY_CONTROLLER: text("The Village People project maintainer"),
   PRIVACY_CONTACT: text("https://github.com/nkimajie/village-people/issues"),
+  VERCEL_GIT_COMMIT_SHA: text("dev"),
 });
 
 export type ServerEnv = Omit<z.infer<typeof schema>, "RATE_LIMIT_SALT"> & {
