@@ -36,7 +36,7 @@
      - `tests/arch/env.test.ts` (no `NEXT_PUBLIC_` name contains KEY/TOKEN/SECRET, and no `process.env` access outside `src/server/env.ts` and `next.config.ts`)
      - `tests/arch/no-float-money.test.ts`
      - `tests/arch/single-egress.test.ts`
-- [ ] 8. `/api/health` shallow mode (`{ ok, redis, version }`), with the `deep=1` bearer check implemented now. The provider checks are added in `ai-router`.
+- [x] 8. `/api/health` shallow mode (`{ ok, redis, version }`), with the `deep=1` bearer check implemented now. The provider checks are added in `ai-router`.
 - [ ] 9. Root layout shell:
      - `src/app/layout.tsx` with fonts (`src/app/fonts.ts`) and the dark lantern shell for a fast LCP
      - `error.tsx`, `not-found.tsx` (in-world copy keys)
