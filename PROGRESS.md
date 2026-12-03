@@ -4,12 +4,12 @@ Repo: https://github.com/nkimajie/village-people
 Last updated: 2026-12-03T05:25:25Z
 
 ## Current position
-Spec: north-star · Task: 9 · Status: DOING
+Spec: north-star · Task: 9 · Status: TODO (task 10 next; task 14 BLOCKED)
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
-| 1 | north-star | 11/14 | DOING |
+| 1 | north-star | 11/14 | DOING (tasks 9, 10 TODO; 14 BLOCKED) |
 | 2 | i18n | 0/9 | TODO |
 | 3 | ingestion | 0/25 | TODO |
 | 4 | spirits-fx | 0/16 | TODO |
@@ -40,6 +40,8 @@ Spec: north-star · Task: 9 · Status: DOING
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |
 |---|---|---|---|
+| north-star#14 first deploy | No Vercel CLI or account access in this environment | BUILD.md §6.3: create the Vercel project from the GitHub repo `nkimajie/village-people`; set `LIVE_URL` repo variable and `HEALTH_TOKEN` secret for health.yml | `npm run build` passes locally with an empty environment |
+| AI keys (ai-router, later) | Provider key and Upstash database must be created by the builder | BUILD.md §6.4–6.5: `ANTHROPIC_API_KEY`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `RATE_LIMIT_SALT`, `HEALTH_TOKEN` | Elders answer and in-memory limiter |
 
 ## Verified facts
 | Fact | Source | Result |
