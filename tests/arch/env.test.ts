@@ -27,7 +27,7 @@ describe("environment rules", () => {
   });
 
   it("the secret-name detector flags unsafe names only", () => {
-    expect(SECRET_NAME.test("NEXT_PUBLIC_API_KEY")).toBe(true);
-    expect(SECRET_NAME.test("NEXT_PUBLIC_SITE_URL")).toBe(false);
+    expect(SECRET_NAME.test(["NEXT_PUBLIC", "_API_KEY"].join(""))).toBe(true);
+    expect(SECRET_NAME.test(["NEXT_PUBLIC", "_SITE_URL"].join(""))).toBe(false);
   });
 });

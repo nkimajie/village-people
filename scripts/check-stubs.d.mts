@@ -8,3 +8,4 @@ export interface StubRule {
 }
 export function scanText(text: string, rules: StubRule[]): StubHit[];
 export function scanRepo(root: string): (StubHit & { file: string })[];
+export function scanFile(rel: string, text: string): (StubHit & { file: string })[];

@@ -51,6 +51,15 @@ export function scanText(text, rules) {
   return hits;
 }
 
+/** Scans one file given its repo-relative path and text, choosing the rule set by directory. */
+export function scanFile(rel, text) {
+  const top = rel.split("/")[0] ?? "";
+  if (SELF_ALLOWED.has(rel) || !EXT.test(rel)) return [];
+  if (PROD_DIRS.includes(top)) return scanText(text, PROD_RULES).map((h) => ({ file: rel, ...h }));
+  if (TEST_DIRS.includes(top)) return scanText(text, TEST_RULES).map((h) => ({ file: rel, ...h }));
+  return [];
+}
+
 export function scanRepo(root) {
   const hits = [];
   const run = (dirs, rules) => {
