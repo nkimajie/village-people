@@ -24,7 +24,7 @@
 - [x] 4. Configure ESLint (flat config, the custom rules from Part 2 §2.5, and `no-literal-jsx-text` from Part 1 §5.0.3). Then configure:
      - `vitest.config.ts` with the projects `unit-node`, `unit-dom` and `pbt`, the coverage thresholds, and the fetch guard in `tests/setup-node.ts` / `tests/setup-dom.ts`
      - `playwright.config.ts` with the 4 projects, and `playwright.smoke.config.ts` (base URL from `--url` / `SMOKE_URL`)
-- [ ] 5. Server foundation:
+- [x] 5. Server foundation:
      - `src/server/env.ts` (Zod schema for every var in §6.1)
      - `src/server/redis.ts`
      - `src/server/ratelimit.ts` (Upstash sliding window, in-memory fallback, IP hashed `sha256(ip+salt)` truncated to 16 hex)
