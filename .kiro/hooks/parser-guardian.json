@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "parser-guardian",
+      "description": "Runs parser suites and property tests when parser-related files change.",
+      "trigger": "PostFileSave",
+      "matcher": "^src/(ingest|specimen|dates|merchants)/|^src/money/parseAmount\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "A parser-related file changed. Run `npx vitest run --project unit-node tests/unit/ingest tests/unit/specimen` and `npx vitest run --project pbt tests/pbt/amount.property.test.ts tests/pbt/date.property.test.ts tests/pbt/csv.property.test.ts tests/pbt/pdfLines.property.test.ts tests/pbt/headerFooter.property.test.ts tests/pbt/reconcile.property.test.ts tests/pbt/dedupe.property.test.ts tests/pbt/fingerprint.property.test.ts tests/pbt/specimenRoundtrip.property.test.ts tests/pbt/recipe.property.test.ts tests/pbt/sms.property.test.ts`. If anything fails, fix the source code (never the test or fixture truth). If a fast-check counterexample appears, add its seed to that file's regressions array. Then confirm `npm run demo:build -- --check` still passes. Report in one line which suites ran and their result."
+      },
+      "enabled": true
+    }
+  ]
+}

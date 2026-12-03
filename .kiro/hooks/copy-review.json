@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "copy-review",
+      "description": "Reviews translations against the guardrails and flags native-review strings.",
+      "trigger": "PostFileSave",
+      "matcher": "^messages/(pcm|pt-PT|_meta)\\.json$",
+      "action": {
+        "type": "agent",
+        "prompt": "A translation or review-metadata file changed. Run `npx tsx scripts/list-native-review.ts` and `npm run check:copy`. Make sure every Yoruba, Hausa or Igbo phrase, every Pidgin string and every pt-PT string added in this change is flagged `needsNativeReview: true` in `messages/_meta.json` with a short note on what to check (tone marks, spelling, regional variant). Re-read each changed string against `.kiro/steering/cultural-guardrails.md` (no religious words, no sacred traditions, no blaming people, no shaming) and fix any violation. Update the \"Native review\" count in PROGRESS.md."
+      },
+      "enabled": true
+    }
+  ]
+}

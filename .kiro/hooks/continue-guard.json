@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "continue-guard",
+      "description": "Stops the agent ending a turn while unchecked tasks remain.",
+      "trigger": "Stop",
+      "action": {
+        "type": "agent",
+        "prompt": "Do not stop yet. Open PROGRESS.md and every `.kiro/specs/*/tasks.md`.\n- If any task is unchecked and not BLOCKED, continue now with the first unchecked task of the earliest spec in the order north-star, i18n, ingestion, spirits-fx, privacy-guard, ai-router, village-ui, twin-agent-profile, calm-view-dashboard, tales-and-sharing, demo-and-submission, following docs/BUILD.md Part 4 §1.6.\n- If all tasks are checked but the final verification (Part 4 §1.10) or the definition of done (Part 4 §9) is not fully evidenced in PROGRESS.md, do those now.\n- Only if everything is done, or only BLOCKED items remain, may you end the turn. In that case your final message lists the live URL, the repo URL and each BLOCKED item with its exact required action."
+      },
+      "enabled": true
+    }
+  ]
+}

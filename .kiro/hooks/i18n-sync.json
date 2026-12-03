@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "i18n-sync",
+      "description": "Keeps pcm and pt-PT message files in sync with en.json.",
+      "trigger": "PostFileSave",
+      "matcher": "^messages/en\\.json$",
+      "action": {
+        "type": "agent",
+        "prompt": "`messages/en.json` changed. Compute the keys added, removed or changed versus the last commit (`git diff HEAD -- messages/en.json`). In the same change, update `messages/pcm.json` and `messages/pt-PT.json`:\n- add every new key, translated: Nigerian Pidgin following `.kiro/steering/i18n.md`; European Portuguese with \"tu\" and Portugal vocabulary\n- remove deleted keys\n- re-translate changed keys\n- keep every ICU `{slot}` name identical\n- never put digits in spirit lines\n- respect `.kiro/steering/cultural-guardrails.md`\n\nAdd every new Pidgin and pt-PT key to `messages/_meta.json` with `needsNativeReview: true`. Run `npm run check:i18n` and `npm run check:copy` until both pass."
+      },
+      "enabled": true
+    }
+  ]
+}

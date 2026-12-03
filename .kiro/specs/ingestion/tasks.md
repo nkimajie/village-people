@@ -1,0 +1,43 @@
+# Implementation Plan
+
+- [ ] 1. Domain:
+     - `src/domain/types.ts`, `schemas.ts`, `ids.ts`, `errors.ts` (the `AppError` union)
+     - `categories.ts`
+     - `fingerprint.ts`, with property test P-FP
+- [ ] 2. Money: `src/money/minor.ts`, `currency.ts`, `rational.ts`, `parseAmount.ts`, `format.ts`. Unit tests include the ≥ 60-shape table. Properties P-AMT and P-MONEY.
+- [ ] 3. Dates: `src/dates/parseDate.ts`, `inferOrder.ts`, `tz.ts`, `window.ts`, with unit tests and property P-DATE.
+- [ ] 4. Dexie: `src/db/db.ts` (the schema of Part 2 §4.14), `migrations.ts`, `repo/*.ts`, `demoDb.ts`, and `DbProvider`. Tests: `db/migrations.test.ts` and `db/demoIsolation.test.ts`.
+- [ ] 5. The specimen generator `src/specimen/*`:
+     - `prng.ts`
+     - `generate.ts`
+     - `layouts/*.ts` (15 Tier A layouts + `lantern-mfb`)
+     - `renderCsv.ts`, `renderXlsx.ts`, `renderPdf.ts`, `renderSms.ts`
+     `scripts/make-specimens.ts` writes every variant in Part 2 §9.4. Add `tests/unit/specimen/stable.test.ts`.
+- [ ] 6. The worker and its RPC: `parse.worker.ts`, `client.ts`, progress events, and the `worker_crash` handling.
+- [ ] 7. `sniff.ts` with its tests.
+- [ ] 8. CSV: `csv/decode.ts`, `csv/readCsv.ts`, with tests and property P-CSV.
+- [ ] 9. Excel and HTML-as-xls: `excel/readWorkbook.ts` (date serials, HTML tables), with tests.
+- [ ] 10. PDF part 1: `loadPdf.ts` (worker src, cMaps, standard fonts, `onPassword` → the `needPassword` message) and `textItems.ts` (filtering). Tests cover the encrypted specimen.
+- [ ] 11. PDF part 2: `lines.ts`, `columns.ts`, `headerFooter.ts`. Properties P-PDF and P-CHROME.
+- [ ] 12. PDF part 3: `scanned.ts` (detection) and `renderPageImage.ts` (JPEG at ≤ 1600 px long edge, quality stepped down until total ≤ 4 MB). Test the scanned specimen.
+- [ ] 13. `grid.ts` and `registry.ts` (`ParserRegistry`, detect scores).
+- [ ] 14. Tier A, Nigerian banks: `gtbank.ts`, `access.ts`, `zenith.ts`, `uba.ts`, `firstbank.ts`, `opay.ts`, `moniepoint.ts`, `kuda.ts`, `palmpay.ts`, each with its test against its specimen.
+- [ ] 15. Tier A, European banks: `revolut.ts` (COMPLETED filter, exchange legs), `wise.ts`, `monzo.ts`, `n26.ts`, `millennium.ts`, `cgd.ts`, `index.ts`, with tests.
+- [ ] 16. Tier B: `headerMapper.ts`, `synonyms.ts` (en/pt synonyms, value scoring, Levenshtein), with tests.
+- [ ] 17. Tier C:
+      - `layoutFingerprint.ts` (no data digits leak in)
+      - `sampleLines.ts` (≤ 60 lines, redacted through `src/privacy/redact.ts`; if that module does not exist yet, this task creates `src/privacy/*` with the full rules from Part 3 §4.3–§4.5, and `privacy-guard` then completes its property tests)
+      - `recipe.ts` (request via proxyClient, Zod-validated `ParserRecipe`)
+      - `applyRecipe.ts`
+      - Property P-RECIPE.
+- [ ] 18. Tier D: `manualMapping.ts` (it produces the same `ParserRecipe` type), with tests.
+- [ ] 19. `normalise.ts`: dates, amounts, narration cleaning, `timePrecision`.
+- [ ] 20. `reconcile.ts`, with property P-REC and unit tests for opening balance, desc order and swapped headers.
+- [ ] 21. `dedupe.ts`, with property P-DEDUPE, and `confidence.ts`, with its unit table.
+- [ ] 22. SMS:
+      - `sms/registry.ts`, `patterns/*.ts` (one per bank family, NG and EU)
+      - `parseAlerts.ts` (chrono-node dates)
+      - tests, the ReDoS test, and property P-SMS
+- [ ] 23. `pipeline.ts`, which orchestrates multi-file → commit to Dexie (statements, accounts, transactions, alerts, recipes). Tests: `pipeline.test.ts`, and property P-SPEC (specimen round-trip at confidence ≥ 0.95).
+- [ ] 24. Merchants: `src/merchants/normalise.ts`, `dictionary.ts`, `data/merchants.json`. Cover subscriptions, food delivery, betting, loan apps, BNPL, remittance providers, telcos and ATM/POS patterns for NG/PT/UK, about 400 entries, each with its category. Categorisation tests.
+- [ ] 25. Performance test `tests/unit/ingest/perf.test.ts`: the 30-page specimen parses in under 8 s in Node CI, a proxy for the 20 s phone budget. Record the timing in `PROGRESS.md`.

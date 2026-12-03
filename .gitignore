@@ -1,0 +1,18 @@
+# env (keep the example)
+.env*
+!.env.example
+# private data
+/private-statements/
+# build and tooling output
+public/pdfjs/
+.next
+node_modules
+test-results
+playwright-report
+.lighthouseci
+coverage
+dist
+*.tsbuildinfo
+.vercel
+.DS_Store
+# NOTE: .kiro/ must stay tracked

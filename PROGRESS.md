@@ -1,0 +1,44 @@
+# PROGRESS — Village People: Who Dey Chop My Money?
+Live URL: not yet deployed
+Repo: https://github.com/nkimajie/village-people
+Last updated: 2026-12-03T03:56:15Z
+
+## Current position
+Spec: north-star · Task: 1 · Status: TODO
+
+## Specs
+| # | Spec | Tasks done / total | Status |
+|---|---|---|---|
+| 1 | north-star | 0/14 | TODO |
+| 2 | i18n | 0/9 | TODO |
+| 3 | ingestion | 0/25 | TODO |
+| 4 | spirits-fx | 0/16 | TODO |
+| 5 | privacy-guard | 0/10 | TODO |
+| 6 | ai-router | 0/12 | TODO |
+| 7 | village-ui | 0/26 | TODO |
+| 8 | twin-agent-profile | 0/10 | TODO |
+| 9 | calm-view-dashboard | 0/6 | TODO |
+| 10 | tales-and-sharing | 0/7 | TODO |
+| 11 | demo-and-submission | 0/9 | TODO |
+
+## Task log
+| Spec#Task | Status | Commit | Notes |
+|---|---|---|---|
+
+## BLOCKED items
+| Item | Reason | Env vars / account action needed | Fallback in place |
+|---|---|---|---|
+
+## Verified facts
+| Fact | Source | Result |
+|---|---|---|
+| Hook v1 JSON field names | BUILD.md §4.1 template used as written | Not verified against the Kiro Hook UI (no UI access in this session). Recheck `.kiro/hooks/*.json` against a hook the IDE writes. |
+| Autopilot is on | Session context | Not observable from the agent. The builder must confirm Settings → Agent → Autopilot. |
+
+## Decisions made during build
+- Spec files were generated mechanically from BUILD.md Part 4 §3 (requirements, design notes, tasks) by splitting each spec section. Requirement bullets became `### Requirement N` headings.
+- Hooks with two entries (secret-sentry, haunt-the-readme) use suffixed names (`-pre`/`-post`, `-create`/`-delete`).
+
+## Definition of done
+| Item | Evidence |
+|---|---|

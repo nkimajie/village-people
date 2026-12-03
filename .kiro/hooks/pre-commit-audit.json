@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "pre-commit-audit",
+      "description": "Before any git commit: secrets, stubs, i18n parity, fee provenance, and no weakened tests or budgets.",
+      "trigger": "PreToolUse",
+      "matcher": "(?i)(bash|shell|command)",
+      "action": {
+        "type": "command",
+        "command": "node scripts/hooks/pre-commit-audit.mjs --kiro"
+      },
+      "enabled": true
+    }
+  ]
+}

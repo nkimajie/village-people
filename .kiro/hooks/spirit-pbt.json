@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "spirit-pbt",
+      "description": "Runs spirit, FX and action suites and the demo snapshot check when engine files change.",
+      "trigger": "PostFileSave",
+      "matcher": "^src/(spirits|fx|actions)/|^src/data/",
+      "action": {
+        "type": "agent",
+        "prompt": "A spirits/FX/actions/data file changed. Run `npx vitest run tests/unit/spirits tests/unit/fx tests/unit/actions tests/unit/demo` and `npx vitest run --project pbt tests/pbt/attribution.property.test.ts tests/pbt/scale.property.test.ts tests/pbt/fxLoss.property.test.ts tests/pbt/familyDuty.property.test.ts tests/pbt/echo.property.test.ts tests/pbt/midnight.property.test.ts tests/pbt/rescue.property.test.ts tests/pbt/goalDelay.property.test.ts tests/pbt/engineDeterminism.property.test.ts tests/pbt/recurrence.property.test.ts tests/pbt/money.property.test.ts tests/pbt/ics.property.test.ts`. Then run `npm run demo:build -- --check`. If the demo snapshot differs because of an intended engine change, regenerate it with `npm run demo:build`, inspect the diff of `public/demo/demo-snapshot.json`, and explain the change in the commit body. Otherwise fix the code. If a fee JSON changed, make sure `lastVerified` and `sourceUrl` were updated. Never loosen a property."
+      },
+      "enabled": true
+    }
+  ]
+}

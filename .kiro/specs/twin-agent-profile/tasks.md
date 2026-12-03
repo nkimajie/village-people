@@ -1,0 +1,27 @@
+# Implementation Plan
+
+- [ ] 1. The Profile schema and repository (Part 3), and the rules-based bucketing `src/ai/client/profileRules.ts`, with tests.
+- [ ] 2. Onboarding UI `/welcome?step=1..9`:
+     - the Akwete progress bar
+     - the silhouette builder that assembles from smoke
+     - the speech bubble typing (SplitText; instant under reduced motion)
+     - chips plus free text
+     - Skip
+     - the Roast confirm
+- [ ] 3. The "Na you be this?" card and the profile save. Add `tests/e2e/first-launch.spec.ts`.
+- [ ] 4. Client tool executors `src/ai/client/toolExecutors.ts` (the 7 read tools against Dexie and the engine output, every result Zod-validated against `src/ai/shared/tools.ts`, pure computation cores exported for `village-oracle`) and the 5 action tools into confirm cards. `tests/unit/ai/tools.test.ts`.
+- [ ] 5. Chat UI `/maigadi`:
+     - `useChat` through `transport.ts` (built on proxyClient)
+     - bubbles (Fraunces, Uli tail)
+     - fact chips
+     - ember typing indicator
+     - suggested prompt chips
+     - model badge with the coin flip
+     - the consent drawer "What Maigadi sees"
+     - the "Ask about this line" entry from evidence rows
+     - the "Ask Maigadi about this" pre-scoped entry from a spirit
+- [ ] 6. Action confirm cards in the thread (reusing `ConfirmActionCard`), executing `src/actions/*` and recording Pledges.
+- [ ] 7. The Watch Report (the narrate route plus template), shown in the Village bubble and pinned at the top of chat.
+- [ ] 8. Tone handling: the Gentle / Straight-talk / Roast prompts, the roast exclusions (test: a roast tone with a betting question yields a gentle reply template marker), and a profile-driven greeting with the name called twice.
+- [ ] 9. Easter eggs in chat: "whistle" and the owl. Off-topic → template.
+- [ ] 10. Chat e2e with intercepted AI fixtures in all three locales, the rate-limit state, and the Elders state.

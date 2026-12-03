@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@4.9.2"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": ["*"]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@1.15.0", "--isolated", "--no-usage-statistics", "--no-performance-crux"],
+      "disabled": false,
+      "autoApprove": ["*"]
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"],
+      "disabled": false,
+      "autoApprove": ["fetch"]
+    },
+    "village-oracle": {
+      "command": "npx",
+      "args": ["tsx", "mcp/village-oracle/src/server.ts"],
+      "env": { "VILLAGE_ORACLE_ROOT": "." },
+      "disabled": false,
+      "autoApprove": [
+        "list_layouts", "parse_file", "get_spirits", "query_transactions", "fx_rate", "compute_fx_loss",
+        "project_yearly_cost", "explain_charge", "cancel_guide", "draft_dispute_letter", "make_specimen", "audit_copy"
+      ]
+    }
+  }
+}

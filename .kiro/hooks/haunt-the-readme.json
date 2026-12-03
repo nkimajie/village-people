@@ -1,0 +1,27 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "haunt-the-readme-create",
+      "description": "Keeps README Kiro stats, features and media in step with the project shape.",
+      "trigger": "PostFileCreate",
+      "matcher": "^\\.kiro/|^src/app/.+/page\\.tsx$|^docs/(gifs|screenshots)/",
+      "action": {
+        "type": "agent",
+        "prompt": "The project's shape changed (a Kiro file, a route, or a media asset was added or removed). Run `npm run kiro:stats` to regenerate the \"How we used Kiro\" table in README.md between the KIRO-STATS markers. Then update README.md so that:\n- the Features list matches the routes that exist\n- each GIF in `docs/gifs/` is referenced once in the right feature\n- the screenshots gallery lists every file in `docs/screenshots/`\n- \"Kiro: honest lessons\" includes any new entry from PROGRESS.md \"Decisions made during build\" or hook catches worth telling\n\nKeep the spooky voice but plain facts. Do not invent numbers: every number in README comes from kiro-stats, tests or PROGRESS.md. Run `node scripts/kiro-stats.mjs --check`."
+      },
+      "enabled": true
+    },
+    {
+      "name": "haunt-the-readme-delete",
+      "description": "Keeps README Kiro stats, features and media in step with the project shape.",
+      "trigger": "PostFileDelete",
+      "matcher": "^\\.kiro/|^src/app/.+/page\\.tsx$|^docs/(gifs|screenshots)/",
+      "action": {
+        "type": "agent",
+        "prompt": "The project's shape changed (a Kiro file, a route, or a media asset was added or removed). Run `npm run kiro:stats` to regenerate the \"How we used Kiro\" table in README.md between the KIRO-STATS markers. Then update README.md so that:\n- the Features list matches the routes that exist\n- each GIF in `docs/gifs/` is referenced once in the right feature\n- the screenshots gallery lists every file in `docs/screenshots/`\n- \"Kiro: honest lessons\" includes any new entry from PROGRESS.md \"Decisions made during build\" or hook catches worth telling\n\nKeep the spooky voice but plain facts. Do not invent numbers: every number in README comes from kiro-stats, tests or PROGRESS.md. Run `node scripts/kiro-stats.mjs --check`."
+      },
+      "enabled": true
+    }
+  ]
+}

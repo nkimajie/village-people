@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "session-resume",
+      "description": "Re-reads the durable memory files and resumes the build in a new session.",
+      "trigger": "SessionStart",
+      "action": {
+        "type": "agent",
+        "prompt": "New session. Before anything else, read AGENTS.md, PROGRESS.md (Current position, BLOCKED items, Decisions), and the current spec's tasks.md. Run `git status` and `git log -5 --oneline`. If the working tree has uncommitted changes from an interrupted task, finish that task (tests green, commit) before starting a new one. Then continue the build per docs/BUILD.md Part 4 §1.6 without asking for confirmation."
+      },
+      "enabled": true
+    }
+  ]
+}

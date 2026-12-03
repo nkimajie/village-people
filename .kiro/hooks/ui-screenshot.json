@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "ui-screenshot",
+      "description": "Checks the UI with Chrome DevTools MCP before the turn ends.",
+      "trigger": "Stop",
+      "action": {
+        "type": "agent",
+        "prompt": "Before you finish this turn, check the UI with the chrome-devtools MCP server.\n1. If no dev server is running on port 3000, start `npm run dev` in the background and wait for it to answer.\n2. With `new_page`/`navigate_page`, open `http://localhost:3000/village?demo=1` at viewport 412×915, take a screenshot and list console messages. Repeat with `?demo=1&lite=1`, at 1440×900, and for `/calm`, `/offering`, `/design` and `/tales/demo`.\n3. Run a performance trace on `/village?demo=1` at 412×915 with 4× CPU throttling and Fast 4G network emulation.\n4. Fix in this turn, before stopping:\n- any console error or warning from our code\n- LCP > 2.5 s, CLS > 0.05, or a long task > 100 ms during the wake cinematic\n- text overlapping the lantern mask or fog\n- unreadable contrast\n- layout overflow at 412 px\n- missing focus ring on Tab\n5. Save the screenshots to `test-results/ui-screenshot/<timestamp>/` (git-ignored) and write a 3-line summary into PROGRESS.md under \"UI checks\".\n\nIf Chrome is unavailable, run `npx playwright test tests/e2e/a11y.spec.ts --project=mobile-chrome` instead and record that."
+      },
+      "enabled": true
+    }
+  ]
+}

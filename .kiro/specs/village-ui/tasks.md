@@ -1,0 +1,82 @@
+# Implementation Plan
+
+- [ ] 1. `src/design/tokens.ts` (every token from Part 1 §4.2–4.5) and `scripts/build-tokens.ts` → the `globals.css` `@theme` block and `tokens.json`. Add `tests/design/contrast.test.ts` (every text pair passes AA).
+- [ ] 2. Fonts in `src/app/fonts.ts`: subsets, variables, and fallback stacks. Add `tests/design/glyphs.test.ts` using `check:glyphs` on the downloaded font files.
+- [ ] 3. Patterns in `src/design/patterns/*` (Kobo Dots, Ledger Comb, Moon Rings, Akwete Strip, Uli Line generator, Zinc Corrugation, Mud Wall, Hammered Relief, Film Grain, Vignette) and `scripts/build-patterns.ts`. Add a determinism test (same seed gives the same SVG string).
+- [ ] 4. The icon set (≈ 40 icons from Part 1 §4.8) as `currentColor` components using `uliPath`.
+- [ ] 5. Core components:
+     - `Button`, `IconButton`, `Chip`, `Card`, `Sheet`, `Modal`, `ConfirmActionCard` (press-and-hold plus the plain confirm button)
+     - `Toast`, `ProgressLoom`, `AmountText` (sign, arrow, tabular nums, privacy blur)
+     - `EmptyState`, `ErrorState`, `SkipLink`, `ToggleViewSwitch`, `AudioToggle`, `StillToggle`, `Seal`, `ModelBadge`
+     Each has unit tests (roles, labels, keyboard).
+- [ ] 6. FX infrastructure in `src/fx-visual/`: `tier.ts` (property: the result is deterministic for given inputs), `FxProvider.tsx` (data attributes on `<html>`), `motion.tsx` (`LazyMotion`, `MotionConfig reducedMotion="user"`), `gsap.ts` (plugin registration, `matchMedia` contexts), and the FPS governor.
+- [ ] 7. The `/design` route showing every token, type style, pattern, icon and component state, and (once built) each spirit in every state.
+- [ ] 8. App shell: TopBar, BottomNav, desktop rail, toasts, offline banner, danfo slogan footer, and the entry router logic of `/` (Part 1 §5.0.1).
+- [ ] 9. Language Picker (Part 1 §5.1: signposts from the iroko branch, a radio group, the View Transition to onboarding) and the Privacy Promise screen (Part 1 §5.2).
+- [ ] 10. The Offering (Part 1 §5.4):
+      - calabash drop-zone
+      - file chips with statuses
+      - Paste alerts scroll
+      - "Try the Demo Village" card
+      - the gate-lock password modal (wrong-password shake)
+      - the scanned-PDF two-option card with the vision consent toggle
+      - "Who is that?" knock prompt
+      - privacy badge
+      - Wake CTA enabled only when ≥ 1 file is parsed
+- [ ] 11. Village Scribe (Part 1 §5.5): the ledger table, column remap chips plus a select alternative, the save-recipe stamp. Add `tests/e2e/scribe-mapping.spec.ts`.
+- [ ] 12. The scan ritual `/scan` (Part 1 §5.6):
+      - the loom progress, mapped to worker progress events
+      - masked ledger lines
+      - detector stamps
+      - the curtain finale
+      - the `aria-live` text progress
+      - the Skip button
+      - the reduced-motion version
+      - the "village is quiet" result
+- [ ] 13. Scene layers in `src/scene/` (L0–L9 of Part 1 §4.9.1): sky/stars, moon, horizon, fog (Standard Canvas2D and Lite gradient), compound, foreground with Olu the Owl, embers (the Canvas2D engine with caps), darkness plus the lantern mask, and the HUD. Static layers are rasterised once.
+- [ ] 14. `src/fx-visual/webgl/Atmosphere.tsx` (Full tier only, `dynamic` with `ssr:false`): the fbm fog shader with a lantern hole, instanced fireflies, and a `PerformanceMonitor` downgrade.
+- [ ] 15. Spirit SVG archetypes, one component per spirit id, built from the smoke body plus signature object plus eyes plus aura (Part 1 §3 and §4.9). Each has the states new / uncertain / kept / pledged / confirmed, and every state appears on `/design`.
+- [ ] 16. `MaigadiFigure` (silhouette parts, poses, the lantern flame morph) and `OwlFigure`.
+- [ ] 17. The Wake-the-Village cinematic: `timelines/wakeVillage.ts` (Full 4.2 s, Standard 2.4 s, reduced motion 600 ms), focus management, and the live-region announcement with the code-computed total.
+- [ ] 18. Village interactions:
+      - lantern (pointer spring, touch Draggable + Inertia, keyboard `L` and arrows)
+      - spirit hover/focus/press
+      - possession of transaction rows
+      - triage radial and chips
+      - drag spirit to fire pit
+      - "See as list" view
+      - Family Duty river of lantern boats with confirm/reject ("Yes, na Mama money")
+      - "How much did Mama receive?" input
+      - Watch Report bubble placeholder area, filled by `twin-agent-profile`. It renders the Elders Watch Report until then, so it is never empty.
+- [ ] 19. Spirit detail sheet `/village/spirit/[id]` (Part 1 §5.8): portrait, stats tiles, evidence list, FX bar chart with the "reference rate" label, "Why we think so", actions, and deep linking.
+- [ ] 20. Banish flows `/village/spirit/[id]/banish` (Part 1 §5.9), one weapon card per action type wired to `src/actions/*`:
+      - cancel guide steps
+      - dispute letter on parchment (copy, download `.txt`, share)
+      - curfew
+      - cap
+      - `.ics` download
+      - corridor hint
+      - repayment planner
+      - bundle hint
+      The confirm card is followed by the ritual (`timelines/banish.ts`), the seal stamp, and the Rescued count-up.
+- [ ] 21. Money Rescued `/rescued` (Pledged vs Confirmed, the jar, the history of seals) and `tests/e2e/rescue-confirm.spec.ts`.
+- [ ] 22. The Granary `/goals` (goal cards, spirit delays) and Past Moons `/history` (statements by month, spirit trends).
+- [ ] 23. Settings `/settings`, all groups of Part 1 §5.16:
+      - language
+      - watchman (rename, redraw, tone)
+      - experience (default view, tier, still village, sound and per-bus volumes, haptics, show amounts on share)
+      - AI (provider status from `/api/health` shallow, BYOK provider select plus key input with the "Kept only for this tab" note, consent toggles, failover drill button "Test the backup elders", visible only when the server reports the drill is enabled)
+      - data (export/import)
+      - privacy
+      - danger zone with the Burn ritual
+      - `/about` (credits, OFL notices, cultural notes, design inspirations, "How Kiro built this")
+- [ ] 24. Audio engine `src/fx-visual/audio/engine.ts` and every recipe in `audio-fx.md`, with recipe tests. Haptics in `src/fx-visual/haptics.ts`. Wire the cues to the events (Part 1 §6.2).
+- [ ] 25. Shared states: loading lines (`load.1–12` rotation), empty states, error states, offline, 404, and easter eggs:
+      - whistle
+      - name called twice
+      - owl long-press
+      - Akan-style disclaimer
+      - danfo slogans
+      - itchy palm toast
+      - "Sweep the Compound" copy
+- [ ] 26. e2e flows: `upload-csv`, `pdf-password`, `scanned-pdf`, `sms-paste`, `family-duty`, `triage-banish`, `a11y`, `reduced-motion` (Part 2 §9.5). Visual snapshots with `?lite=1`. Lighthouse budgets green on `/` and `/village?demo=1`.

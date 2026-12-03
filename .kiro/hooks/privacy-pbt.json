@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "privacy-pbt",
+      "description": "Runs privacy property tests and egress checks when privacy-sensitive files change.",
+      "trigger": "PostFileSave",
+      "matcher": "^src/(ai|server|privacy)/|^src/app/api/|^src/db/burn\\.ts$|^src/actions/exportImport\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "A privacy-sensitive file changed. Run `npx vitest run --project pbt tests/pbt/privacy tests/pbt/ai` and `npx vitest run tests/arch tests/unit/db/burn.test.ts tests/unit/actions/exportImport.test.ts`. Then search the codebase for `fetch(` and `XMLHttpRequest` and `navigator.sendBeacon` outside `src/ai/client/proxyClient.ts`, `src/fx/client.ts`, `src/server/**` and `src/app/api/**`. Also run `npx vitest run tests/unit/ai/prompts.snapshot.test.ts` when a prompt changed. Any other occurrence is a violation: route it through proxyClient. Also check that nothing logs request bodies, `x-user-key` or IP addresses (search `console.` and logger calls in `src/server` and `src/app/api`). Fix violations, rerun, and report in one line."
+      },
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+# Implementation Plan
+
+- [ ] 1. Scaffold with `npx create-next-app@16.4.6` exactly as in Part 2 §2.3. Then add:
+     - `.npmrc` (`save-exact=true`, `engine-strict=true`), `.nvmrc` (`22`)
+     - `engines`, and `packageManager: npm@10`
+     - the `tsconfig.json` flags from Part 2 §2.5
+- [ ] 2. Install every pinned dependency in the order of Part 2 §2.3:
+     - Vendor `xlsx-0.20.3.tgz` into `vendor/`.
+     - Vendor the Noto Sans TTF and `OFL.txt`.
+     - Write `scripts/copy-pdfjs.mjs` (postinstall) and add `public/pdfjs/` to `.gitignore`.
+     - Record the exact versions of the "resolved at scaffold" packages in `tech.md`.
+- [ ] 3. Write the `package.json` scripts exactly as in Part 2 §2.4, plus these:
+     - `"check:copy": "node scripts/check-copy.mjs"`
+     - `"check:bundle": "node scripts/check-bundle.mjs"`
+     - `"kiro:stats": "node scripts/kiro-stats.mjs"`
+     - `"smoke": "playwright test -c playwright.smoke.config.ts"`
+     - `"tokens": "tsx scripts/build-tokens.ts"`
+     Then extend `verify` to `typecheck && lint && check:stubs && check:i18n && check:copy && vitest run`. Implement:
+     - `scripts/check-stubs.mjs`. It also scans `tests/**` for `.skip(`, `.only(`, `test.fixme`, `test.todo`, `it.todo`.
+     - `scripts/check-copy.mjs`, with `scripts/guardrail-denylist.json`.
+     - `scripts/check-i18n.ts`, a first version over empty message files.
+     - `scripts/check-glyphs.ts`.
+     Each checker has a unit test that proves it fails on a bad sample.
+- [ ] 4. Configure ESLint (flat config, the custom rules from Part 2 §2.5, and `no-literal-jsx-text` from Part 1 §5.0.3). Then configure:
+     - `vitest.config.ts` with the projects `unit-node`, `unit-dom` and `pbt`, the coverage thresholds, and the fetch guard in `tests/setup-node.ts` / `tests/setup-dom.ts`
+     - `playwright.config.ts` with the 4 projects, and `playwright.smoke.config.ts` (base URL from `--url` / `SMOKE_URL`)
+- [ ] 5. Server foundation:
+     - `src/server/env.ts` (Zod schema for every var in §6.1)
+     - `src/server/redis.ts`
+     - `src/server/ratelimit.ts` (Upstash sliding window, in-memory fallback, IP hashed `sha256(ip+salt)` truncated to 16 hex)
+     Tests cover missing env, the fallback limiter, and hashing.
+- [ ] 6. `next.config.ts` security headers, plus `tests/e2e/headers.spec.ts` and `tests/e2e/pdfjs-assets.spec.ts`.
+- [ ] 7. Architecture tests:
+     - `tests/arch/no-upload.test.ts`
+     - `tests/arch/imports.test.ts`
+     - `tests/arch/env.test.ts` (no `NEXT_PUBLIC_` name contains KEY/TOKEN/SECRET, and no `process.env` access outside `src/server/env.ts` and `next.config.ts`)
+     - `tests/arch/no-float-money.test.ts`
+     - `tests/arch/single-egress.test.ts`
+- [ ] 8. `/api/health` shallow mode (`{ ok, redis, version }`), with the `deep=1` bearer check implemented now. The provider checks are added in `ai-router`.
+- [ ] 9. Root layout shell:
+     - `src/app/layout.tsx` with fonts (`src/app/fonts.ts`) and the dark lantern shell for a fast LCP
+     - `error.tsx`, `not-found.tsx` (in-world copy keys)
+     - `manifest.ts` and generated icons (`scripts/build-icons.ts` renders the lantern SVG to PNG at 192/512 and maskable)
+- [ ] 10. Service worker `public/sw.js` and its registration component, per Part 2 §3.1. Version injection happens at build. Add `tests/e2e/offline.spec.ts` with a skeleton assertion that the shell loads offline. It is extended in later specs, and is complete at this point.
+- [ ] 11. Repo hygiene:
+      - `LICENSE` (MIT)
+      - `.env.example` (exact content in §6.2)
+      - `.gitignore`: `.env*` except `.env.example`, `/private-statements/`, `public/pdfjs/`, `.next`, `node_modules`, `test-results`, `playwright-report`, `.lighthouseci`. It must **not** ignore `.kiro`.
+      - a git-native pre-commit hook: `.githooks/pre-commit` runs `node scripts/hooks/pre-commit-audit.mjs --staged`, set with `git config core.hooksPath .githooks` (a `prepare` script does this)
+- [ ] 12. CI workflows:
+      - `.github/workflows/ci.yml`
+      - `.github/workflows/health.yml` (daily 06:17 UTC; opens a GitHub issue through `gh` when unhealthy)
+      - `lighthouserc.json`
+      - `scripts/check-bundle.mjs` with the budgets from Part 1 §7.2
+- [ ] 13. `scripts/kiro-stats.mjs`. It counts the files and items in `.kiro/`:
+      - steering files by inclusion mode
+      - specs
+      - requirements
+      - EARS criteria (lines containing `SHALL`)
+      - tasks done / total
+      - hooks by trigger
+      - MCP servers and custom tools
+      - property tests (files in `tests/pbt`)
+      It writes the table between `<!-- KIRO-STATS:START -->` and `<!-- KIRO-STATS:END -->` in README.md. `--check` fails when the table is stale. Write the first README skeleton (the structure from §7) with real content for the sections that exist so far.
+- [ ] 14. First deploy:
+      - Push `main`.
+      - IF the Vercel project exists, THEN confirm the production URL serves the shell and record it in `PROGRESS.md`. ELSE mark it BLOCKED (account action, §6.3) and continue.
