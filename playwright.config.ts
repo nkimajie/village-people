@@ -13,7 +13,7 @@ export default defineConfig({
   use: { baseURL: BASE_URL, trace: "retain-on-failure" },
   webServer: {
     // Production build: the headers and service worker under test differ in dev.
-    command: `npm run build && npm run start -- -p ${PORT}`,
+    command: `VP_STRICT_I18N=1 npm run build && npm run start -- -p ${PORT}`,
     url: BASE_URL,
     reuseExistingServer: !process.env["CI"],
     timeout: 240_000,

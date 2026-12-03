@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import { NextIntlClientProvider } from "next-intl";
+import { getLocale } from "next-intl/server";
+import { LOCALE_INFO, resolveLocale } from "@/i18n/locales";
 import { BRAND } from "@/config/brand";
 import { ServiceWorkerRegistration } from "@/components/ServiceWorkerRegistration";
 import { IS_PRODUCTION } from "@/config/runtime";
@@ -18,11 +21,12 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+export default async function RootLayout({ children }: { children: ReactNode }) {
+  const locale = resolveLocale(await getLocale());
   return (
-    <html lang="en" className={`${fontVariables} h-full antialiased`}>
+    <html lang={LOCALE_INFO[locale].htmlLang} className={`${fontVariables} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
-        {children}
+        <NextIntlClientProvider>{children}</NextIntlClientProvider>
         <ServiceWorkerRegistration enabled={IS_PRODUCTION} />
       </body>
     </html>

@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 const isDev = process.env["NODE_ENV"] !== "production";
+/** Missing message keys throw in e2e builds (VP_STRICT_I18N=1) so tests catch them. */
+const strictI18n = process.env["VP_STRICT_I18N"] === "1";
 
 /** CSP from BUILD.md Part 2 §1.6. Development adds only what the dev server itself needs (eval for HMR, websockets). */
 const csp = [
@@ -31,10 +36,10 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   // Build-time constants for client code, so nothing outside src/server/env.ts reads process.env.
-  compiler: { define: { __VP_PRODUCTION__: JSON.stringify(!isDev) } },
+  compiler: { define: { __VP_PRODUCTION__: JSON.stringify(!isDev), __VP_STRICT_I18N__: JSON.stringify(strictI18n) } },
   headers() {
     return Promise.resolve([{ source: "/:path*", headers: securityHeaders }]);
   },
 };
 
-export default nextConfig;
+export default withNextIntl(nextConfig);
