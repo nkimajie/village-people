@@ -29,7 +29,7 @@
      - `src/server/redis.ts`
      - `src/server/ratelimit.ts` (Upstash sliding window, in-memory fallback, IP hashed `sha256(ip+salt)` truncated to 16 hex)
      Tests cover missing env, the fallback limiter, and hashing.
-- [ ] 6. `next.config.ts` security headers, plus `tests/e2e/headers.spec.ts` and `tests/e2e/pdfjs-assets.spec.ts`.
+- [x] 6. `next.config.ts` security headers, plus `tests/e2e/headers.spec.ts` and `tests/e2e/pdfjs-assets.spec.ts`.
 - [ ] 7. Architecture tests:
      - `tests/arch/no-upload.test.ts`
      - `tests/arch/imports.test.ts`

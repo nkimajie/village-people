@@ -1,15 +1,15 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-03T04:44:09Z
+Last updated: 2026-12-03T04:52:16Z
 
 ## Current position
-Spec: north-star · Task: 6 · Status: DOING
+Spec: north-star · Task: 7 · Status: DOING
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
-| 1 | north-star | 5/14 | DOING |
+| 1 | north-star | 6/14 | DOING |
 | 2 | i18n | 0/9 | TODO |
 | 3 | ingestion | 0/25 | TODO |
 | 4 | spirits-fx | 0/16 | TODO |
@@ -30,6 +30,7 @@ Spec: north-star · Task: 6 · Status: DOING
 | north-star#4 | DONE | a53fd9a | eslint flat config + no-literal-jsx-text, vitest projects, playwright 4 projects + smoke |
 | north-star#5 | DONE | 6b037cd | zod env, upstash sliding window + memory fallback, sha256 ip hash |
 | north-star#5 | DONE | 6559b59 | zod env, upstash sliding window + memory fallback, sha256 ip hash |
+| north-star#6 | DONE | d06c355 | CSP and 5 headers via next.config; e2e on production build |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |
