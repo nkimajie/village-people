@@ -1,7 +1,7 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-03T04:43:58Z
+Last updated: 2026-12-03T04:44:09Z
 
 ## Current position
 Spec: north-star · Task: 6 · Status: DOING
@@ -29,6 +29,7 @@ Spec: north-star · Task: 6 · Status: DOING
 | north-star#3 | DONE | a53fd9a | check-stubs, check-copy, check-i18n, check-glyphs with failing-sample tests |
 | north-star#4 | DONE | a53fd9a | eslint flat config + no-literal-jsx-text, vitest projects, playwright 4 projects + smoke |
 | north-star#5 | DONE | 6b037cd | zod env, upstash sliding window + memory fallback, sha256 ip hash |
+| north-star#5 | DONE | 6559b59 | zod env, upstash sliding window + memory fallback, sha256 ip hash |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |
