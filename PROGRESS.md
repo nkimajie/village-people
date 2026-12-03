@@ -1,16 +1,16 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-03T18:53:14Z
+Last updated: 2026-12-03T23:04:18Z
 
 ## Current position
-Spec: north-star · Task: 14 · Status: DOING (task 10 next; task 14 BLOCKED)
+Spec: i18n · Task: 2 · Status: DOING (task 10 next; task 14 BLOCKED)
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
 | 1 | north-star | 11/14 | DOING (tasks 9, 10 TODO; 14 BLOCKED) |
-| 2 | i18n | 0/9 | TODO |
+| 2 | i18n | 1/9 | DOING |
 | 3 | ingestion | 0/25 | TODO |
 | 4 | spirits-fx | 0/16 | TODO |
 | 5 | privacy-guard | 0/10 | TODO |
@@ -38,6 +38,7 @@ Spec: north-star · Task: 14 · Status: DOING (task 10 next; task 14 BLOCKED)
 | north-star#13 | DONE | e407660 | kiro-stats.mjs with --check; README skeleton with real sections only |
 | north-star#9 | DONE | cca3b5c | layout shell, 4 fonts (Inter+Grenze preloaded), 404/error, manifest, icons via playwright |
 | north-star#10 | DONE | ed40d3c | sw.js from scripts/sw.template.js with sha; offline e2e passes on all 4 projects |
+| i18n#1 | DONE | 610e00a | next-intl without routing; cookie NEXT_LOCALE; html lang; strict onError via VP_STRICT_I18N |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |

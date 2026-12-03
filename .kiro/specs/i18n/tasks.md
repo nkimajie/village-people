@@ -1,6 +1,6 @@
 # Implementation Plan
 
-- [ ] 1. Install the next-intl wiring:
+- [x] 1. Install the next-intl wiring:
      - `src/i18n/locales.ts` (`["en","pcm","pt-PT"] as const`, display names, Intl locale map, `htmlLang`)
      - `request.ts`
      - `setLocale.ts`
