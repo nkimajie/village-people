@@ -12,10 +12,11 @@ export default defineConfig({
   reporter: process.env["CI"] ? [["github"], ["html", { open: "never" }]] : "list",
   use: { baseURL: BASE_URL, trace: "retain-on-failure" },
   webServer: {
-    command: process.env["CI"] ? `npm run start -- -p ${PORT}` : `npm run dev -- -p ${PORT}`,
+    // Production build: the headers and service worker under test differ in dev.
+    command: `npm run build && npm run start -- -p ${PORT}`,
     url: BASE_URL,
     reuseExistingServer: !process.env["CI"],
-    timeout: 120_000,
+    timeout: 240_000,
   },
   projects: [
     { name: "mobile-chrome", use: { ...devices["Pixel 7"] } },
