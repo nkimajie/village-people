@@ -19,13 +19,11 @@ describe("hashIp", () => {
 
 describe("memory limiter", () => {
   it("allows up to the limit then blocks", async () => {
-    let t = 1_000;
-    const l = createMemoryLimiter({ name: "t", limit: 3, windowSeconds: 60 }, () => t);
+    const l = createMemoryLimiter({ name: "t", limit: 3, windowSeconds: 60 }, () => 1_000);
     const results = [];
     for (let i = 0; i < 4; i += 1) results.push(await l.check("a"));
     expect(results.map((r) => r.success)).toEqual([true, true, true, false]);
     expect(results.map((r) => r.remaining)).toEqual([2, 1, 0, 0]);
-    t += 1;
   });
 
   it("slides: hits leave the window after windowSeconds", async () => {

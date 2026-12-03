@@ -9,7 +9,7 @@ const DEFAULT_FX_BASE = "https://api.frankfurter.dev";
 const blankToUndefined = (v: unknown): unknown => (typeof v === "string" && v.trim() === "" ? undefined : v);
 const text = (fallback: string) => z.preprocess(blankToUndefined, z.string().trim().default(fallback));
 const optionalText = z.preprocess(blankToUndefined, z.string().trim().optional());
-const num = (fallback: number) => z.preprocess(blankToUndefined, z.coerce.number().finite().nonnegative().default(fallback));
+const num = (fallback: number) => z.preprocess(blankToUndefined, z.coerce.number().nonnegative().default(fallback));
 const bool = (fallback: boolean) =>
   z.preprocess(blankToUndefined, z.enum(["true", "false"]).default(fallback ? "true" : "false").transform((v) => v === "true"));
 
