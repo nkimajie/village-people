@@ -42,7 +42,7 @@
      - `error.tsx`, `not-found.tsx` (in-world copy keys)
      - `manifest.ts` and generated icons (`scripts/build-icons.ts` renders the lantern SVG to PNG at 192/512 and maskable)
 - [ ] 10. Service worker `public/sw.js` and its registration component, per Part 2 §3.1. Version injection happens at build. Add `tests/e2e/offline.spec.ts` with a skeleton assertion that the shell loads offline. It is extended in later specs, and is complete at this point.
-- [ ] 11. Repo hygiene:
+- [x] 11. Repo hygiene:
       - `LICENSE` (MIT)
       - `.env.example` (exact content in §6.2)
       - `.gitignore`: `.env*` except `.env.example`, `/private-statements/`, `public/pdfjs/`, `.next`, `node_modules`, `test-results`, `playwright-report`, `.lighthouseci`. It must **not** ignore `.kiro`.

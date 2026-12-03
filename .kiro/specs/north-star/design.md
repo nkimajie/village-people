@@ -17,3 +17,5 @@
 - The scaffold ran in a temp directory and was copied into the repo, because create-next-app refuses to write into a non-empty directory.
 - `package.json` has `"type": "module"` so the Vite and ESLint configs load as ESM.
 - The `no-literal-jsx-text` rule (i18n task 6) was built during north-star task 4 because the ESLint config references it. i18n task 6 adds its remaining coverage.
+- `scripts/hooks/secret-scan.mjs` skips content rules for `docs/BUILD.md` only, because the build document quotes one obviously fake key inside a test description and must stay unchanged.
+- Kiro hook payload shape for `--stdin` is unverified; the extractor reads `path`, `file`, `content`, `text`, `newStr` and `new_str` at any depth and exits 0 on anything else, as BUILD.md specifies. The PostToolUse `--changed` entry is the backstop.
