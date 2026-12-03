@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { BRAND } from "@/config/brand";
+import { ServiceWorkerRegistration } from "@/components/ServiceWorkerRegistration";
+import { IS_PRODUCTION } from "@/config/runtime";
 import { fontVariables } from "./fonts";
 import "./globals.css";
 
@@ -19,7 +21,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${fontVariables} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <ServiceWorkerRegistration enabled={IS_PRODUCTION} />
+      </body>
     </html>
   );
 }

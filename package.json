@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "node scripts/build-sw.mjs --clean && next dev --turbopack",
     "build": "next build",
     "start": "next start",
     "postinstall": "node scripts/copy-pdfjs.mjs",
@@ -22,7 +22,8 @@
     "tokens": "tsx scripts/build-tokens.ts",
     "prepare": "git config core.hooksPath .githooks || true",
     "verify": "npm run -s typecheck && npm run -s lint && npm run -s check:stubs && npm run -s check:i18n && npm run -s check:copy && vitest run",
-    "mcp:build": "tsc -p mcp/village-oracle/tsconfig.json"
+    "mcp:build": "tsc -p mcp/village-oracle/tsconfig.json",
+    "prebuild": "node scripts/build-sw.mjs"
   },
   "dependencies": {
     "@ai-sdk/amazon-bedrock": "5.0.153",

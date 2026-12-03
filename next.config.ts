@@ -30,6 +30,8 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
+  // Build-time constants for client code, so nothing outside src/server/env.ts reads process.env.
+  compiler: { define: { __VP_PRODUCTION__: JSON.stringify(!isDev) } },
   headers() {
     return Promise.resolve([{ source: "/:path*", headers: securityHeaders }]);
   },

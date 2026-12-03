@@ -5,6 +5,7 @@
 /private-statements/
 # build and tooling output
 public/pdfjs/
+public/sw.js
 .next
 node_modules
 test-results
