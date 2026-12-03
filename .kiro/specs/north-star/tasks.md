@@ -52,7 +52,7 @@
       - `.github/workflows/health.yml` (daily 06:17 UTC; opens a GitHub issue through `gh` when unhealthy)
       - `lighthouserc.json`
       - `scripts/check-bundle.mjs` with the budgets from Part 1 §7.2
-- [ ] 13. `scripts/kiro-stats.mjs`. It counts the files and items in `.kiro/`:
+- [x] 13. `scripts/kiro-stats.mjs`. It counts the files and items in `.kiro/`:
       - steering files by inclusion mode
       - specs
       - requirements

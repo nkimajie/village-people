@@ -32,7 +32,7 @@ With no AI key the app still works: Maigadi answers with deterministic "Elders a
 <!-- KIRO-STATS:START -->
 | Kiro feature | Count | Where |
 |---|---|---|
-| Specs | 11 (84 requirements, 135 EARS criteria, 10/144 tasks done) | `.kiro/specs/` |
+| Specs | 11 (84 requirements, 135 EARS criteria, 11/144 tasks done) | `.kiro/specs/` |
 | Steering | 15 (7 always, 8 fileMatch) | `.kiro/steering/` |
 | Agent hooks | 14 (1 PostFileCreate, 1 PostFileDelete, 5 PostFileSave, 1 PostTaskExec, 1 PostToolUse, 2 PreToolUse, 1 SessionStart, 2 Stop) | `.kiro/hooks/` |
 | MCP servers | 4 (context7, chrome-devtools, fetch, village-oracle; village-oracle has 0 tools) | `.kiro/settings/mcp.json`, `mcp/village-oracle` |
