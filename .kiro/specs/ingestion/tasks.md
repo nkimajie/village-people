@@ -1,6 +1,6 @@
 # Implementation Plan
 
-- [ ] 1. Domain:
+- [x] 1. Domain:
      - `src/domain/types.ts`, `schemas.ts`, `ids.ts`, `errors.ts` (the `AppError` union)
      - `categories.ts`
      - `fingerprint.ts`, with property test P-FP
