@@ -1,17 +1,17 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-04T21:48:33Z
+Last updated: 2026-12-04T21:50:08Z
 
 ## Current position
-Spec: ingestion · Task: 9 · Status: TODO
+Spec: ingestion · Task: 10 · Status: TODO
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
 | 1 | north-star | 13/14 | BLOCKED (task 14: first deploy) |
 | 2 | i18n | 9/9 | DONE |
-| 3 | ingestion | 8/25 | DOING |
+| 3 | ingestion | 9/25 | DOING |
 | 4 | spirits-fx | 0/16 | TODO |
 | 5 | privacy-guard | 0/10 | TODO |
 | 6 | ai-router | 0/12 | TODO |
@@ -55,6 +55,7 @@ Spec: ingestion · Task: 9 · Status: TODO
 | ingestion#6 | DONE | ab8a016 | zod protocol, host router (password, cancel, typed errors), client with worker_crash + restart, grid cache; parse.worker.ts bound in task 23 |
 | ingestion#7 | DONE | 3e4fa73 | pdf (junk prefix), xlsx (workbook in zip), OLE xls, html/SpreadsheetML, csv by line-coverage delimiter, txt; tested on fixtures |
 | ingestion#8 | DONE | 3e4fa73 | decode (BOM, strict utf-8, cp1252, mojibake repair), readCsv with own delimiter guess; P-CSV green at FC_RUNS=1000 |
+| ingestion#9 | DONE | d6a509c | readWorkbook: dense read, formatted text, date-serials to ISO (1900/1904), sheet scoring, merged headers, account hints; html-as-xls |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |

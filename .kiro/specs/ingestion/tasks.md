@@ -16,7 +16,7 @@
 - [x] 6. The worker and its RPC: `parse.worker.ts`, `client.ts`, progress events, and the `worker_crash` handling.
 - [x] 7. `sniff.ts` with its tests.
 - [x] 8. CSV: `csv/decode.ts`, `csv/readCsv.ts`, with tests and property P-CSV.
-- [ ] 9. Excel and HTML-as-xls: `excel/readWorkbook.ts` (date serials, HTML tables), with tests.
+- [x] 9. Excel and HTML-as-xls: `excel/readWorkbook.ts` (date serials, HTML tables), with tests.
 - [ ] 10. PDF part 1: `loadPdf.ts` (worker src, cMaps, standard fonts, `onPassword` → the `needPassword` message) and `textItems.ts` (filtering). Tests cover the encrypted specimen.
 - [ ] 11. PDF part 2: `lines.ts`, `columns.ts`, `headerFooter.ts`. Properties P-PDF and P-CHROME.
 - [ ] 12. PDF part 3: `scanned.ts` (detection) and `renderPageImage.ts` (JPEG at ≤ 1600 px long edge, quality stepped down until total ≤ 4 MB). Test the scanned specimen.
