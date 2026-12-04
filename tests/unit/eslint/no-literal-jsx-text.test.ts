@@ -45,3 +45,27 @@ describe("village/no-literal-jsx-text", () => {
     expect(lint('const a = <div><span aria-hidden="true">x</span><b>Hi</b></div>;').length).toBe(1);
   });
 });
+
+describe("village/no-literal-jsx-text edge cases", () => {
+  it("flags accented and non-Latin letters", () => {
+    expect(lint("const a = <p>Olá</p>;").length).toBe(1);
+    expect(lint("const a = <p>Àlọ́</p>;").length).toBe(1);
+  });
+
+  it("allows numbers, currency symbols and emoji without letters", () => {
+    expect(lint("const a = <p>{'·'} 42 ₦ € 🏮</p>;")).toEqual([]);
+  });
+
+  it("allows string attributes, which are not JSX text", () => {
+    expect(lint('const a = <img alt={t("x")} className="flex gap-2" />;')).toEqual([]);
+  });
+
+  it("treats aria-hidden={true} as decorative and aria-hidden={false} as visible", () => {
+    expect(lint("const a = <span aria-hidden={true}>ghost</span>;")).toEqual([]);
+    expect(lint("const a = <span aria-hidden={false}>ghost</span>;").length).toBe(1);
+  });
+
+  it("flags literal text inside fragments", () => {
+    expect(lint("const a = <>Hello</>;").length).toBe(1);
+  });
+});
