@@ -25,3 +25,5 @@
 - `lantern-mfb-encrypted.pdf` cannot be reproduced byte for byte because AES-256 uses a random IV. The stable test asserts that it exists and declares `/Encrypt`, and ingestion task 10 proves the password flow on it.
 - Added `lantern-mfb-30-pages.pdf` (780 rows), `lantern-mfb-utf16.csv` and `lantern-mfb-serials.xlsx` for the perf test (task 25), the decode test (task 8) and the Excel serial test (task 9).
 - Renderers take font bytes and a deflate function as arguments, so `src/specimen` never reads the filesystem and runs unchanged in the scripts, tests and MCP server.
+- The worker host is a pure router: `createWorkerHost(post, handlers)`. Task 6 builds and tests the protocol, host, client, password round-trip, cancel, crash and restart with injected handlers. `parse.worker.ts` binds the real handlers in task 23, once sniffing, the readers and the pipeline exist, so no placeholder worker ships in between.
+- `render-pages` needs a reply, so the protocol adds a `pages` message (`{ page, mime: "image/jpeg", bytes }[]`) that Part 2 §5.2 does not list.
