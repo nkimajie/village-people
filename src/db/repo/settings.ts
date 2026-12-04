@@ -1,5 +1,6 @@
 import type { Locale } from "@/i18n/locales";
-import { SettingsSchema, type Settings } from "@/domain/settings";
+import { Settings as SettingsSchema } from "@/domain/schemas.app";
+import type { Settings } from "@/domain/types";
 import type { VillageDb } from "../db";
 
 export interface DeviceEnv {

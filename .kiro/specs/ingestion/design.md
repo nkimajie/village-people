@@ -18,3 +18,5 @@
 
 - In `TIME_RE`, a zone suffix (Z or ±hh:mm) is accepted only after a time of day. Without that rule `01-03-2026` read `-2026` as an offset. P-DATE found this.
 - The P-MONEY monotonicity property bounds amounts to 10^8 minor units, so 10^8 × rate (< 10^4) × 10^3 (exponent gap) stays below 2^53. Overflow throws by design and has its own unit test.
+- Dexie version blocks are data (`SCHEMA_VERSIONS` in `src/db/migrations.ts`) that the `VillageDb` constructor replays, so the migration tests and the class share one source. A fresh database stamps `meta.appSchema` in `on("populate")`, because `upgrade` only runs when an older database is opened.
+- The i18n spec created an early `settings` + `meta` version 1. It was never deployed, so ingestion task 4 replaced it with the full 23-table version 1 and did not add a version 2.

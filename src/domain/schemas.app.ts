@@ -4,6 +4,7 @@ import {
   MinorUnits,
   Money,
   IsoDate,
+  LocalTime,
   IanaTz,
   SourceKind,
   SpiritId,
@@ -247,3 +248,40 @@ export const TaleBook = z.object({
   model: z.string(),
   createdAt: z.iso.datetime(),
 }).strict();
+
+// Supporting records for the Dexie schema (BUILD.md Part 2 §4.14).
+
+export const SpiritHistoryRow = z
+  .object({
+    id: z.string(),
+    instanceId: z.string(),
+    batchId: z.string(),
+    monthlyCostMinor: MinorUnits,
+    currency: CurrencyCode,
+    computedAt: z.iso.datetime(),
+  })
+  .strict();
+
+export const CashLog = z
+  .object({
+    id: z.string(),
+    date: IsoDate,
+    amountMinor: MinorUnits,
+    currency: CurrencyCode,
+    note: z.string().max(60),
+  })
+  .strict();
+
+export const SpendCap = z
+  .object({
+    id: z.string(),
+    spiritId: SpiritId,
+    subjectKey: z.string(),
+    kind: z.enum(["cap", "curfew", "deposit-cap", "cash-envelope"]),
+    period: z.enum(["week", "month"]),
+    limit: Money.nullable(),
+    window: z.object({ start: LocalTime, end: LocalTime }).strict().nullable(),
+    active: z.boolean(),
+    createdAt: z.iso.datetime(),
+  })
+  .strict();

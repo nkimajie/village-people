@@ -62,3 +62,6 @@ export interface SpiritDef {
   banishActions: readonly BanishKind[];
   auraToken: string;
 }
+export type SpiritHistoryRow = z.infer<typeof A.SpiritHistoryRow>;
+export type CashLog = z.infer<typeof A.CashLog>;
+export type SpendCap = z.infer<typeof A.SpendCap>;
