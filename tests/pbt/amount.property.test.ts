@@ -1,26 +1,18 @@
 import fc from "fast-check";
 import { describe, it } from "vitest";
-import { formatAmount, signOf, type SignStyle } from "@/money/format";
-import { parseAmount, type SeparatorStyle } from "@/money/parseAmount";
+import { formatAmount, signOf } from "@/money/format";
+import { parseAmount } from "@/money/parseAmount";
+import { exponent, separatorStyle, signStyle } from "./arbitraries";
 import { NUM_RUNS } from "./fc";
-
-const STYLES: SeparatorStyle[] = [
-  { decimal: ".", thousands: "," },
-  { decimal: ",", thousands: "." },
-  { decimal: ",", thousands: " " },
-  { decimal: ".", thousands: "'" },
-  { decimal: ".", thousands: "" },
-];
-const SIGNS: SignStyle[] = ["plain", "leading-minus", "trailing-minus", "parens", "dr", "cr"];
 
 describe("P-AMT parseAmount round-trip", () => {
   it("recovers minor units and sign for every exponent, separator style and sign marker", () => {
     fc.assert(
       fc.property(
-        fc.constantFrom(0, 2, 3),
+        exponent,
         fc.integer({ min: 0, max: 10 ** 13 }),
-        fc.constantFrom(...STYLES),
-        fc.constantFrom(...SIGNS),
+        separatorStyle,
+        signStyle,
         (exp, minor, style, sign) => {
           const parsed = parseAmount(formatAmount(minor, exp, style, sign), style, exp);
           const expected = signOf(sign);

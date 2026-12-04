@@ -15,3 +15,6 @@
 - `z.string().datetime()` from BUILD.md is written `z.iso.datetime()` because the first form is deprecated in zod 4.6 and lint fails on deprecated APIs.
 - `fingerprint()` is async because it uses Web Crypto `subtle.digest`, which exists in the worker, the browser and Node 22. Parsing already runs async in the worker.
 - `formatMoney` takes the domain `Money` shape (`amountMinor: number`, a safe integer) and also accepts `bigint` for sums that may exceed 2^53.
+
+- In `TIME_RE`, a zone suffix (Z or ±hh:mm) is accepted only after a time of day. Without that rule `01-03-2026` read `-2026` as an offset. P-DATE found this.
+- The P-MONEY monotonicity property bounds amounts to 10^8 minor units, so 10^8 × rate (< 10^4) × 10^3 (exponent gap) stays below 2^53. Overflow throws by design and has its own unit test.

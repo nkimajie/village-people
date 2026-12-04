@@ -2,9 +2,9 @@ import fc from "fast-check";
 import { describe, it } from "vitest";
 import { add, allocate } from "@/money/minor";
 import { convertMinor, parseRate } from "@/money/rational";
+import { decimalRate, exponent, ngnAmount as amount } from "./arbitraries";
 import { NUM_RUNS } from "./fc";
 
-const amount = fc.integer({ min: -(10 ** 12), max: 10 ** 12 }).map((amountMinor) => ({ amountMinor, currency: "NGN" }));
 
 describe("P-MONEY", () => {
   it("allocate sums exactly to the total", () => {
@@ -23,9 +23,9 @@ describe("P-MONEY", () => {
         // Bounded so every result stays a safe integer: 10^8 × 10^4 (rate) × 10^3 (exponent gap) < 2^53. Overflow is a unit test.
         fc.integer({ min: 0, max: 10 ** 8 }),
         fc.integer({ min: 0, max: 10 ** 8 }),
-        fc.stringMatching(/^[1-9]\d{0,3}\.\d{1,6}$/),
-        fc.constantFrom(0, 2, 3),
-        fc.constantFrom(0, 2, 3),
+        decimalRate,
+        exponent,
+        exponent,
         (a, b, rate, fromExp, toExp) => {
           const [lo, hi] = a <= b ? [a, b] : [b, a];
           const r = parseRate(rate);
