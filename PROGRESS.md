@@ -1,16 +1,16 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-04T17:59:06Z
+Last updated: 2026-12-04T17:59:38Z
 
 ## Current position
-Spec: i18n · Task: 5 · Status: TODO
+Spec: i18n · Task: 6 · Status: TODO
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
 | 1 | north-star | 13/14 | BLOCKED (task 14: first deploy) |
-| 2 | i18n | 4/9 | DOING |
+| 2 | i18n | 5/9 | DOING |
 | 3 | ingestion | 0/25 | TODO |
 | 4 | spirits-fx | 0/16 | TODO |
 | 5 | privacy-guard | 0/10 | TODO |
@@ -42,6 +42,7 @@ Spec: i18n · Task: 5 · Status: TODO
 | i18n#2 | DONE | 5d87681 | formatMoney from minor units via exact decimal strings; date/time/percent/month helpers |
 | i18n#3 | DONE | 9573cf7 | 427 keys x 3 locales from Part 1 §8 and §3.2; pt-PT written; all pcm and pt-PT flagged in _meta |
 | i18n#4 | DONE | 89de503 | parity, tested regex ICU slot parser (plural/select), pt-PT deny list, spirit digit rule, _meta keys and shape |
+| i18n#5 | DONE | 1e6b606 | real-file checks (spirit keys, roast absence, meta coverage) + failing fixtures |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |
