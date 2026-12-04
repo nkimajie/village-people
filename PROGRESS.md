@@ -1,17 +1,17 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-04T21:43:48Z
+Last updated: 2026-12-04T21:45:47Z
 
 ## Current position
-Spec: ingestion · Task: 6 · Status: TODO
+Spec: ingestion · Task: 7 · Status: TODO
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
 | 1 | north-star | 13/14 | BLOCKED (task 14: first deploy) |
 | 2 | i18n | 9/9 | DONE |
-| 3 | ingestion | 5/25 | DOING |
+| 3 | ingestion | 6/25 | DOING |
 | 4 | spirits-fx | 0/16 | TODO |
 | 5 | privacy-guard | 0/10 | TODO |
 | 6 | ai-router | 0/12 | TODO |
@@ -52,6 +52,7 @@ Spec: ingestion · Task: 6 · Status: TODO
 | ingestion#3 | DONE | ec22ef5 | parseDate (en/pt month names, times, AM/PM), inferOrder (inversions + country prior), tz, window; P-DATE at FC_RUNS=1000 |
 | ingestion#4 | DONE | 21378db | 23-table v1 schema from migrations registry, populate stamp, repos (settings/meta/files/transactions), demoDb, DbProvider, lifecycle |
 | ingestion#5 | DONE | 4f9e252 | prng, generator, 16 layouts, csv/xlsx/html-xls/pdf/scanned/sms renderers, catalog of 39 fixtures, byte-stable test |
+| ingestion#6 | DONE | ab8a016 | zod protocol, host router (password, cancel, typed errors), client with worker_crash + restart, grid cache; parse.worker.ts bound in task 23 |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |

@@ -13,7 +13,7 @@
      - `layouts/*.ts` (15 Tier A layouts + `lantern-mfb`)
      - `renderCsv.ts`, `renderXlsx.ts`, `renderPdf.ts`, `renderSms.ts`
      `scripts/make-specimens.ts` writes every variant in Part 2 §9.4. Add `tests/unit/specimen/stable.test.ts`.
-- [ ] 6. The worker and its RPC: `parse.worker.ts`, `client.ts`, progress events, and the `worker_crash` handling.
+- [x] 6. The worker and its RPC: `parse.worker.ts`, `client.ts`, progress events, and the `worker_crash` handling.
 - [ ] 7. `sniff.ts` with its tests.
 - [ ] 8. CSV: `csv/decode.ts`, `csv/readCsv.ts`, with tests and property P-CSV.
 - [ ] 9. Excel and HTML-as-xls: `excel/readWorkbook.ts` (date serials, HTML tables), with tests.
