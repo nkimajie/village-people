@@ -5,7 +5,7 @@
      - `categories.ts`
      - `fingerprint.ts`, with property test P-FP
 - [x] 2. Money: `src/money/minor.ts`, `currency.ts`, `rational.ts`, `parseAmount.ts`, `format.ts`. Unit tests include the ≥ 60-shape table. Properties P-AMT and P-MONEY.
-- [ ] 3. Dates: `src/dates/parseDate.ts`, `inferOrder.ts`, `tz.ts`, `window.ts`, with unit tests and property P-DATE.
+- [x] 3. Dates: `src/dates/parseDate.ts`, `inferOrder.ts`, `tz.ts`, `window.ts`, with unit tests and property P-DATE.
 - [ ] 4. Dexie: `src/db/db.ts` (the schema of Part 2 §4.14), `migrations.ts`, `repo/*.ts`, `demoDb.ts`, and `DbProvider`. Tests: `db/migrations.test.ts` and `db/demoIsolation.test.ts`.
 - [ ] 5. The specimen generator `src/specimen/*`:
      - `prng.ts`
