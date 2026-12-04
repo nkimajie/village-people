@@ -1,16 +1,16 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-04T20:04:30Z
+Last updated: 2026-12-04T20:05:03Z
 
 ## Current position
-Spec: i18n · Task: 8 · Status: TODO
+Spec: i18n · Task: 9 · Status: TODO
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
 | 1 | north-star | 13/14 | BLOCKED (task 14: first deploy) |
-| 2 | i18n | 7/9 | DOING |
+| 2 | i18n | 8/9 | DOING |
 | 3 | ingestion | 0/25 | TODO |
 | 4 | spirits-fx | 0/16 | TODO |
 | 5 | privacy-guard | 0/10 | TODO |
@@ -45,6 +45,7 @@ Spec: i18n · Task: 8 · Status: TODO
 | i18n#5 | DONE | 1e6b606 | real-file checks (spirit keys, roast absence, meta coverage) + failing fixtures |
 | i18n#6 | DONE | 799ceb3 | rule built in north-star#4; edge-case tests added (accents, symbols, aria-hidden false, fragments) |
 | i18n#7 | DONE | 2a78519 | setLocale action + Dexie settings.locale + router.refresh; settings repo with zod on read and write |
+| i18n#8 | DONE | 2a78519 | e2e on all 4 projects: html lang, cookie, Dexie row, reload, unknown-cookie fallback |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |
