@@ -1,16 +1,16 @@
 # PROGRESS — Village People: Who Dey Chop My Money?
 Live URL: not yet deployed
 Repo: https://github.com/nkimajie/village-people
-Last updated: 2026-12-04T16:19:27Z
+Last updated: 2026-12-04T17:56:30Z
 
 ## Current position
-Spec: i18n · Task: 3 · Status: DOING (task 10 next; task 14 BLOCKED)
+Spec: i18n · Task: 4 · Status: TODO
 
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
 | 1 | north-star | 11/14 | DOING (tasks 9, 10 TODO; 14 BLOCKED) |
-| 2 | i18n | 2/9 | DOING |
+| 2 | i18n | 3/9 | DOING |
 | 3 | ingestion | 0/25 | TODO |
 | 4 | spirits-fx | 0/16 | TODO |
 | 5 | privacy-guard | 0/10 | TODO |
@@ -40,6 +40,7 @@ Spec: i18n · Task: 3 · Status: DOING (task 10 next; task 14 BLOCKED)
 | north-star#10 | DONE | ed40d3c | sw.js from scripts/sw.template.js with sha; offline e2e passes on all 4 projects |
 | i18n#1 | DONE | 610e00a | next-intl without routing; cookie NEXT_LOCALE; html lang; strict onError via VP_STRICT_I18N |
 | i18n#2 | DONE | 5d87681 | formatMoney from minor units via exact decimal strings; date/time/percent/month helpers |
+| i18n#3 | DONE | 9573cf7 | 427 keys x 3 locales from Part 1 §8 and §3.2; pt-PT written; all pcm and pt-PT flagged in _meta |
 
 ## BLOCKED items
 | Item | Reason | Env vars / account action needed | Fallback in place |
