@@ -25,7 +25,15 @@ function sheetRows(ledger: SpecimenLedger, layout: LayoutDef, opts: XlsxOptions)
 }
 
 function workbook(ledger: SpecimenLedger, layout: LayoutDef, opts: XlsxOptions): XLSX.WorkBook {
-  const ws = XLSX.utils.aoa_to_sheet(sheetRows(ledger, layout, opts));
+  const rows = sheetRows(ledger, layout, opts);
+  const ws = XLSX.utils.aoa_to_sheet(rows);
+  if (opts.dateSerials === true) {
+    // Date serials only count as dates when the cell carries a date number format.
+    for (let r = 3; r < rows.length; r += 1) {
+      const cell = ws[XLSX.utils.encode_cell({ r, c: 0 })] as XLSX.CellObject | undefined;
+      if (cell !== undefined) cell.z = "dd/mm/yyyy";
+    }
+  }
   const wb = XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb, ws, "Statement");
   wb.Props = { Title: SPECIMEN_WATERMARK, Author: "Village People specimen generator", CreatedDate: FIXED_DATE, ModifiedDate: FIXED_DATE };
