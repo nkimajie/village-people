@@ -11,4 +11,8 @@
 
 ## Decisions made during build
 
-_(none yet)_
+- `messages/_meta.json` uses the canonical BUILD.md §0 shape `{ "<key>": { needsNativeReview, note } }` plus a `locales` array, because Part 1 §8.1 flags both pcm and pt-PT for the same key.
+- ICU slot parity is enforced for every key, so lines from Part 1 §3.2 were aligned where the languages had different slots: the Pidgin Fake Alert Ghost line gained `({unmatched_count})`; the English and pt-PT Midnight Spender lines spell out "eleven at night"/"four in the morning" instead of digits, which keeps the no-digits rule for spirit lines.
+- Per-currency spirit lines are objects: `spirits.kobo-termites.line.{NGN,default}` and `spirits.bush-baby.line.{NGN,EUR,default}`. Every other spirit `line` is a string.
+- Action message keys use the BanishKind. The "send monthly" pledge of the Currency Vampire (`corridor-hint` with `batch: true`) uses `actions.corridor-hint-batch`. Reminder presets share `actions.reminder` per spirit, because each spirit has one preset. The Odds Whisperer support link is `spirits.odds-whisperer.helpline`, since it is not a BanishKind.
+- Roast lines exist for every spirit except `odds-whisperer` and `bunk-shaker`.

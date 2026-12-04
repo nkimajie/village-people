@@ -1,1 +1,3418 @@
-{}
+{
+  "404.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "404.home": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "404.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "app.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "app.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "banish.cancel": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "banish.choose": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "banish.hold": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "banish.now": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "banish.pledge": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "banish.wants": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "blackout.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "burn.desc": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "burn.done": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "burn.hold": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "burn.now": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "burn.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "burn.type": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "burn.verify": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "burn.word": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "byok.forget": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "byok.note": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "byok.test": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "calm.feesNote": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "calm.in": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "calm.noTime": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "calm.out": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "calm.spiritShare": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "calm.table": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "calm.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "calm.toggle": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.answered_by": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.elders_badge": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.factTip": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.placeholder": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.s1": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.s2": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.s3": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.s4": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.s5": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "chat.send": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.categories": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.fx": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.lines": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.merchants": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.preview": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.profile": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.sleep": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.spirits": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.time": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "consent.wake": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "demo.badge": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "egg.danfo.1": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "egg.danfo.2": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "egg.danfo.3": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "egg.danfo.4": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "egg.danfo.5": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "egg.disclaimer": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "egg.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "egg.ojuju": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "\"ojuju\" used as a generic word only, never a character."
+  },
+  "egg.owl": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "egg.whistle": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "empty.banished": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "empty.chat": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "empty.goals": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "empty.history": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "empty.home": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "empty.spirits": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "empty.story": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.ai_cap": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.generic": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.network": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.parse": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.password": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.rate": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.retry": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.route": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.storage": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.tooBig": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "err.unsupported": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "export.cta": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "fd.ask": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "fd.confirm": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "fd.received": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "fd.ref": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "fd.sent": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "fd.spread": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "fd.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "fd.unpair": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "file.locked": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "file.needsHelp": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "file.page": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "file.reading": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "file.ready": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "file.scanned": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "fx.downgraded": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "gate.help": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "gate.label": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "gate.open": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "gate.skip": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "gate.wrong": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "goals.add": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "goals.delays": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "hero.h1": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "history.open": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "history.removed": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "history.rerun": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "history.sweep": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "hud.chopping": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "hud.confirmed": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "hud.perMonth": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "hud.pledged": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "hud.rescued": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "hud.year": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "ics.add": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "import.cta": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "knock.cancel": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "knock.open": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "knock.who": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "lang.changed": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "lang.prompt": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "lang.suggested": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "letter.copy": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "letter.download": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.1": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.10": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.11": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.12": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.2": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.3": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.4": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.5": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.6": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.7": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.8": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "load.9": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.about": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.goals": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.history": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.maigadi": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.more": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.offering": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.privacy": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.rescued": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.settings": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.tales": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "nav.village": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "offering.badge": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "offering.demo": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "offering.drop": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "offering.paste": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "offering.pasteAdd": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "offering.sub": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "offering.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "offline.banner": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "ok.banish": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "ok.confirmed": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "ok.family": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "ok.import": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "ok.income": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "ok.kept": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "ok.pledged": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "ok.returned": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "onb.back": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "onb.change": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "onb.confirm": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "onb.finale": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "onb.keepName": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "onb.next": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "onb.skip": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "onb.step": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "priv.north": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "priv.sweep": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "priv.sweep_note": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "privacy.promise.ai": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "privacy.promise.burn": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "privacy.promise.cta": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "privacy.promise.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "privacy.readFull": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "proverb.coat": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "proverb.condition": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "proverb.cowrie": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Proverb attribution and wording."
+  },
+  "proverb.monkey": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin proverb: confirm wording."
+  },
+  "proverb.purse": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "rescued.explain": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "rescued.undo": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.announce": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.biggest": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.cta": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.ctaLong": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.found": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.hold": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.none": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.part": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.quiet": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.skip": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.spiritHere": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scan.wakeNow": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scanned.consent": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scanned.export": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scanned.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scanned.vision": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scribe.confidence": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scribe.guess": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scribe.once": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scribe.save": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scribe.tip": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "scribe.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.ai": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.autoPicked": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.calmTheme": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.data": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.defaultView": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.effects": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.experience": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.haptics": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.hideAmounts": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.knock": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.language": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.redraw": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.rename": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.restoreName": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.riddle": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.shareAmounts": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.tilt": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.tone": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "set.watchman": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "share.amounts": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "share.done": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "share.feed": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "share.story": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "share.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.ask": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.askLine": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.delays": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.evidence": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.reference": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.setGoal": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.showAll": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.support": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.thisMonth": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.weeks": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sheet.year": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "shell.skip": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "shell.skipTotals": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sound.off": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sound.on": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "sound.toggle": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bunk-shaker.actions.reminder.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bunk-shaker.actions.reminder.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bunk-shaker.actions.repayment-plan.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bunk-shaker.actions.repayment-plan.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bunk-shaker.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bunk-shaker.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bunk-shaker.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bunk-shaker.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bunk-shaker.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.actions.bundle-hint.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.actions.bundle-hint.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.actions.cap.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.actions.cap.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.line.EUR": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.line.NGN": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.line.default": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.bush-baby.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.actions.corridor-hint-batch.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.actions.corridor-hint-batch.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.actions.corridor-hint.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.actions.corridor-hint.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.actions.reminder.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.actions.reminder.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.currency-vampire.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.echo-debit.actions.dispute-letter.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.echo-debit.actions.dispute-letter.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.echo-debit.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.echo-debit.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.echo-debit.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.echo-debit.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.echo-debit.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.echo-debit.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.actions.dispute-letter.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.actions.dispute-letter.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.actions.verify-checklist.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.actions.verify-checklist.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.fake-alert-ghost.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.actions.cash-envelope.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.actions.cash-envelope.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.actions.cash-log.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.actions.cash-log.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.harmattan-haze.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.actions.alert-switch.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.actions.alert-switch.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.actions.batch-transfers.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.actions.batch-transfers.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.actions.dispute-letter.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.actions.dispute-letter.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.actions.intra-bank-hint.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.actions.intra-bank-hint.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.line.NGN": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.line.default": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.kobo-termites.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.actions.cancel-guide.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.actions.cancel-guide.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.actions.reminder.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.actions.reminder.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.creep": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.madam-debit-debit.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.actions.cap.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.actions.cap.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.actions.curfew.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.actions.curfew.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.actions.reminder.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.actions.reminder.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.midnight-spender.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.actions.cap.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.actions.cap.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.actions.reminder.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.actions.reminder.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.mr-all-of-you.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.actions.deposit-cap.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.actions.deposit-cap.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.actions.reminder.body": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.actions.reminder.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.aliases": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.description": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.helpline": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.line": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.name": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "spirits.odds-whisperer.why": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "state.kept": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "state.new": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "state.pledged": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "state.rescued": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "state.returned": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "state.seen": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "state.uncertain": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "still.desc": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "still.toggle": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tag.main": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tag.sub": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.call": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Story-call formula; check it reads naturally as a storyteller opening."
+  },
+  "tales.cover": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.kurunkus": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Hausa storyteller closing word: confirm spelling and use."
+  },
+  "tales.kurunkusTip": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Explains the Hausa closing word: confirm accuracy."
+  },
+  "tales.list": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.next": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.p2": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.p3": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.p5": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.p6": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.pageOf": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.prev": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.refrain": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.response": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Audience reply to the story call."
+  },
+  "tales.riddle.1.a": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.1.q": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.2.a": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.2.q": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.3.a": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.3.q": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.4.a": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.4.q": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.5.a": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.5.q": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.6.a": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.6.q": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.skip": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.riddle.title": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.river": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.sing": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tales.toldBy": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tone.gentle": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tone.roast": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tone.roastCancel": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tone.roastConfirm": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tone.roastLimit": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "tone.straight": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "triage.banish": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "triage.keep": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "triage.notSure": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "village.allLamps": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "village.ask": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "village.lanternFound": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "village.list": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "village.replay": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "village.toggle": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  },
+  "village.tooltip": {
+    "needsNativeReview": true,
+    "locales": [
+      "pcm",
+      "pt-PT"
+    ],
+    "note": "Pidgin: Lagos/Warri-neutral, no religious words. pt-PT: tu-form and Portugal vocabulary."
+  }
+}

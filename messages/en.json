@@ -1,1 +1,651 @@
-{}
+{
+  "404": {
+    "body": "Maybe a spirit moved the signpost. Let's go back to the compound.",
+    "home": "Back to the village",
+    "title": "This path isn't on the village map"
+  },
+  "app": {
+    "name": "Village People",
+    "title": "Village People: Who Dey Chop My Money?"
+  },
+  "banish": {
+    "cancel": "Cancel",
+    "choose": "Choose your weapon",
+    "hold": "Hold to banish",
+    "now": "Banish now",
+    "pledge": "Pledge {amount}/month",
+    "wants": "{twinName} wants to:"
+  },
+  "blackout": {
+    "line": "NEPA took the light!"
+  },
+  "burn": {
+    "desc": "Delete everything on this device: statements, spirits, chats, profile, settings. This cannot be undone.",
+    "done": "It's finished. Nothing remains on this device.",
+    "hold": "Hold to burn",
+    "now": "Burn now",
+    "title": "Burn the Village",
+    "type": "Type {word} to continue",
+    "verify": "{n} records remain",
+    "word": "BURN"
+  },
+  "byok": {
+    "forget": "Forget key",
+    "note": "Kept only for this tab (sessionStorage). Sent with each request to our server, used once, never stored.",
+    "test": "Test key"
+  },
+  "calm": {
+    "feesNote": "Fee rules are reference values verified on {date}. Check your bank's current tariff.",
+    "in": "Money in",
+    "noTime": "No time-of-day in this statement, so the Midnight Spender can't be checked.",
+    "out": "Money out",
+    "spiritShare": "Spirits' share: {amount} ({pct} of money out)",
+    "table": "Show as table",
+    "title": "Your money, plainly",
+    "toggle": "Off the drama, show me numbers"
+  },
+  "chat": {
+    "answered_by": "Answered by {label}",
+    "elders_badge": "The Elders answer",
+    "factTip": "Calculated from your statement",
+    "placeholder": "Ask {twinName} about your money…",
+    "s1": "Who chopped the most this month?",
+    "s2": "How much did the vampire take from Mama's money?",
+    "s3": "Should I cancel Netflix?",
+    "s4": "Explain this charge",
+    "s5": "Make me a plan for my goal",
+    "send": "Send"
+  },
+  "consent": {
+    "categories": "Category totals",
+    "fx": "FX spread percentages",
+    "lines": "Redacted lines, only when you tap \"Ask about this line\"",
+    "merchants": "Merchant names on the allowlist",
+    "preview": "See exactly what we send",
+    "profile": "Profile buckets (never exact income)",
+    "sleep": "Keep {twinName} asleep",
+    "spirits": "Spirit totals and counts",
+    "time": "Spending by time of day",
+    "title": "What {twinName} sees",
+    "wake": "Wake {twinName}"
+  },
+  "demo": {
+    "badge": "Demo village"
+  },
+  "egg": {
+    "danfo": {
+      "1": "No condition is permanent. Not even your SMS charges.",
+      "2": "Small small, the termites finish the house.",
+      "3": "Shine your eye before you release goods.",
+      "4": "Who dey chop my money? Na charges, apps and habits.",
+      "5": "The lantern no dey lie."
+    },
+    "disclaimer": "We do not really mean, we do not really mean, that this is financial advice.",
+    "name": "Calling your name twice, so you know it's me, not a spirit. {name}! {name}!",
+    "ojuju": "That's no ojuju you see. It's your SMS alert charge.",
+    "owl": "Olu the Owl only watches money. Leave the birds alone.",
+    "whistle": "Who is whistling?! You'll call spirits… oh, you called a subscription."
+  },
+  "empty": {
+    "banished": "Nothing banished yet. The lantern is waiting.",
+    "chat": "{twinName} is at the gate. Ask anything about your money.",
+    "goals": "No goal in the granary yet. What are you saving for?",
+    "history": "No past moons yet.",
+    "home": "The village is quiet. Too quiet. Drop a statement.",
+    "spirits": "No spirits yet. They're shy until they see numbers.",
+    "story": "No moonlight story yet. Every month gets its tale."
+  },
+  "err": {
+    "ai_cap": "The elders are resting tonight. Here's their written answer.",
+    "generic": "Something knocked and ran away. Try again.",
+    "network": "NEPA took the network too. Your data is safe here.",
+    "parse": "This file is speaking in tongues. Map the columns with me?",
+    "password": "It's locked. Enter the password. It stays on this phone.",
+    "rate": "Easy, easy. Even spirits queue. Try again in {sec}s.",
+    "retry": "Try again",
+    "route": "Something broke. Not your fault.",
+    "storage": "Your browser won't let us store data here (private mode or full storage). The village needs a little room.",
+    "tooBig": "This file is too heavy for the calabash (max 25 MB). Export a shorter date range.",
+    "unsupported": "We don't know this bank's handwriting yet. Teach us once, we remember."
+  },
+  "export": {
+    "cta": "Take your bones with you"
+  },
+  "fd": {
+    "ask": "How much did Mama receive?",
+    "confirm": "Yes, that's Mama's money",
+    "received": "Received {amount}",
+    "ref": "Reference rate (Frankfurter): {rate}",
+    "sent": "Sent {amount}",
+    "spread": "Lost on the way: {pct}",
+    "title": "Family Duty",
+    "unpair": "This isn't family money"
+  },
+  "file": {
+    "locked": "Locked",
+    "needsHelp": "Help me map",
+    "page": "Page {page} of {pages}",
+    "reading": "Reading…",
+    "ready": "Ready",
+    "scanned": "Photo statement"
+  },
+  "fx": {
+    "downgraded": "Village went quiet to save your battery."
+  },
+  "gate": {
+    "help": "Often your date of birth or account number, as your bank told you. We never store it.",
+    "label": "Statement password",
+    "open": "Open the gate",
+    "skip": "Skip this file",
+    "wrong": "That key doesn't fit. Try again."
+  },
+  "goals": {
+    "add": "Add a goal",
+    "delays": "Spirits delay this by {weeks} weeks"
+  },
+  "hero": {
+    "h1": "Who dey chop my money?"
+  },
+  "history": {
+    "open": "Open this month",
+    "removed": "{n} records removed",
+    "rerun": "Re-run detectors",
+    "sweep": "Sweep this upload"
+  },
+  "hud": {
+    "chopping": "Spirits chopping",
+    "confirmed": "Confirmed {amount}",
+    "perMonth": "{amount} / month",
+    "pledged": "Pledged {amount}",
+    "rescued": "Money Rescued",
+    "year": "≈ {amount} a year"
+  },
+  "ics": {
+    "add": "Add to calendar"
+  },
+  "import": {
+    "cta": "Import"
+  },
+  "knock": {
+    "cancel": "I'm not home",
+    "open": "It's me, open the door",
+    "who": "Who is that?"
+  },
+  "lang": {
+    "changed": "Now we talk in English.",
+    "prompt": "Choose your language",
+    "suggested": "Suggested"
+  },
+  "letter": {
+    "copy": "Copy",
+    "download": "Download"
+  },
+  "load": {
+    "1": "Story, story… the village is gathering.",
+    "10": "Unlocking the PDF. The spirits locked it, not us.",
+    "11": "Village people move any time. They don't wait for night.",
+    "12": "Drumming the village awake…",
+    "2": "Lighting the lantern…",
+    "3": "NEPA took the light. Hold on, gen is starting.",
+    "4": "Counting every kobo. Even the shy ones.",
+    "5": "The owl is reading your statement. Quietly.",
+    "6": "Harmattan is thick today. Wiping the dust…",
+    "7": "Asking the termites how much they ate.",
+    "8": "Listening for heel clicks… debit… debit…",
+    "9": "Your file never leaves this phone. Only the lantern sees it."
+  },
+  "nav": {
+    "about": "About",
+    "goals": "The Granary",
+    "history": "Past Moons",
+    "maigadi": "{twinName}",
+    "more": "More",
+    "offering": "Offering",
+    "privacy": "Privacy",
+    "rescued": "Money Rescued",
+    "settings": "Settings",
+    "tales": "Tales",
+    "village": "Village"
+  },
+  "offering": {
+    "badge": "Raw file stays on this device",
+    "demo": "Try the Demo Village",
+    "drop": "Drop statements",
+    "paste": "Paste alerts",
+    "pasteAdd": "Add these alerts",
+    "sub": "PDF, Excel, CSV or pasted alerts. Many files at once is fine.",
+    "title": "Bring your statement"
+  },
+  "offline": {
+    "banner": "You're offline. The village still works; only {twinName} is asleep."
+  },
+  "ok": {
+    "banish": "UP NEPA! The light is back. {spirit} has gone.",
+    "confirmed": "Confirmed: {spirit} did not come back. {amount} rescued.",
+    "family": "{amount} reached home. That's not a spirit, that's love.",
+    "import": "Door opened. {n} transactions came in to greet you.",
+    "income": "Your palm was scratching? Money landed: {amount}.",
+    "kept": "Kept. {spirit} is a friend now.",
+    "pledged": "Pledged: {amount}/month. Next upload, we confirm.",
+    "returned": "{spirit} came back. No wahala, try another weapon."
+  },
+  "onb": {
+    "back": "Back",
+    "change": "Change it",
+    "confirm": "That's me!",
+    "finale": "Is this you?",
+    "keepName": "Keep \"Maigadi\"",
+    "next": "Next",
+    "skip": "Skip",
+    "step": "Step {n} of {total}"
+  },
+  "priv": {
+    "north": "The raw file never leaves your device.",
+    "sweep": "Sweep the Compound",
+    "sweep_note": "Here, sweeping at night won't sweep your money away. Only your data."
+  },
+  "privacy": {
+    "promise": {
+      "ai": "If you wake Maigadi (our AI), only totals or redacted lines go out, never your file. You choose.",
+      "burn": "Burn the Village anytime: one button deletes everything on this device.",
+      "cta": "Open the gate",
+      "title": "Before we open the gate"
+    },
+    "readFull": "Read the full privacy notice"
+  },
+  "proverb": {
+    "coat": "Cut your coat according to your cloth.",
+    "condition": "No condition is permanent.",
+    "cowrie": "Whoever is patient with a cowrie will one day have thousands.",
+    "monkey": "Monkey dey work, baboon dey chop.",
+    "purse": "A heavy purse makes the heart light."
+  },
+  "rescued": {
+    "explain": "Pledged counts when you banish. Confirmed counts when your next statement proves the spirit didn't come back.",
+    "undo": "Undo"
+  },
+  "scan": {
+    "announce": "Village awake. {count} spirits found, costing {total} a month.",
+    "biggest": "The biggest one is still in the dark. Bring your lantern.",
+    "cta": "Wake the Village",
+    "ctaLong": "Wake the Village and see who's eating",
+    "found": "{count, plural, one {# spirit came} other {# spirits came}} out of your statement.",
+    "hold": "Hold to wake them. Brave one.",
+    "none": "No spirit came out. Either you're a saint or the file is empty.",
+    "part": "PART {n}. To be continued… on your next upload.",
+    "quiet": "The village is quiet. No spirit is eating your money this month.",
+    "skip": "Skip ritual",
+    "spiritHere": "{spirit} is here…",
+    "wakeNow": "Wake now"
+  },
+  "scanned": {
+    "consent": "I agree to send up to 5 page images of this statement to {provider} to read it. The images include everything on the page.",
+    "export": "Export the e-statement from your app",
+    "title": "This statement is a photo, not text",
+    "vision": "Send page images to {provider}"
+  },
+  "scribe": {
+    "confidence": "Confidence {pct}",
+    "guess": "Ask {twinName} to guess",
+    "once": "Use once",
+    "save": "Save and remember",
+    "tip": "Tell me which column is which. I'll remember this bank's handwriting.",
+    "title": "Village Scribe"
+  },
+  "set": {
+    "ai": "AI",
+    "autoPicked": "Auto picked: {tier}",
+    "calmTheme": "Calm theme",
+    "data": "Data",
+    "defaultView": "Default view",
+    "effects": "Village effects",
+    "experience": "Experience",
+    "haptics": "Haptics",
+    "hideAmounts": "Hide amounts on screen",
+    "knock": "Knock before import",
+    "language": "Language",
+    "redraw": "Redraw silhouette",
+    "rename": "Rename your watchman",
+    "restoreName": "Restore Maigadi",
+    "riddle": "Riddle before story",
+    "shareAmounts": "Show amounts on share cards by default",
+    "tilt": "Tilt parallax",
+    "tone": "Tone",
+    "watchman": "Watchman"
+  },
+  "share": {
+    "amounts": "Show amounts",
+    "done": "Shared. The village is proud.",
+    "feed": "Feed (4:5)",
+    "story": "Story (9:16)",
+    "title": "Share this tale"
+  },
+  "sheet": {
+    "ask": "Ask {twinName} about this",
+    "askLine": "Ask about this line",
+    "delays": "Delays \"{goal}\" by",
+    "evidence": "Lines the spirit ate",
+    "reference": "reference · verified {date}",
+    "setGoal": "Set a goal",
+    "showAll": "Show all {n}",
+    "support": "Money pressure is heavy. You are not alone. Talk to someone if you need to.",
+    "thisMonth": "This month",
+    "weeks": "{weeks, plural, one {# week} other {# weeks}}",
+    "why": "Why we think so",
+    "year": "A year"
+  },
+  "shell": {
+    "skip": "Skip to main content",
+    "skipTotals": "Skip to totals"
+  },
+  "sound": {
+    "off": "Sound: off",
+    "on": "Sound: on",
+    "toggle": "Village sound: off. Tap to wake the drums."
+  },
+  "spirits": {
+    "bunk-shaker": {
+      "actions": {
+        "reminder": {
+          "body": "A calendar reminder 3 days before each repayment is due.",
+          "title": "Due-date reminder"
+        },
+        "repayment-plan": {
+          "body": "Order your debts by cost, highest first. You enter the balances. This is not financial advice.",
+          "title": "Make a repayment plan"
+        }
+      },
+      "aliases": "loan interest, late fees, overdraft, BNPL",
+      "description": "You borrowed a little. Now something shakes your bed every month.",
+      "line": "You borrowed small. I shake your bed every month: {interest_total} in interest and late fees.",
+      "name": "The Bunk Shaker",
+      "why": "These are interest lines, late fees, overdraft charges or repayments above the amount borrowed."
+    },
+    "bush-baby": {
+      "actions": {
+        "bundle-hint": {
+          "body": "A monthly bundle would have cost {bundle_cost}. Difference: {bundle_saving}.",
+          "title": "Buy a monthly bundle"
+        },
+        "cap": {
+          "body": "Set a monthly limit for small top-ups.",
+          "title": "Top-up cap"
+        }
+      },
+      "aliases": "airtime top-ups, data bundles, micro transfers",
+      "description": "It cries for 'just a little more', again and again, until the month is gone.",
+      "line": {
+        "EUR": "Just €5… just one more… ({micro_count} times — {micro_total}).",
+        "NGN": "Just ₦500… just one more… ({micro_count} times — {micro_total}).",
+        "default": "Just a little… just one more… ({micro_count} times — {micro_total})."
+      },
+      "name": "The Crying Bush Baby",
+      "roast": "Waah! Waah! Just one more top-up! {micro_count} times. I'm a professional.",
+      "why": "You made {micro_count} small payments under {threshold} for airtime, data, cash-out fees or tiny transfers."
+    },
+    "currency-vampire": {
+      "actions": {
+        "corridor-hint-batch": {
+          "body": "Send once a month instead of {send_count} times. Fewer transfers, fewer fees.",
+          "title": "Send monthly"
+        },
+        "corridor-hint": {
+          "body": "Your cheapest route last month was {provider} at {spread_pct}. Send through it next time.",
+          "title": "Use your cheapest route"
+        },
+        "reminder": {
+          "body": "A calendar reminder on your usual send day, so you can compare rates first.",
+          "title": "Send-day reminder"
+        }
+      },
+      "aliases": "FX spread, exchange rate loss, remittance fees",
+      "description": "It drinks the gap between the rate you see and the rate Mama gets.",
+      "line": "You sent love home. I took {fx_loss} on the way.",
+      "name": "The Currency Vampire",
+      "roast": "Love went home, I took my cut. {fx_loss}. You call that a cheap transfer?",
+      "why": "We compared what you sent with the reference rate (Frankfurter) on each day and with what arrived. Only the spread and the fees count, never the money itself."
+    },
+    "echo-debit": {
+      "actions": {
+        "dispute-letter": {
+          "body": "A ready letter listing each duplicate pair, asking for a refund.",
+          "title": "Dispute the duplicate"
+        }
+      },
+      "aliases": "duplicate charge, double debit",
+      "description": "Once is a charge. Twice is me.",
+      "line": "Once is a charge. Twice is me. {dup_count} echoes, {dup_total}.",
+      "name": "The Echo Debit",
+      "roast": "Echo… echo… you paid twice and didn't even notice. {dup_total}.",
+      "why": "The same amount went to the same merchant twice within {hours} hours, and it is not a known repeat."
+    },
+    "fake-alert-ghost": {
+      "actions": {
+        "dispute-letter": {
+          "body": "A ready letter asking your bank to reverse the failed transfer.",
+          "title": "Claim the reversal"
+        },
+        "verify-checklist": {
+          "body": "Five quick checks in your bank app before you hand over anything.",
+          "title": "Check before you release goods"
+        }
+      },
+      "aliases": "fake credit alert, unreversed transfer, scam alert",
+      "description": "It looks like money. It sounds like money. It never lands.",
+      "line": "You saw me. Your bank never did. {unmatched_count} alerts, {unmatched_total} that never landed.",
+      "name": "The Fake Alert Ghost",
+      "roast": "Ding! Credit alert! Psych. {unmatched_total} of pure air.",
+      "why": "These alerts have no matching credit on your statement within {days} days, or a failed transfer was never reversed."
+    },
+    "harmattan-haze": {
+      "actions": {
+        "cash-envelope": {
+          "body": "Set a weekly cash limit and keep to it.",
+          "title": "Weekly cash envelope"
+        },
+        "cash-log": {
+          "body": "Quickly note what cash went on. It stays on this device and clears the haze next scan.",
+          "title": "Log your cash"
+        }
+      },
+      "aliases": "cash withdrawals, ATM, POS cash-out",
+      "description": "A dry, dusty wind. Cash walks into it and nobody sees where it goes.",
+      "line": "{cash_total} went into the dust. Even I don't know where.",
+      "name": "The Harmattan Haze",
+      "roast": "{cash_total} vanished. Even the dust is asking questions.",
+      "why": "Cash withdrawals were {cash_share} of your money out, above the {threshold} line, with nothing showing where they went."
+    },
+    "kobo-termites": {
+      "actions": {
+        "alert-switch": {
+          "body": "Turn off paid SMS alerts and use email or in-app alerts. Email alerts are reported free in Nigeria (reference).",
+          "title": "Switch alerts to email or app"
+        },
+        "batch-transfers": {
+          "body": "Fewer, larger transfers mean fewer transfer fees.",
+          "title": "Batch your transfers"
+        },
+        "dispute-letter": {
+          "body": "A ready letter asking your bank to explain or refund these charges.",
+          "title": "Ask the bank to refund"
+        },
+        "intra-bank-hint": {
+          "body": "Transfers inside the same bank can be cheaper, and some are exempt from stamp duty where the rules allow.",
+          "title": "Use same-bank transfers"
+        }
+      },
+      "aliases": "bank charges, fees, SMS charges, stamp duty",
+      "description": "They eat the post of your house, one tiny bite at a time.",
+      "line": {
+        "NGN": "Small small. ₦4 here, ₦50 there. We ate {fees_total} this month.",
+        "default": "Small small. A fee here, a fee there. We ate {fees_total} this month."
+      },
+      "name": "The Small-Small Termites",
+      "roast": "We're tiny, you're busy, and the bank is happy. {fees_total}.",
+      "why": "These lines match bank fee rules (SMS alerts, stamp duty, transfer fees, VAT on fees, maintenance, ATM). Each rule is a reference value verified on {date}."
+    },
+    "madam-debit-debit": {
+      "actions": {
+        "cancel-guide": {
+          "body": "Step-by-step cancel guide for {merchant}.",
+          "title": "Cancel it"
+        },
+        "reminder": {
+          "body": "A calendar reminder 3 days before {merchant} renews, so you decide in time.",
+          "title": "Renewal reminder"
+        }
+      },
+      "aliases": "subscriptions, recurring payments, renewals",
+      "creep": "Debit… debit…",
+      "description": "Every month, same time, you hear her heels: debit… debit…",
+      "line": "Every month, same time. Debit… debit… You no even hear me again.",
+      "name": "Madam Debit-Debit",
+      "roast": "Debit… debit… I've been charging you so long I should get a pension. {sub_total}.",
+      "why": "The same merchant charged a similar amount (within {tolerance}) every {interval} days, at least {min_count} times."
+    },
+    "midnight-spender": {
+      "actions": {
+        "cap": {
+          "body": "Set a monthly limit for late-night spending.",
+          "title": "Late-night cap"
+        },
+        "curfew": {
+          "body": "A nightly bedtime reminder at {time} and a pledge to keep these merchants closed after dark.",
+          "title": "Card curfew"
+        },
+        "reminder": {
+          "body": "A reminder to wait until morning before buying.",
+          "title": "Cool-down reminder"
+        }
+      },
+      "aliases": "late-night spending, impulse buys",
+      "description": "It wakes when you should be sleeping and your card is still awake.",
+      "line": "While you slept-ish, I shopped. {night_total} between eleven at night and four in the morning.",
+      "name": "The Midnight Spender",
+      "roast": "Your card has a nightlife and you're not invited. {night_total}.",
+      "why": "These are discretionary card payments made between {from} and {to}, in your statement's time zone. Bills and family money are left out."
+    },
+    "mr-all-of-you": {
+      "actions": {
+        "cap": {
+          "body": "Set a weekly limit for delivery orders.",
+          "title": "Weekly delivery cap"
+        },
+        "reminder": {
+          "body": "A weekly calendar reminder on the day you choose to cook.",
+          "title": "Cook-day reminder"
+        }
+      },
+      "aliases": "food delivery, eating out, takeaway",
+      "description": "He renamed himself 'All of you', so every feast is his.",
+      "line": "They said the feast was for 'all of you'. I'm All-Of-You. {food_total}.",
+      "name": "Mr All-Of-You",
+      "roast": "The delivery rider knows your gate better than your friends do. {food_total}.",
+      "why": "Food delivery and eating out came to {food_total}, above your usual level of {baseline}."
+    },
+    "odds-whisperer": {
+      "actions": {
+        "deposit-cap": {
+          "body": "Set a monthly limit for betting deposits.",
+          "title": "Deposit cap"
+        },
+        "reminder": {
+          "body": "A calendar reminder to take a break before the next deposit.",
+          "title": "Cool-off reminder"
+        }
+      },
+      "aliases": "betting, gambling, sports betting",
+      "description": "It whispers 'one more ticket' until the month is quiet.",
+      "helpline": "If betting feels hard to stop, talk to someone. Free, confidential help is available.",
+      "line": "One more ticket… This month you put in {bet_in}, got back {bet_out}.",
+      "name": "The Odds Whisperer",
+      "why": "Deposits to betting sites minus withdrawals from them came to a net outflow this month."
+    }
+  },
+  "state": {
+    "kept": "Kept",
+    "new": "New",
+    "pledged": "Pledged {amount}/month",
+    "rescued": "Rescued {amount}/month",
+    "returned": "Came back",
+    "seen": "Seen before",
+    "uncertain": "Not sure"
+  },
+  "still": {
+    "desc": "Stop all moving effects",
+    "toggle": "Still village"
+  },
+  "tag": {
+    "main": "Your village people no be person. Na charges, apps and habits.",
+    "sub": "Drop any bank statement. Wake the village. See who dey chop your money."
+  },
+  "tales": {
+    "call": "Story, story!",
+    "cover": "Tales by Moonlight: The Month of {biggest_spirit}",
+    "kurunkus": "Kurunkus.",
+    "kurunkusTip": "Hausa storyteller's \"the end\"",
+    "list": "Read as list",
+    "next": "Next page",
+    "p2": "Once upon a time, in the month of {month}, a {occupation_bucket} with a dream of {goal_name} lived in a village with {spirit_count} spirits.",
+    "p3": "But every night, {biggest_spirit} came. It took {biggest_amount}…",
+    "p5": "{hero_name} lifted the lantern. {banished_count} spirits fled. {rescued_confirmed} came back home, and {rescued_pledged} was promised.",
+    "p6": "And that is why {biggest_spirit} now walks with a cracked shell. Moral: {proverb}. And so my story ends.",
+    "pageOf": "Page {n} of {total}",
+    "prev": "Previous page",
+    "refrain": "Village people, una don hear? Our money no go waka again!",
+    "response": "Story!",
+    "riddle": {
+      "1": {
+        "a": "A subscription",
+        "q": "What eats every month, has no mouth, and you invited it yourself?"
+      },
+      "2": {
+        "a": "Bank charges",
+        "q": "What is small, comes many times, and empties a big pot?"
+      },
+      "3": {
+        "a": "The FX spread",
+        "q": "What crosses the river with your money but never reaches home?"
+      },
+      "4": {
+        "a": "A fake alert",
+        "q": "What shouts \"credit!\" but brings nothing?"
+      },
+      "5": {
+        "a": "A duplicate charge",
+        "q": "What visits twice but should come once?"
+      },
+      "6": {
+        "a": "Untracked cash",
+        "q": "What goes into the dust and leaves no footprints?"
+      },
+      "skip": "Skip riddle",
+      "title": "A riddle before the story"
+    },
+    "river": "How Mama's money crossed the river",
+    "sing": "Sing",
+    "toldBy": "Told by {twinName}"
+  },
+  "tone": {
+    "gentle": "Gentle",
+    "roast": "Roast mode: Maigadi will not hold back. (No insults, just truth.)",
+    "roastCancel": "No, gentle",
+    "roastConfirm": "Roast me",
+    "roastLimit": "Roast never touches betting or loans.",
+    "straight": "Straight-talk"
+  },
+  "triage": {
+    "banish": "Banish",
+    "keep": "Keep · it's not a leak",
+    "notSure": "Not sure"
+  },
+  "village": {
+    "allLamps": "All lamps on",
+    "ask": "Ask {twinName}",
+    "lanternFound": "What the lantern found",
+    "list": "See spirits as a list",
+    "replay": "Replay the wake",
+    "toggle": "Wake the Village",
+    "tooltip": "{monthly}/month · {yearly}/year · delays \"{goal}\" by {weeks} weeks"
+  }
+}

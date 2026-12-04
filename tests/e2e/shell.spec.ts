@@ -9,7 +9,7 @@ test("home renders the brand shell", async ({ page }) => {
 test("unknown routes show the in-world 404", async ({ page }) => {
   const res = await page.goto("/nowhere-in-this-village");
   expect(res?.status()).toBe(404);
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("This compound no dey here");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("This path isn't on the village map");
   await page.getByRole("link", { name: "Back to the village" }).click();
   await expect(page).toHaveURL("/");
 });

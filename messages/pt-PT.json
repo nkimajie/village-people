@@ -1,1 +1,651 @@
-{}
+{
+  "404": {
+    "body": "Talvez um espírito tenha mudado a placa. Vamos voltar ao terreiro.",
+    "home": "Voltar à aldeia",
+    "title": "Este caminho não está no mapa da aldeia"
+  },
+  "app": {
+    "name": "Village People",
+    "title": "Village People: Who Dey Chop My Money?"
+  },
+  "banish": {
+    "cancel": "Cancelar",
+    "choose": "Escolhe a tua arma",
+    "hold": "Mantém premido para banir",
+    "now": "Banir agora",
+    "pledge": "Prometer {amount}/mês",
+    "wants": "O {twinName} quer:"
+  },
+  "blackout": {
+    "line": "A NEPA levou a luz!"
+  },
+  "burn": {
+    "desc": "Apagar tudo neste dispositivo: extratos, espíritos, conversas, perfil, definições. Isto não pode ser desfeito.",
+    "done": "Acabou. Não resta nada neste dispositivo.",
+    "hold": "Mantém premido para queimar",
+    "now": "Queimar agora",
+    "title": "Queimar a Aldeia",
+    "type": "Escreve {word} para continuar",
+    "verify": "{n} registos restantes",
+    "word": "QUEIMAR"
+  },
+  "byok": {
+    "forget": "Esquecer chave",
+    "note": "Guardada só neste separador (sessionStorage). Enviada com cada pedido ao nosso servidor, usada uma vez, nunca guardada.",
+    "test": "Testar chave"
+  },
+  "calm": {
+    "feesNote": "As regras de comissões são valores de referência verificados em {date}. Confirma o preçário atual do teu banco.",
+    "in": "Dinheiro que entrou",
+    "noTime": "Este extrato não tem hora do dia, por isso não dá para verificar o Gastador da Meia-Noite.",
+    "out": "Dinheiro que saiu",
+    "spiritShare": "Parte dos espíritos: {amount} ({pct} do dinheiro que saiu)",
+    "table": "Mostrar como tabela",
+    "title": "O teu dinheiro, sem rodeios",
+    "toggle": "Sem drama, mostra-me os números"
+  },
+  "chat": {
+    "answered_by": "Respondido por {label}",
+    "elders_badge": "A resposta dos Anciãos",
+    "factTip": "Calculado a partir do teu extrato",
+    "placeholder": "Pergunta ao {twinName} sobre o teu dinheiro…",
+    "s1": "Quem comeu mais este mês?",
+    "s2": "Quanto é que o vampiro tirou do dinheiro da Mãe?",
+    "s3": "Devo cancelar a Netflix?",
+    "s4": "Explica esta cobrança",
+    "s5": "Faz-me um plano para o meu objetivo",
+    "send": "Enviar"
+  },
+  "consent": {
+    "categories": "Totais por categoria",
+    "fx": "Percentagens da margem cambial",
+    "lines": "Linhas anonimizadas, só quando tocas em \"Perguntar sobre esta linha\"",
+    "merchants": "Nomes de comerciantes da lista permitida",
+    "preview": "Vê exatamente o que enviamos",
+    "profile": "Escalões do perfil (nunca o rendimento exato)",
+    "sleep": "Deixar o {twinName} a dormir",
+    "spirits": "Totais e contagens dos espíritos",
+    "time": "Gastos por hora do dia",
+    "title": "O que o {twinName} vê",
+    "wake": "Acordar o {twinName}"
+  },
+  "demo": {
+    "badge": "Aldeia de demonstração"
+  },
+  "egg": {
+    "danfo": {
+      "1": "Nenhuma condição é permanente. Nem as tuas comissões de SMS.",
+      "2": "Pouco a pouco, as térmitas acabam com a casa.",
+      "3": "Abre bem os olhos antes de entregares a mercadoria.",
+      "4": "Quem anda a comer o meu dinheiro? Comissões, apps e hábitos.",
+      "5": "A lanterna não mente."
+    },
+    "disclaimer": "Não queremos mesmo dizer, não queremos mesmo dizer, que isto é aconselhamento financeiro.",
+    "name": "Chamo o teu nome duas vezes, para saberes que sou eu e não um espírito. {name}! {name}!",
+    "ojuju": "Isso que vês não é um ojuju. É a comissão do teu alerta por SMS.",
+    "owl": "A coruja Olu só vigia dinheiro. Deixa os pássaros em paz.",
+    "whistle": "Quem está a assobiar?! Vais chamar espíritos… ah, chamaste uma subscrição."
+  },
+  "empty": {
+    "banished": "Ainda nada foi banido. A lanterna está à espera.",
+    "chat": "O {twinName} está no portão. Pergunta qualquer coisa sobre o teu dinheiro.",
+    "goals": "Ainda não há objetivos no celeiro. Para que estás a poupar?",
+    "history": "Ainda não há luas passadas.",
+    "home": "A aldeia está calma. Calma demais. Larga um extrato.",
+    "spirits": "Ainda não há espíritos. São tímidos até verem números.",
+    "story": "Ainda não há conto ao luar. Cada mês tem o seu conto."
+  },
+  "err": {
+    "ai_cap": "Os anciãos estão a descansar esta noite. Aqui está a resposta escrita deles.",
+    "generic": "Alguém bateu à porta e fugiu. Tenta outra vez.",
+    "network": "A NEPA levou a rede também. Os teus dados estão seguros aqui.",
+    "parse": "Este ficheiro fala uma língua estranha. Mapeamos as colunas juntos?",
+    "password": "Está trancado. Escreve a palavra-passe. Fica neste telemóvel.",
+    "rate": "Calma, calma. Até os espíritos fazem fila. Tenta outra vez daqui a {sec}s.",
+    "retry": "Tentar outra vez",
+    "route": "Algo partiu. Não foi culpa tua.",
+    "storage": "O teu navegador não nos deixa guardar dados aqui (modo privado ou armazenamento cheio). A aldeia precisa de um pouco de espaço.",
+    "tooBig": "Este ficheiro é pesado demais para a cabaça (máx. 25 MB). Exporta um intervalo de datas mais curto.",
+    "unsupported": "Ainda não conhecemos a letra deste banco. Ensina-nos uma vez e lembramo-nos."
+  },
+  "export": {
+    "cta": "Leva os teus ossos contigo"
+  },
+  "fd": {
+    "ask": "Quanto é que a Mãe recebeu?",
+    "confirm": "Sim, é o dinheiro da Mãe",
+    "received": "Recebido {amount}",
+    "ref": "Taxa de referência (Frankfurter): {rate}",
+    "sent": "Enviado {amount}",
+    "spread": "Perdido pelo caminho: {pct}",
+    "title": "Dever de Família",
+    "unpair": "Isto não é dinheiro da família"
+  },
+  "file": {
+    "locked": "Bloqueado",
+    "needsHelp": "Ajuda-me a mapear",
+    "page": "Página {page} de {pages}",
+    "reading": "A ler…",
+    "ready": "Pronto",
+    "scanned": "Extrato em foto"
+  },
+  "fx": {
+    "downgraded": "A aldeia ficou mais calma para poupar a tua bateria."
+  },
+  "gate": {
+    "help": "Muitas vezes é a tua data de nascimento ou o número de conta, como o banco te disse. Nunca a guardamos.",
+    "label": "Palavra-passe do extrato",
+    "open": "Abrir o portão",
+    "skip": "Saltar este ficheiro",
+    "wrong": "Essa chave não serve. Tenta outra vez."
+  },
+  "goals": {
+    "add": "Adicionar um objetivo",
+    "delays": "Os espíritos atrasam isto {weeks} semanas"
+  },
+  "hero": {
+    "h1": "Quem anda a comer o meu dinheiro?"
+  },
+  "history": {
+    "open": "Abrir este mês",
+    "removed": "{n} registos removidos",
+    "rerun": "Voltar a correr os detetores",
+    "sweep": "Varrer este extrato"
+  },
+  "hud": {
+    "chopping": "Espíritos a comer",
+    "confirmed": "Confirmado {amount}",
+    "perMonth": "{amount} / mês",
+    "pledged": "Prometido {amount}",
+    "rescued": "Dinheiro Resgatado",
+    "year": "≈ {amount} por ano"
+  },
+  "ics": {
+    "add": "Adicionar ao calendário"
+  },
+  "import": {
+    "cta": "Importar"
+  },
+  "knock": {
+    "cancel": "Não estou em casa",
+    "open": "Sou eu, abre a porta",
+    "who": "Quem é?"
+  },
+  "lang": {
+    "changed": "Agora falamos em português.",
+    "prompt": "Escolhe a tua língua",
+    "suggested": "Sugerida"
+  },
+  "letter": {
+    "copy": "Copiar",
+    "download": "Descarregar"
+  },
+  "load": {
+    "1": "Era uma vez… a aldeia está a juntar-se.",
+    "10": "A desbloquear o PDF. Foram os espíritos que o trancaram, não nós.",
+    "11": "Os espíritos da aldeia andam a qualquer hora. Não esperam pela noite.",
+    "12": "A tocar os tambores para acordar a aldeia…",
+    "2": "A acender a lanterna…",
+    "3": "A NEPA levou a luz. Aguenta, o gerador está a arrancar.",
+    "4": "A contar cada cêntimo. Até os tímidos.",
+    "5": "A coruja está a ler o teu extrato. Em silêncio.",
+    "6": "O harmatão está carregado hoje. A limpar o pó…",
+    "7": "A perguntar às térmitas quanto comeram.",
+    "8": "À escuta dos saltos… débito… débito…",
+    "9": "O teu ficheiro nunca sai deste telemóvel. Só a lanterna o vê."
+  },
+  "nav": {
+    "about": "Sobre",
+    "goals": "O Celeiro",
+    "history": "Luas Passadas",
+    "maigadi": "{twinName}",
+    "more": "Mais",
+    "offering": "Oferenda",
+    "privacy": "Privacidade",
+    "rescued": "Dinheiro Resgatado",
+    "settings": "Definições",
+    "tales": "Contos",
+    "village": "Aldeia"
+  },
+  "offering": {
+    "badge": "O ficheiro fica neste dispositivo",
+    "demo": "Experimenta a Aldeia de demonstração",
+    "drop": "Larga os extratos",
+    "paste": "Colar alertas",
+    "pasteAdd": "Adicionar estes alertas",
+    "sub": "PDF, Excel, CSV ou alertas colados. Vários ficheiros de uma vez não há problema.",
+    "title": "Traz o teu extrato"
+  },
+  "offline": {
+    "banner": "Estás offline. A aldeia continua a funcionar; só o {twinName} está a dormir."
+  },
+  "ok": {
+    "banish": "VOLTOU A LUZ! {spirit} foi-se embora.",
+    "confirmed": "Confirmado: {spirit} não voltou. {amount} resgatados.",
+    "family": "{amount} chegou a casa. Isso não é um espírito, é amor.",
+    "import": "Porta aberta. Entraram {n} movimentos para te cumprimentar.",
+    "income": "A palma da mão dava comichão? Entrou dinheiro: {amount}.",
+    "kept": "Mantido. {spirit} agora é amigo.",
+    "pledged": "Prometido: {amount}/mês. No próximo extrato, confirmamos.",
+    "returned": "{spirit} voltou. Não faz mal, tenta outra arma."
+  },
+  "onb": {
+    "back": "Voltar",
+    "change": "Mudar",
+    "confirm": "Sou eu!",
+    "finale": "És tu?",
+    "keepName": "Manter \"Maigadi\"",
+    "next": "Seguinte",
+    "skip": "Saltar",
+    "step": "Passo {n} de {total}"
+  },
+  "priv": {
+    "north": "O ficheiro original nunca sai do teu dispositivo.",
+    "sweep": "Varrer o Terreiro",
+    "sweep_note": "Aqui, varrer à noite não leva o teu dinheiro. Só os teus dados."
+  },
+  "privacy": {
+    "promise": {
+      "ai": "Se acordares o Maigadi (a nossa IA), só saem totais ou linhas anonimizadas, nunca o teu ficheiro. Tu escolhes.",
+      "burn": "Queima a Aldeia quando quiseres: um botão apaga tudo neste dispositivo.",
+      "cta": "Abrir o portão",
+      "title": "Antes de abrirmos o portão"
+    },
+    "readFull": "Ler o aviso de privacidade completo"
+  },
+  "proverb": {
+    "coat": "Corta o casaco conforme o pano.",
+    "condition": "Nenhuma condição é permanente.",
+    "cowrie": "Quem tem paciência com um búzio um dia terá milhares.",
+    "monkey": "O macaco trabalha, o babuíno come.",
+    "purse": "Uma bolsa pesada torna o coração leve."
+  },
+  "rescued": {
+    "explain": "O prometido conta quando banes. O confirmado conta quando o próximo extrato prova que o espírito não voltou.",
+    "undo": "Anular"
+  },
+  "scan": {
+    "announce": "Aldeia acordada. {count} espíritos encontrados, a custar {total} por mês.",
+    "biggest": "O maior ainda está no escuro. Traz a tua lanterna.",
+    "cta": "Acordar a Aldeia",
+    "ctaLong": "Acorda a Aldeia e vê quem anda a comer",
+    "found": "{count, plural, one {Saiu # espírito} other {Saíram # espíritos}} do teu extrato.",
+    "hold": "Mantém premido para os acordar. Corajoso.",
+    "none": "Não saiu nenhum espírito. Ou és um santo ou o ficheiro está vazio.",
+    "part": "PARTE {n}. Continua… no teu próximo extrato.",
+    "quiet": "A aldeia está calma. Nenhum espírito está a comer o teu dinheiro este mês.",
+    "skip": "Saltar o ritual",
+    "spiritHere": "{spirit} está aqui…",
+    "wakeNow": "Acordar agora"
+  },
+  "scanned": {
+    "consent": "Aceito enviar até 5 imagens de páginas deste extrato para {provider} para o ler. As imagens incluem tudo o que está na página.",
+    "export": "Exporta o extrato digital da tua app",
+    "title": "Este extrato é uma foto, não texto",
+    "vision": "Enviar imagens das páginas para {provider}"
+  },
+  "scribe": {
+    "confidence": "Confiança {pct}",
+    "guess": "Pedir ao {twinName} para adivinhar",
+    "once": "Usar só desta vez",
+    "save": "Guardar e lembrar",
+    "tip": "Diz-me qual coluna é qual. Vou lembrar-me da letra deste banco.",
+    "title": "Escriba da Aldeia"
+  },
+  "set": {
+    "ai": "IA",
+    "autoPicked": "Escolhido automaticamente: {tier}",
+    "calmTheme": "Tema da vista calma",
+    "data": "Dados",
+    "defaultView": "Vista predefinida",
+    "effects": "Efeitos da aldeia",
+    "experience": "Experiência",
+    "haptics": "Vibração",
+    "hideAmounts": "Esconder valores no ecrã",
+    "knock": "Bater à porta antes de importar",
+    "language": "Língua",
+    "redraw": "Redesenhar a silhueta",
+    "rename": "Mudar o nome do teu guarda",
+    "restoreName": "Repor Maigadi",
+    "riddle": "Adivinha antes do conto",
+    "shareAmounts": "Mostrar valores nos cartões de partilha por predefinição",
+    "tilt": "Paralaxe por inclinação",
+    "tone": "Tom",
+    "watchman": "Guarda"
+  },
+  "share": {
+    "amounts": "Mostrar valores",
+    "done": "Partilhado. A aldeia está orgulhosa.",
+    "feed": "Feed (4:5)",
+    "story": "Story (9:16)",
+    "title": "Partilhar este conto"
+  },
+  "sheet": {
+    "ask": "Perguntar ao {twinName} sobre isto",
+    "askLine": "Perguntar sobre esta linha",
+    "delays": "Atrasa \"{goal}\" em",
+    "evidence": "Linhas que o espírito comeu",
+    "reference": "referência · verificado em {date}",
+    "setGoal": "Definir um objetivo",
+    "showAll": "Mostrar todas as {n}",
+    "support": "A pressão do dinheiro pesa. Não estás sozinho. Fala com alguém se precisares.",
+    "thisMonth": "Este mês",
+    "weeks": "{weeks, plural, one {# semana} other {# semanas}}",
+    "why": "Porque achamos isto",
+    "year": "Num ano"
+  },
+  "shell": {
+    "skip": "Saltar para o conteúdo principal",
+    "skipTotals": "Saltar para os totais"
+  },
+  "sound": {
+    "off": "Som: desligado",
+    "on": "Som: ligado",
+    "toggle": "Som da aldeia: desligado. Toca para acordar os tambores."
+  },
+  "spirits": {
+    "bunk-shaker": {
+      "actions": {
+        "reminder": {
+          "body": "Um lembrete no calendário 3 dias antes de cada prestação.",
+          "title": "Lembrete de vencimento"
+        },
+        "repayment-plan": {
+          "body": "Ordena as dívidas pelo custo, a mais cara primeiro. Tu introduzes os saldos. Isto não é aconselhamento financeiro.",
+          "title": "Fazer um plano de pagamento"
+        }
+      },
+      "aliases": "juros de empréstimos, penalizações, descoberto",
+      "description": "Pediste pouco. Agora algo te abana a cama todos os meses.",
+      "line": "Pediste pouco emprestado. Eu abano-te a cama todos os meses: {interest_total}.",
+      "name": "O Abanador de Beliches",
+      "why": "São juros, penalizações por atraso, comissões de descoberto ou reembolsos acima do valor emprestado."
+    },
+    "bush-baby": {
+      "actions": {
+        "bundle-hint": {
+          "body": "Um pacote mensal teria custado {bundle_cost}. Diferença: {bundle_saving}.",
+          "title": "Compra um pacote mensal"
+        },
+        "cap": {
+          "body": "Define um limite mensal para carregamentos pequenos.",
+          "title": "Limite de carregamentos"
+        }
+      },
+      "aliases": "carregamentos, pacotes de dados, microtransferências",
+      "description": "Chora por 'só mais um bocadinho', vezes sem conta, até o mês acabar.",
+      "line": {
+        "EUR": "Só mais 5 euros… chorei {micro_count} vezes. Foram {micro_total}.",
+        "NGN": "Só mais ₦500… só mais um… ({micro_count} vezes — {micro_total}).",
+        "default": "Só mais um bocadinho… chorei {micro_count} vezes. Foram {micro_total}."
+      },
+      "name": "O Bebé do Mato",
+      "roast": "Uáá! Uáá! Só mais um carregamento! {micro_count} vezes. Sou profissional.",
+      "why": "Fizeste {micro_count} pagamentos pequenos abaixo de {threshold} em carregamentos, dados móveis, comissões de levantamento ou transferências pequenas."
+    },
+    "currency-vampire": {
+      "actions": {
+        "corridor-hint-batch": {
+          "body": "Envia uma vez por mês em vez de {send_count} vezes. Menos transferências, menos comissões.",
+          "title": "Envia uma vez por mês"
+        },
+        "corridor-hint": {
+          "body": "A tua rota mais barata no mês passado foi {provider} com {spread_pct}. Envia por aí da próxima vez.",
+          "title": "Usa a tua rota mais barata"
+        },
+        "reminder": {
+          "body": "Um lembrete no calendário no teu dia habitual de envio, para comparares as taxas primeiro.",
+          "title": "Lembrete do dia de envio"
+        }
+      },
+      "aliases": "margem cambial, perda no câmbio, comissões de envio",
+      "description": "Bebe a diferença entre a taxa que vês e a taxa que a Mãe recebe.",
+      "line": "Mandaste amor para casa. Eu fiquei com {fx_loss} pelo caminho.",
+      "name": "O Vampiro do Câmbio",
+      "roast": "O amor chegou a casa, eu fiquei com a minha parte. {fx_loss}. Chamas a isto uma transferência barata?",
+      "why": "Comparámos o que enviaste com a taxa de referência (Frankfurter) de cada dia e com o que chegou. Só contam a margem e as comissões, nunca o dinheiro em si."
+    },
+    "echo-debit": {
+      "actions": {
+        "dispute-letter": {
+          "body": "Uma carta pronta que lista cada par duplicado e pede o reembolso.",
+          "title": "Contestar o duplicado"
+        }
+      },
+      "aliases": "cobrança duplicada, débito em duplicado",
+      "description": "Uma vez é uma cobrança. Duas vezes sou eu.",
+      "line": "Uma vez é uma cobrança. Duas vezes sou eu. {dup_count} ecos, {dup_total}.",
+      "name": "O Débito Eco",
+      "roast": "Eco… eco… pagaste duas vezes e nem reparaste. {dup_total}.",
+      "why": "O mesmo valor foi para o mesmo comerciante duas vezes em {hours} horas, e não é uma repetição conhecida."
+    },
+    "fake-alert-ghost": {
+      "actions": {
+        "dispute-letter": {
+          "body": "Uma carta pronta a pedir ao teu banco que reverta a transferência falhada.",
+          "title": "Pedir a reversão"
+        },
+        "verify-checklist": {
+          "body": "Cinco verificações rápidas na app do banco antes de entregares seja o que for.",
+          "title": "Verifica antes de entregares"
+        }
+      },
+      "aliases": "alerta falso, transferência não revertida",
+      "description": "Parece dinheiro. Soa a dinheiro. Nunca chega.",
+      "line": "Tu viste o alerta. O banco nunca viu o dinheiro. {unmatched_count} alertas, {unmatched_total} que nunca chegou.",
+      "name": "O Fantasma do Alerta Falso",
+      "roast": "Ding! Alerta de crédito! Era a brincar. {unmatched_total} de puro ar.",
+      "why": "Estes alertas não têm um crédito correspondente no extrato dentro de {days} dias, ou uma transferência falhada nunca foi revertida."
+    },
+    "harmattan-haze": {
+      "actions": {
+        "cash-envelope": {
+          "body": "Define um limite semanal de dinheiro vivo e cumpre-o.",
+          "title": "Envelope semanal"
+        },
+        "cash-log": {
+          "body": "Anota rapidamente em que gastaste o dinheiro vivo. Fica neste dispositivo e dissipa a névoa no próximo extrato.",
+          "title": "Registar o dinheiro vivo"
+        }
+      },
+      "aliases": "levantamentos, multibanco, dinheiro vivo",
+      "description": "Um vento seco e poeirento. O dinheiro entra nele e ninguém vê para onde vai.",
+      "line": "{cash_total} desapareceram na névoa. Nem eu sei para onde.",
+      "name": "A Névoa do Harmatão",
+      "roast": "{cash_total} desapareceram. Até o pó anda a fazer perguntas.",
+      "why": "Os levantamentos foram {cash_share} do dinheiro que saiu, acima da linha de {threshold}, sem nada que mostre para onde foram."
+    },
+    "kobo-termites": {
+      "actions": {
+        "alert-switch": {
+          "body": "Desliga os alertas SMS pagos e usa alertas por email ou na app. Os alertas por email são indicados como gratuitos na Nigéria (referência).",
+          "title": "Mudar alertas para email ou app"
+        },
+        "batch-transfers": {
+          "body": "Menos transferências, de valor maior, significam menos comissões.",
+          "title": "Junta as tuas transferências"
+        },
+        "dispute-letter": {
+          "body": "Uma carta pronta a pedir ao teu banco que explique ou reembolse estas comissões.",
+          "title": "Pedir reembolso ao banco"
+        },
+        "intra-bank-hint": {
+          "body": "As transferências dentro do mesmo banco podem ser mais baratas e algumas estão isentas de imposto do selo, quando as regras o permitem.",
+          "title": "Usa transferências no mesmo banco"
+        }
+      },
+      "aliases": "comissões bancárias, taxas, comissões de SMS",
+      "description": "Comem o pilar da tua casa, uma dentadinha de cada vez.",
+      "line": {
+        "NGN": "Pouco a pouco. ₦4 aqui, ₦50 ali. Comemos {fees_total} este mês.",
+        "default": "Pouco a pouco. Uma taxa aqui, outra ali. Comemos {fees_total} este mês."
+      },
+      "name": "As Térmitas das Taxas",
+      "roast": "Nós somos pequeninas, tu andas ocupado e o banco está contente. {fees_total}.",
+      "why": "Estas linhas correspondem a regras de comissões bancárias (alertas SMS, imposto do selo, transferências, IVA sobre comissões, manutenção, multibanco). Cada regra é um valor de referência verificado em {date}."
+    },
+    "madam-debit-debit": {
+      "actions": {
+        "cancel-guide": {
+          "body": "Guia passo a passo para cancelar {merchant}.",
+          "title": "Cancelar"
+        },
+        "reminder": {
+          "body": "Um lembrete no calendário 3 dias antes de {merchant} renovar, para decidires a tempo.",
+          "title": "Lembrete de renovação"
+        }
+      },
+      "aliases": "subscrições, pagamentos recorrentes, renovações",
+      "creep": "Débito… débito…",
+      "description": "Todos os meses, à mesma hora, ouves os saltos: débito… débito…",
+      "line": "Todos os meses, à mesma hora. Débito… débito… Já nem me ouves.",
+      "name": "A Senhora Débito-Débito",
+      "roast": "Débito… débito… Cobro-te há tanto tempo que já devia ter reforma. {sub_total}.",
+      "why": "O mesmo comerciante cobrou um valor parecido (dentro de {tolerance}) a cada {interval} dias, pelo menos {min_count} vezes."
+    },
+    "midnight-spender": {
+      "actions": {
+        "cap": {
+          "body": "Define um limite mensal para gastos noturnos.",
+          "title": "Limite noturno"
+        },
+        "curfew": {
+          "body": "Um lembrete diário para ires dormir às {time} e a promessa de não usar estes comerciantes à noite.",
+          "title": "Recolher do cartão"
+        },
+        "reminder": {
+          "body": "Um lembrete para esperares até de manhã antes de comprar.",
+          "title": "Lembrete para esperar"
+        }
+      },
+      "aliases": "gastos noturnos, compras por impulso",
+      "description": "Acorda quando devias estar a dormir e o teu cartão ainda está acordado.",
+      "line": "Enquanto dormias, eu fui às compras. {night_total} entre as onze da noite e as quatro da manhã.",
+      "name": "O Gastador da Meia-Noite",
+      "roast": "O teu cartão tem vida noturna e tu não foste convidado. {night_total}.",
+      "why": "São pagamentos discricionários feitos entre as {from} e as {to}, no fuso horário do extrato. Contas e dinheiro da família ficam de fora."
+    },
+    "mr-all-of-you": {
+      "actions": {
+        "cap": {
+          "body": "Define um limite semanal para encomendas de comida.",
+          "title": "Limite semanal de entregas"
+        },
+        "reminder": {
+          "body": "Um lembrete semanal no calendário no dia que escolheres para cozinhar.",
+          "title": "Lembrete do dia de cozinhar"
+        }
+      },
+      "aliases": "entregas de comida, refeições fora, take-away",
+      "description": "Mudou o nome para 'Todos vós', por isso todos os banquetes são dele.",
+      "line": "Disseram que o banquete era para 'todos vós'. Eu sou o Todos-Vós. {food_total}.",
+      "name": "O Senhor \"Todos Vós\"",
+      "roast": "O estafeta conhece o teu portão melhor do que os teus amigos. {food_total}.",
+      "why": "Entregas de comida e refeições fora chegaram a {food_total}, acima do teu nível habitual de {baseline}."
+    },
+    "odds-whisperer": {
+      "actions": {
+        "deposit-cap": {
+          "body": "Define um limite mensal para depósitos em apostas.",
+          "title": "Limite de depósitos"
+        },
+        "reminder": {
+          "body": "Um lembrete no calendário para fazeres uma pausa antes do próximo depósito.",
+          "title": "Lembrete de pausa"
+        }
+      },
+      "aliases": "apostas, jogo, apostas desportivas",
+      "description": "Sussurra 'só mais um boletim' até o mês ficar calado.",
+      "helpline": "Se for difícil parar de apostar, fala com alguém. Há ajuda gratuita e confidencial.",
+      "line": "Só mais um boletim… Puseste {bet_in}, voltaram {bet_out}.",
+      "name": "O Sussurrador das Apostas",
+      "why": "Os depósitos em sites de apostas menos os levantamentos deram uma saída líquida este mês."
+    }
+  },
+  "state": {
+    "kept": "Mantido",
+    "new": "Novo",
+    "pledged": "Prometido {amount}/mês",
+    "rescued": "Resgatado {amount}/mês",
+    "returned": "Voltou",
+    "seen": "Já visto",
+    "uncertain": "Incerto"
+  },
+  "still": {
+    "desc": "Parar todos os efeitos em movimento",
+    "toggle": "Aldeia parada"
+  },
+  "tag": {
+    "main": "Your village people no be person. Na charges, apps and habits.",
+    "sub": "Larga qualquer extrato. Acorda a aldeia. Vê quem anda a comer o teu dinheiro."
+  },
+  "tales": {
+    "call": "Era uma vez!",
+    "cover": "Contos ao Luar: o Mês de {biggest_spirit}",
+    "kurunkus": "Kurunkus.",
+    "kurunkusTip": "O \"fim\" dos contadores de histórias hauçás",
+    "list": "Ler como lista",
+    "next": "Página seguinte",
+    "p2": "Era uma vez, no mês de {month}, um {occupation_bucket} com o sonho de {goal_name} que vivia numa aldeia com {spirit_count} espíritos.",
+    "p3": "Mas todas as noites vinha {biggest_spirit}. Levava {biggest_amount}…",
+    "p5": "{hero_name} levantou a lanterna. {banished_count} espíritos fugiram. {rescued_confirmed} voltou para casa, e {rescued_pledged} ficou prometido.",
+    "p6": "E é por isso que {biggest_spirit} anda agora com a carapaça rachada. Moral: {proverb}. E assim acaba a minha história.",
+    "pageOf": "Página {n} de {total}",
+    "prev": "Página anterior",
+    "refrain": "Gente da aldeia, ouviram? O nosso dinheiro não se vai perder outra vez!",
+    "response": "Conta!",
+    "riddle": {
+      "1": {
+        "a": "Uma subscrição",
+        "q": "O que come todos os meses, não tem boca, e foste tu que o convidaste?"
+      },
+      "2": {
+        "a": "As comissões bancárias",
+        "q": "O que é pequeno, vem muitas vezes e esvazia uma panela grande?"
+      },
+      "3": {
+        "a": "A margem cambial",
+        "q": "O que atravessa o rio com o teu dinheiro mas nunca chega a casa?"
+      },
+      "4": {
+        "a": "Um alerta falso",
+        "q": "O que grita \"crédito!\" mas não traz nada?"
+      },
+      "5": {
+        "a": "Uma cobrança duplicada",
+        "q": "O que visita duas vezes mas devia vir uma só?"
+      },
+      "6": {
+        "a": "Dinheiro vivo sem registo",
+        "q": "O que entra no pó e não deixa pegadas?"
+      },
+      "skip": "Saltar a adivinha",
+      "title": "Uma adivinha antes do conto"
+    },
+    "river": "Como o dinheiro da Mãe atravessou o rio",
+    "sing": "Cantar",
+    "toldBy": "Contado por {twinName}"
+  },
+  "tone": {
+    "gentle": "Gentil",
+    "roast": "Modo picante: o Maigadi não se vai conter. (Sem insultos, só a verdade.)",
+    "roastCancel": "Não, gentil",
+    "roastConfirm": "Pode picar",
+    "roastLimit": "O modo picante nunca toca em apostas nem empréstimos.",
+    "straight": "Direto ao assunto"
+  },
+  "triage": {
+    "banish": "Banir",
+    "keep": "Manter · não é uma fuga",
+    "notSure": "Não tenho a certeza"
+  },
+  "village": {
+    "allLamps": "Todas as luzes acesas",
+    "ask": "Perguntar ao {twinName}",
+    "lanternFound": "O que a lanterna encontrou",
+    "list": "Ver os espíritos em lista",
+    "replay": "Repetir o despertar",
+    "toggle": "Acordar a Aldeia",
+    "tooltip": "{monthly}/mês · {yearly}/ano · atrasa \"{goal}\" {weeks} semanas"
+  }
+}

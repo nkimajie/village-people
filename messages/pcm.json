@@ -1,1 +1,651 @@
-{}
+{
+  "404": {
+    "body": "Maybe spirit shift the signpost. Make we go back compound.",
+    "home": "Go back village",
+    "title": "This road no dey village map"
+  },
+  "app": {
+    "name": "Village People",
+    "title": "Village People: Who Dey Chop My Money?"
+  },
+  "banish": {
+    "cancel": "Cancel",
+    "choose": "Choose your weapon",
+    "hold": "Hold am make e japa",
+    "now": "Pursue am now",
+    "pledge": "Promise {amount}/month",
+    "wants": "{twinName} wan:"
+  },
+  "blackout": {
+    "line": "NEPA don take light!"
+  },
+  "burn": {
+    "desc": "Clear everything for this phone: statements, spirits, chat, profile, settings. You no fit undo am.",
+    "done": "E don finish. Nothing remain for this device.",
+    "hold": "Hold am make e burn",
+    "now": "Burn am now",
+    "title": "Burn the Village",
+    "type": "Type {word} make we continue",
+    "verify": "{n} records remain",
+    "word": "BURN"
+  },
+  "byok": {
+    "forget": "Forget key",
+    "note": "We keep am only for this tab. E dey go with each request, we use am once, we no dey store am.",
+    "test": "Test key"
+  },
+  "calm": {
+    "feesNote": "Fee rules na reference wey we check on {date}. Check your bank current tariff.",
+    "in": "Money wey enter",
+    "noTime": "This statement no get time, so we no fit check Midnight Spender.",
+    "out": "Money wey comot",
+    "spiritShare": "Spirits share: {amount} ({pct} of money wey comot)",
+    "table": "Show as table",
+    "title": "Your money, straight",
+    "toggle": "Off the drama, show me number"
+  },
+  "chat": {
+    "answered_by": "Na {label} answer am",
+    "elders_badge": "Na Elders answer am",
+    "factTip": "We calculate am from your statement",
+    "placeholder": "Ask {twinName} anything about your money…",
+    "s1": "Who chop pass this month?",
+    "s2": "How much the vampire take from Mama money?",
+    "s3": "Make I cancel Netflix?",
+    "s4": "Explain this charge give me",
+    "s5": "Help me plan for my goal",
+    "send": "Send"
+  },
+  "consent": {
+    "categories": "Category totals",
+    "fx": "FX spread percent",
+    "lines": "Lines wey we don clean, only when you tap \"Ask about this line\"",
+    "merchants": "Merchant names wey dey allowlist",
+    "preview": "See exactly wetin we dey send",
+    "profile": "Profile buckets (never your exact income)",
+    "sleep": "Make {twinName} sleep",
+    "spirits": "Spirit totals and count",
+    "time": "Spending by time of day",
+    "title": "Wetin {twinName} go see",
+    "wake": "Wake {twinName}"
+  },
+  "demo": {
+    "badge": "Demo village"
+  },
+  "egg": {
+    "danfo": {
+      "1": "No condition is permanent. Even SMS charge sef.",
+      "2": "Small small, termites go finish house.",
+      "3": "Shine your eye before you release goods.",
+      "4": "Who dey chop my money? Na charges, apps and habits.",
+      "5": "The lantern no dey lie."
+    },
+    "disclaimer": "We no really mean am o — this one no be financial advice.",
+    "name": "I call your name two times so you know say na me, no be spirit. {name}! {name}!",
+    "ojuju": "No be ojuju you see — na your SMS alert charge.",
+    "owl": "Olu the Owl na only money e dey watch. Leave birds alone.",
+    "whistle": "Who dey whistle?! You wan call spirit?… Ah, na subscription you call."
+  },
+  "empty": {
+    "banished": "You never pursue any spirit. Lantern dey wait.",
+    "chat": "{twinName} dey gate. Ask am anything about your money.",
+    "goals": "Granary still empty. Wetin you dey save for?",
+    "history": "No past moon yet.",
+    "home": "Village quiet. E too quiet. Drop statement make we see.",
+    "spirits": "No spirit yet. Dem dey shy until dem see number.",
+    "story": "No story yet. Every month go get im own tale."
+  },
+  "err": {
+    "ai_cap": "Elders don rest for now. See their written answer.",
+    "generic": "Something knock door, run comot. Try again.",
+    "network": "NEPA carry network too. Your data dey safe for here.",
+    "parse": "This file dey talk strange language. Make we arrange the columns together?",
+    "password": "E lock. Put password. E no go comot this phone.",
+    "rate": "Take am easy. Even spirits dey queue. Try again for {sec}s.",
+    "retry": "Try again",
+    "route": "Something spoil. No be your fault.",
+    "storage": "Your browser no gree make we keep data (private mode or storage full). Village need small space.",
+    "tooBig": "This file too heavy for calabash (max 25 MB). Export shorter date range.",
+    "unsupported": "We never sabi this bank handwriting. Teach us once, we go remember."
+  },
+  "export": {
+    "cta": "Carry your bones go"
+  },
+  "fd": {
+    "ask": "How much Mama collect?",
+    "confirm": "Yes, na Mama money",
+    "received": "Collect {amount}",
+    "ref": "Reference rate (Frankfurter): {rate}",
+    "sent": "Send {amount}",
+    "spread": "Wetin loss for road: {pct}",
+    "title": "Family Duty",
+    "unpair": "No be family money"
+  },
+  "file": {
+    "locked": "E lock",
+    "needsHelp": "Help me arrange am",
+    "page": "Page {page} of {pages}",
+    "reading": "E dey read…",
+    "ready": "E don ready",
+    "scanned": "Picture statement"
+  },
+  "fx": {
+    "downgraded": "Village quiet small make your battery no finish."
+  },
+  "gate": {
+    "help": "Many times na your birthday or account number, as your bank talk. We no dey keep am.",
+    "label": "Statement password",
+    "open": "Open gate",
+    "skip": "Skip this file",
+    "wrong": "That key no fit this gate. Try again."
+  },
+  "goals": {
+    "add": "Add goal",
+    "delays": "Spirits dey delay am by {weeks} weeks"
+  },
+  "hero": {
+    "h1": "Who dey chop my money?"
+  },
+  "history": {
+    "open": "Open this month",
+    "removed": "{n} records don comot",
+    "rerun": "Run the check again",
+    "sweep": "Sweep this upload"
+  },
+  "hud": {
+    "chopping": "Spirits dey chop",
+    "confirmed": "Confirmed {amount}",
+    "perMonth": "{amount} / month",
+    "pledged": "Pledged {amount}",
+    "rescued": "Money Rescued",
+    "year": "≈ {amount} for one year"
+  },
+  "ics": {
+    "add": "Put am for calendar"
+  },
+  "import": {
+    "cta": "Import"
+  },
+  "knock": {
+    "cancel": "I no dey house",
+    "open": "Na me — open door",
+    "who": "Who be that?"
+  },
+  "lang": {
+    "changed": "Now we dey yarn Pidgin.",
+    "prompt": "Which language we go yarn?",
+    "suggested": "Suggested"
+  },
+  "letter": {
+    "copy": "Copy",
+    "download": "Download"
+  },
+  "load": {
+    "1": "Story, story… village dey gather.",
+    "10": "We dey open the PDF. Na spirits lock am, no be us.",
+    "11": "Village people dey move anytime — dem no dey wait for night.",
+    "12": "Drum dey wake the village…",
+    "2": "We dey light lantern…",
+    "3": "NEPA don take light. Hold on, gen dey start.",
+    "4": "We dey count every kobo, even the ones wey dey hide.",
+    "5": "Owl dey read your statement. Softly softly.",
+    "6": "Harmattan too much today. We dey clean am…",
+    "7": "We dey ask termites how much dem chop.",
+    "8": "We dey listen for heel… debit… debit…",
+    "9": "Your file no dey comot this phone. Na only lantern dey see am."
+  },
+  "nav": {
+    "about": "About",
+    "goals": "The Granary",
+    "history": "Past Moons",
+    "maigadi": "{twinName}",
+    "more": "More",
+    "offering": "Offering",
+    "privacy": "Privacy",
+    "rescued": "Money Rescued",
+    "settings": "Settings",
+    "tales": "Tales",
+    "village": "Village"
+  },
+  "offering": {
+    "badge": "Raw file dey stay for this phone",
+    "demo": "Try the Demo Village",
+    "drop": "Drop statements",
+    "paste": "Paste alerts",
+    "pasteAdd": "Add these alerts",
+    "sub": "PDF, Excel, CSV or alert wey you paste. Plenty files at once no wahala.",
+    "title": "Bring your statement come"
+  },
+  "offline": {
+    "banner": "You dey offline. Village still dey work, only {twinName} go sleep."
+  },
+  "ok": {
+    "banish": "UP NEPA! Light don come back. {spirit} don japa.",
+    "confirmed": "Confirmed: {spirit} no come back. {amount} don dey your hand.",
+    "family": "{amount} don reach house. That one no be spirit, na love.",
+    "import": "We don open door. {n} transactions don enter greet you.",
+    "income": "Your palm dey scratch? Money don land: {amount}.",
+    "kept": "You keep am. {spirit} na friend now.",
+    "pledged": "You don promise {amount}/month. Next upload, we go confirm.",
+    "returned": "{spirit} don come back. No wahala, try another weapon."
+  },
+  "onb": {
+    "back": "Back",
+    "change": "Change am",
+    "confirm": "Na me!",
+    "finale": "Na you be this?",
+    "keepName": "Keep \"Maigadi\"",
+    "next": "Next",
+    "skip": "Skip am",
+    "step": "Step {n} of {total}"
+  },
+  "priv": {
+    "north": "Your raw file no dey comot your phone.",
+    "sweep": "Sweep Compound",
+    "sweep_note": "For here, sweeping for night no go carry your money. Na only data e go carry."
+  },
+  "privacy": {
+    "promise": {
+      "ai": "If you wake Maigadi (our AI), na only totals or lines wey we don clean dey comot, never your file. Na you go choose.",
+      "burn": "Burn the Village anytime: one button go clear everything for this phone.",
+      "cta": "Open gate",
+      "title": "Before we open gate"
+    },
+    "readFull": "Read the full privacy notice"
+  },
+  "proverb": {
+    "coat": "Cut your coat according to your cloth.",
+    "condition": "No condition is permanent.",
+    "cowrie": "Person wey get patience with one cowrie go one day get thousands.",
+    "monkey": "Monkey dey work, baboon dey chop.",
+    "purse": "Heavy purse dey make heart light."
+  },
+  "rescued": {
+    "explain": "Pledged na when you pursue spirit. Confirmed na when your next statement show say the spirit no come back.",
+    "undo": "Undo"
+  },
+  "scan": {
+    "announce": "Village don wake. {count} spirits, dem dey chop {total} every month.",
+    "biggest": "The biggest one still dey hide for dark. Carry your lantern come.",
+    "cta": "Wake the Village",
+    "ctaLong": "Wake the Village make we see who dey chop",
+    "found": "{count} spirits don comot from your statement.",
+    "hold": "Hold am make dem wake. You get mind.",
+    "none": "No spirit comot. Either you be saint or file empty.",
+    "part": "PART {n}. To be continued… for next upload.",
+    "quiet": "Village quiet. No spirit dey chop your money this month.",
+    "skip": "Skip ritual",
+    "spiritHere": "{spirit} dey here…",
+    "wakeNow": "Wake am now"
+  },
+  "scanned": {
+    "consent": "I gree make una send up to 5 pictures of this statement go {provider} make dem read am. The pictures carry everything wey dey the page.",
+    "export": "Download the e-statement from your app",
+    "title": "This statement na picture, no be text",
+    "vision": "Send page pictures go {provider}"
+  },
+  "scribe": {
+    "confidence": "Confidence {pct}",
+    "guess": "Make {twinName} guess",
+    "once": "Use am one time",
+    "save": "Save am, remember am",
+    "tip": "Show me which column be which. I go remember this bank handwriting.",
+    "title": "Village Scribe"
+  },
+  "set": {
+    "ai": "AI",
+    "autoPicked": "Auto pick: {tier}",
+    "calmTheme": "Calm theme",
+    "data": "Data",
+    "defaultView": "Default view",
+    "effects": "Village effects",
+    "experience": "Experience",
+    "haptics": "Vibration",
+    "hideAmounts": "Hide amounts for screen",
+    "knock": "Knock before import",
+    "language": "Language",
+    "redraw": "Draw shape again",
+    "rename": "Change your watchman name",
+    "restoreName": "Bring back Maigadi",
+    "riddle": "Riddle before story",
+    "shareAmounts": "Show amounts for share card by default",
+    "tilt": "Tilt parallax",
+    "tone": "How e go talk",
+    "watchman": "Watchman"
+  },
+  "share": {
+    "amounts": "Show amounts",
+    "done": "E don share. Village proud of you.",
+    "feed": "Feed (4:5)",
+    "story": "Story (9:16)",
+    "title": "Share this tale"
+  },
+  "sheet": {
+    "ask": "Ask {twinName} about this one",
+    "askLine": "Ask about this line",
+    "delays": "E dey delay \"{goal}\" by",
+    "evidence": "Lines wey the spirit chop",
+    "reference": "reference · we check am {date}",
+    "setGoal": "Set goal",
+    "showAll": "Show all {n}",
+    "support": "Money pressure heavy. You no dey alone. Talk to person if you need am.",
+    "thisMonth": "This month",
+    "weeks": "{weeks} weeks",
+    "why": "Why we talk am",
+    "year": "For one year"
+  },
+  "shell": {
+    "skip": "Skip go main content",
+    "skipTotals": "Skip go totals"
+  },
+  "sound": {
+    "off": "Sound: off",
+    "on": "Sound: on",
+    "toggle": "Village sound off. Tap make drum wake."
+  },
+  "spirits": {
+    "bunk-shaker": {
+      "actions": {
+        "reminder": {
+          "body": "Calendar reminder 3 days before each repayment reach.",
+          "title": "Due-date reminder"
+        },
+        "repayment-plan": {
+          "body": "Arrange your debts by cost, the costly one first. You go enter the balance. This no be financial advice.",
+          "title": "Make repayment plan"
+        }
+      },
+      "aliases": "loan interest, late fee, overdraft",
+      "description": "You borrow small. Now something dey shake your bed every month.",
+      "line": "You borrow small money, now I dey shake your bunk every month — {interest_total}.",
+      "name": "Bunk Shaker",
+      "why": "These na interest, late fee, overdraft charge or repayment wey pass the money wey you borrow."
+    },
+    "bush-baby": {
+      "actions": {
+        "bundle-hint": {
+          "body": "Monthly bundle for cost {bundle_cost}. Difference: {bundle_saving}.",
+          "title": "Buy monthly bundle"
+        },
+        "cap": {
+          "body": "Put monthly limit for small recharge.",
+          "title": "Recharge cap"
+        }
+      },
+      "aliases": "airtime, data, small small transfer",
+      "description": "E dey cry 'just small more' again and again, until month finish.",
+      "line": {
+        "EUR": "Abeg, just €5… I cry {micro_count} times this month. Na {micro_total} be dat.",
+        "NGN": "Abeg, just ₦500… I cry {micro_count} times this month. Na {micro_total} be dat.",
+        "default": "Abeg, just small… I cry {micro_count} times this month. Na {micro_total} be dat."
+      },
+      "name": "Bush Baby wey dey cry \"Just ₦500\"",
+      "roast": "Waah! Waah! Just one more recharge! {micro_count} times. Na me be oga for this.",
+      "why": "You make {micro_count} small payments under {threshold} for airtime, data, cash-out fee or small transfer."
+    },
+    "currency-vampire": {
+      "actions": {
+        "corridor-hint-batch": {
+          "body": "Send one time for month instead of {send_count} times. Less transfer, less fee.",
+          "title": "Send one time for month"
+        },
+        "corridor-hint": {
+          "body": "Your cheapest road last month na {provider} at {spread_pct}. Use am next time.",
+          "title": "Use your cheapest road"
+        },
+        "reminder": {
+          "body": "Calendar reminder for the day wey you dey send, so you fit compare rate first.",
+          "title": "Send-day reminder"
+        }
+      },
+      "aliases": "FX gap, exchange rate wahala, transfer fees",
+      "description": "E dey drink the gap between the rate wey you see and the rate wey Mama collect.",
+      "line": "You send Mama money, na me collect {fx_loss} for road.",
+      "name": "Exchange-Rate Vampire",
+      "roast": "Love reach house, I don chop my own. {fx_loss}. Na cheap transfer be this?",
+      "why": "We compare wetin you send with the reference rate (Frankfurter) for that day and wetin land. Na only the gap and the fees we count, never the money itself."
+    },
+    "echo-debit": {
+      "actions": {
+        "dispute-letter": {
+          "body": "Letter wey ready, e list each double pair, ask for refund.",
+          "title": "Report the double debit"
+        }
+      },
+      "aliases": "double debit, charge two times",
+      "description": "One time na charge. Two times na me.",
+      "line": "One time na charge. Two times na me. {dup_count} echo, {dup_total}.",
+      "name": "Debit wey Echo",
+      "roast": "Echo… echo… you pay two times and you no notice. {dup_total}.",
+      "why": "The same amount go the same merchant two times within {hours} hours, and e no be normal repeat."
+    },
+    "fake-alert-ghost": {
+      "actions": {
+        "dispute-letter": {
+          "body": "Letter wey ready to ask your bank make dem reverse the failed transfer.",
+          "title": "Ask for reversal"
+        },
+        "verify-checklist": {
+          "body": "Five quick checks for your bank app before you give anybody anything.",
+          "title": "Check before you release goods"
+        }
+      },
+      "aliases": "fake alert, transfer wey no reverse",
+      "description": "E resemble money, e sound like money, but e no dey land.",
+      "line": "You see alert, bank no see money. Shine your eye — {unmatched_total} no land. ({unmatched_count})",
+      "name": "Fake Alert Ghost",
+      "roast": "Ding! Credit alert! Na lie. {unmatched_total} of ordinary air.",
+      "why": "These alert no get matching credit for your statement within {days} days, or failed transfer wey dem never reverse."
+    },
+    "harmattan-haze": {
+      "actions": {
+        "cash-envelope": {
+          "body": "Put weekly cash limit and keep am.",
+          "title": "Weekly cash envelope"
+        },
+        "cash-log": {
+          "body": "Quick note of wetin cash do. E go stay for this phone and clear the haze next scan.",
+          "title": "Write your cash"
+        }
+      },
+      "aliases": "cash, ATM, POS withdrawal",
+      "description": "Dry wind wey get dust. Cash waka enter am, nobody see where e go.",
+      "line": "{cash_total} enter harmattan. Even me no sabi where e go.",
+      "name": "Harmattan wey cover your money",
+      "roast": "{cash_total} don vanish. Even dust dey ask question.",
+      "why": "Cash withdrawal na {cash_share} of your money out, pass the {threshold} line, and nothing show where e go."
+    },
+    "kobo-termites": {
+      "actions": {
+        "alert-switch": {
+          "body": "Off the SMS alert wey dem dey charge, use email or app alert. People talk say email alert free for Nigeria (reference).",
+          "title": "Change alert to email or app"
+        },
+        "batch-transfers": {
+          "body": "Send fewer, bigger transfers, so the fee go reduce.",
+          "title": "Join your transfers"
+        },
+        "dispute-letter": {
+          "body": "Letter wey ready to ask your bank make dem explain or return these charges.",
+          "title": "Ask bank make dem refund"
+        },
+        "intra-bank-hint": {
+          "body": "Transfer inside the same bank fit cheap pass, and some no dey pay stamp duty where the rule allow.",
+          "title": "Use same-bank transfer"
+        }
+      },
+      "aliases": "bank charge, SMS charge, stamp duty",
+      "description": "Dem dey chop your house pole, small small.",
+      "line": {
+        "NGN": "Small small na im we dey chop. {fees_total} this month. Monkey dey work, baboon dey chop.",
+        "default": "Small small na im we dey chop. {fees_total} this month. Monkey dey work, baboon dey chop."
+      },
+      "name": "Kobo-Kobo Termites",
+      "roast": "We small, you busy, bank dey happy. {fees_total}.",
+      "why": "These lines match bank fee rules (SMS alert, stamp duty, transfer fee, VAT on fee, maintenance, ATM). Each rule na reference wey we check on {date}."
+    },
+    "madam-debit-debit": {
+      "actions": {
+        "cancel-guide": {
+          "body": "Step by step guide to cancel {merchant}.",
+          "title": "Cancel am"
+        },
+        "reminder": {
+          "body": "Calendar reminder 3 days before {merchant} renew, so you decide on time.",
+          "title": "Renewal reminder"
+        }
+      },
+      "aliases": "subscription, monthly debit, renewal",
+      "creep": "Debit… debit…",
+      "description": "Every month, same time, you go hear her heel: debit… debit…",
+      "line": "Every month, same time. Debit… debit… You don forget say I dey.",
+      "name": "Madam Debit-Debit",
+      "roast": "Debit… debit… I don collect from you tire, I fit retire. {sub_total}.",
+      "why": "The same merchant collect almost the same amount (within {tolerance}) every {interval} days, at least {min_count} times."
+    },
+    "midnight-spender": {
+      "actions": {
+        "cap": {
+          "body": "Put monthly limit for night spending.",
+          "title": "Night spending cap"
+        },
+        "curfew": {
+          "body": "Bedtime reminder every night by {time} and promise say these merchants go close after dark.",
+          "title": "Card curfew"
+        },
+        "reminder": {
+          "body": "Reminder to wait till morning before you buy.",
+          "title": "Cool-down reminder"
+        }
+      },
+      "aliases": "night spending, impulse buying",
+      "description": "E dey wake when you suppose sleep, and your card still dey awake.",
+      "line": "When everybody don sleep, na me and your card dey waka. {night_total}.",
+      "name": "Oga Midnight",
+      "roast": "Your card get night life and dem no invite you. {night_total}.",
+      "why": "Na spending wey you do between {from} and {to}, for your statement time zone. We no count bills and family money."
+    },
+    "mr-all-of-you": {
+      "actions": {
+        "cap": {
+          "body": "Put weekly limit for delivery order.",
+          "title": "Weekly delivery cap"
+        },
+        "reminder": {
+          "body": "Weekly calendar reminder for the day wey you go cook.",
+          "title": "Cook-day reminder"
+        }
+      },
+      "aliases": "food delivery, buka, takeaway",
+      "description": "Im change im name to 'All of una', so every party na im own.",
+      "line": "Dem talk say food na for 'all of una'. Na me be All-of-Una. I chop {food_total}.",
+      "name": "Oga \"All of Una\"",
+      "roast": "Delivery man sabi your gate pass your friends. {food_total}.",
+      "why": "Food delivery and eating outside reach {food_total}, pass your normal {baseline}."
+    },
+    "odds-whisperer": {
+      "actions": {
+        "deposit-cap": {
+          "body": "Put monthly limit for betting deposit.",
+          "title": "Deposit cap"
+        },
+        "reminder": {
+          "body": "Calendar reminder to rest small before the next deposit.",
+          "title": "Cool-off reminder"
+        }
+      },
+      "aliases": "betting, bet, sports bet",
+      "description": "E dey whisper 'one more ticket' until month quiet.",
+      "helpline": "If betting dey hard to stop, talk to person. Free help dey, nobody go know.",
+      "line": "Just one more ticket… You put {bet_in}, e return {bet_out}.",
+      "name": "Odds Spirit",
+      "why": "Money wey you put for betting minus wetin you collect back na net outflow this month."
+    }
+  },
+  "state": {
+    "kept": "You keep am",
+    "new": "New one",
+    "pledged": "Pledged {amount}/month",
+    "rescued": "Rescued {amount}/month",
+    "returned": "E don come back",
+    "seen": "E don come before",
+    "uncertain": "We no too sure"
+  },
+  "still": {
+    "desc": "Stop all the moving effects",
+    "toggle": "Still village"
+  },
+  "tag": {
+    "main": "Your village people no be person. Na charges, apps and habits.",
+    "sub": "Drop any bank statement. Wake the village. See who dey chop your money."
+  },
+  "tales": {
+    "call": "Story, story!",
+    "cover": "Tales by Moonlight: The Month of {biggest_spirit}",
+    "kurunkus": "Kurunkus.",
+    "kurunkusTip": "Hausa storyteller \"the end\"",
+    "list": "Read am as list",
+    "next": "Next page",
+    "p2": "Long time ago — for {month} — one {occupation_bucket} wey wan {goal_name} dey live for village wey get {spirit_count} spirits.",
+    "p3": "But every night, {biggest_spirit} go come. E chop {biggest_amount}…",
+    "p5": "{hero_name} carry lantern up. {banished_count} spirits japa. {rescued_confirmed} don come back, {rescued_pledged} dey promise.",
+    "p6": "Na why {biggest_spirit} now dey waka with crack for back. Moral: {proverb}. Na so my story end.",
+    "pageOf": "Page {n} of {total}",
+    "prev": "Previous page",
+    "refrain": "Village people, una don hear? Our money no go waka again!",
+    "response": "Story!",
+    "riddle": {
+      "1": {
+        "a": "Subscription",
+        "q": "Wetin dey chop every month, no get mouth, and na you invite am yourself?"
+      },
+      "2": {
+        "a": "Bank charges",
+        "q": "Wetin small, dey come many times, and e dey empty big pot?"
+      },
+      "3": {
+        "a": "The FX spread",
+        "q": "Wetin dey cross river with your money but e no dey reach house?"
+      },
+      "4": {
+        "a": "Fake alert",
+        "q": "Wetin dey shout \"credit!\" but e no carry anything?"
+      },
+      "5": {
+        "a": "Double charge",
+        "q": "Wetin dey visit two times but e suppose come once?"
+      },
+      "6": {
+        "a": "Cash wey you no track",
+        "q": "Wetin dey enter dust and e no leave footprint?"
+      },
+      "skip": "Skip riddle",
+      "title": "Riddle before story"
+    },
+    "river": "How Mama money cross river",
+    "sing": "Sing",
+    "toldBy": "{twinName} tell am"
+  },
+  "tone": {
+    "gentle": "Gentle",
+    "roast": "Roast mode: Maigadi no go hold back. (No insult, na truth.)",
+    "roastCancel": "No, make e gentle",
+    "roastConfirm": "Roast me",
+    "roastLimit": "Roast no dey touch betting or loan matter.",
+    "straight": "Straight-talk"
+  },
+  "triage": {
+    "banish": "Pursue am",
+    "keep": "Keep · e no be leak",
+    "notSure": "I no sure"
+  },
+  "village": {
+    "allLamps": "On all the lamps",
+    "ask": "Ask {twinName}",
+    "lanternFound": "Wetin lantern find",
+    "list": "See spirits as list",
+    "replay": "Replay the wake",
+    "toggle": "Wake the Village",
+    "tooltip": "{monthly}/month · {yearly}/year · e dey delay \"{goal}\" by {weeks} weeks"
+  }
+}
