@@ -1,8 +1,8 @@
 import { LOCALE_INFO, type Locale } from "./locales";
 
-/** An amount in integer minor units of its own ISO 4217 currency. */
+/** An amount in integer minor units of its own ISO 4217 currency (the domain `Money` shape; bigint allowed for big sums). */
 export interface MoneyLike {
-  minor: bigint;
+  amountMinor: number | bigint;
   currency: string;
 }
 
@@ -40,8 +40,12 @@ function formatter(locale: Locale, opts: Intl.NumberFormatOptions): DecimalForma
 }
 
 export function formatMoney(money: MoneyLike, locale: Locale, options: MoneyFormatOptions = {}): string {
+  if (typeof money.amountMinor === "number" && !Number.isSafeInteger(money.amountMinor)) {
+    throw new RangeError("amountMinor must be a safe integer");
+  }
+  const minor = BigInt(money.amountMinor);
   const digits = currencyDigits(money.currency);
-  const fullUnits = digits === 0 || money.minor % 10n ** BigInt(digits) === 0n;
+  const fullUnits = digits === 0 || minor % 10n ** BigInt(digits) === 0n;
   const minDigits = options.trimZeroMinor === true && fullUnits ? 0 : digits;
   const fmt = formatter(locale, {
     style: "currency",
@@ -52,7 +56,7 @@ export function formatMoney(money: MoneyLike, locale: Locale, options: MoneyForm
     signDisplay: options.signed === true ? "exceptZero" : "auto",
     notation: options.compact === true ? "compact" : "standard",
   });
-  return fmt(minorToDecimalString(money.minor, digits));
+  return fmt(minorToDecimalString(minor, digits));
 }
 
 /** Formats a ratio in basis points (1 bp = 0.01%) as a percentage string. */

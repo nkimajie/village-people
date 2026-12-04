@@ -11,4 +11,7 @@
 
 ## Decisions made during build
 
-_(none yet)_
+- `src/domain/schemas.ts` holds primitives, enumerations and ingestion records (§4.1–§4.5), and `src/domain/schemas.app.ts` holds the rest (§4.6–§4.13). One file would be over the 400-line limit in structure.md. Schemas keep the BUILD.md names, and `types.ts` derives every type with `z.infer`.
+- `z.string().datetime()` from BUILD.md is written `z.iso.datetime()` because the first form is deprecated in zod 4.6 and lint fails on deprecated APIs.
+- `fingerprint()` is async because it uses Web Crypto `subtle.digest`, which exists in the worker, the browser and Node 22. Parsing already runs async in the worker.
+- `formatMoney` takes the domain `Money` shape (`amountMinor: number`, a safe integer) and also accepts `bigint` for sums that may exceed 2^53.
