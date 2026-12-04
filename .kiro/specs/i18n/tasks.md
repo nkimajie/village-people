@@ -17,6 +17,6 @@
      - `_meta.json` keys all exist
 - [x] 5. Add `tests/unit/i18n/messages.test.ts`, which mirrors the script with fixtures that fail.
 - [x] 6. Add the ESLint rule `no-literal-jsx-text` (local plugin in `eslint/rules/no-literal-jsx-text.js`) with its tests. Allowed: whitespace, punctuation-only strings and `aria-hidden` decorative glyph nodes.
-- [ ] 7. Add the locale switch server action plus client state sync. Changing the locale updates Dexie `settings.locale` and refreshes the route.
+- [x] 7. Add the locale switch server action plus client state sync. Changing the locale updates Dexie `settings.locale` and refreshes the route.
 - [ ] 8. Write `tests/e2e/locale-switch.spec.ts` (Part 2 §9.5 #15).
 - [ ] 9. Add the scripts `scripts/new-locale.ts <code>`, which copies `en.json` with every value marked `needsNativeReview` (this proves extensibility), and `scripts/list-native-review.ts`, which prints the review list grouped by locale.
