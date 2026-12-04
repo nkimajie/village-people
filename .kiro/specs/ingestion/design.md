@@ -20,3 +20,8 @@
 - The P-MONEY monotonicity property bounds amounts to 10^8 minor units, so 10^8 × rate (< 10^4) × 10^3 (exponent gap) stays below 2^53. Overflow throws by design and has its own unit test.
 - Dexie version blocks are data (`SCHEMA_VERSIONS` in `src/db/migrations.ts`) that the `VillageDb` constructor replays, so the migration tests and the class share one source. A fresh database stamps `meta.appSchema` in `on("populate")`, because `upgrade` only runs when an older database is opened.
 - The i18n spec created an early `settings` + `meta` version 1. It was never deployed, so ingestion task 4 replaced it with the full 23-table version 1 and did not add a version 2.
+- Layouts are grouped into `src/specimen/layouts/nigeria.ts` (9), `europe.ts` (6) and `index.ts` (`lantern-mfb` plus the lookup), not one file each. The 16 definitions are small data records, and one file per bank would duplicate the cell helpers.
+- `@pdf-lib/fontkit` 1.1.1 crashes while subsetting Noto Sans (`TTFSubset.encode`: `stream` is undefined), so specimen PDFs embed the full font (`subset: false`). That is about 370 KB per PDF and 5.2 MB for all 39 fixtures. Output stays byte-deterministic.
+- `lantern-mfb-encrypted.pdf` cannot be reproduced byte for byte because AES-256 uses a random IV. The stable test asserts that it exists and declares `/Encrypt`, and ingestion task 10 proves the password flow on it.
+- Added `lantern-mfb-30-pages.pdf` (780 rows), `lantern-mfb-utf16.csv` and `lantern-mfb-serials.xlsx` for the perf test (task 25), the decode test (task 8) and the Excel serial test (task 9).
+- Renderers take font bytes and a deflate function as arguments, so `src/specimen` never reads the filesystem and runs unchanged in the scripts, tests and MCP server.

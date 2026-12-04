@@ -62,6 +62,7 @@ Spec: ingestion · Task: 5 · Status: TODO
 | Fact | Source | Result |
 |---|---|---|
 | Hook v1 JSON field names | BUILD.md §4.1 template used as written | Not verified against the Kiro Hook UI (no UI access in this session). Recheck `.kiro/hooks/*.json` against a hook the IDE writes. |
+| `@cantoo/pdf-lib` encrypt API (BUILD.md [verify]) | node_modules/@cantoo/pdf-lib/cjs/api/PDFDocument.d.ts | Confirmed: `pdfDoc.encrypt({ userPassword, ownerPassword, permissions })`, default cipher AES-256 |
 | Autopilot is on | Session context | Not observable from the agent. The builder must confirm Settings → Agent → Autopilot. |
 
 ## UI checks

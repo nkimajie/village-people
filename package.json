@@ -23,7 +23,8 @@
     "prepare": "git config core.hooksPath .githooks || true",
     "verify": "npm run -s typecheck && npm run -s lint && npm run -s check:stubs && npm run -s check:i18n && npm run -s check:copy && vitest run",
     "mcp:build": "tsc -p mcp/village-oracle/tsconfig.json",
-    "prebuild": "node scripts/build-sw.mjs"
+    "prebuild": "node scripts/build-sw.mjs",
+    "specimens": "tsx scripts/make-specimens.ts"
   },
   "dependencies": {
     "@ai-sdk/amazon-bedrock": "5.0.153",

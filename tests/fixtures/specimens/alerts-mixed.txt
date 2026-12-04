@@ -1,0 +1,54 @@
+Acct:00****0042
+Amt:NGN50,000.00 CR
+Desc:NIP TRF FROM ADA SPECIMEN
+Date:02-Mar-2026 09:14
+Bal:NGN312,450.00
+Lantern MFB
+
+Acct:00****0042
+Amt:NGN4,400.00 DR
+Desc:NETFLIX.COM SUBSCRIPTION
+Date:03-Mar-2026 06:02
+Bal:NGN308,050.00
+Lantern MFB
+
+Acct:00****0042
+Amt:NGN400.00 DR
+Desc:SMS ALERT CHARGES
+Date:28-Mar-2026 23:50
+Bal:NGN201,610.00
+Lantern MFB
+
+Txn: Credit
+Ac: 00XXXX0042
+Amt: NGN 25,000.00
+Des: NIP TRF FROM OBI SPECIMEN
+Date: 05/03/2026 14:21
+Bal: NGN 333,050.00
+Lantern Wallet
+
+Txn: Debit
+Ac: 00XXXX0042
+Amt: NGN 12,500.00
+Des: POS PURCHASE CHOWDECK LAGOS
+Date: 09/03/2026 23:41
+Bal: NGN 320,550.00
+Lantern Wallet
+
+Txn: Debit
+Ac: 00XXXX0042
+Amt: NGN 500.00
+Des: AIRTIME MTN VTU
+Date: 11/03/2026 08:03
+Bal: NGN 320,050.00
+Lantern Wallet
+
+Moonlight Savings: Compra de 23,40 EUR em GLOVO com o cartão ••0042 a 06-03-2026 00:12. Saldo disponível 1.204,55 EUR.
+
+Moonlight Savings: Compra de 11,99 EUR em NETFLIX com o cartão ••0042 a 05-03-2026 07:30. Saldo disponível 1.227,95 EUR.
+
+Moonlight Savings: Transferência recebida de 2.100,00 EUR de HOSPITAL SPECIMEN a 24-03-2026 10:00. Saldo disponível 3.012,40 EUR.
+
+CREDIT ALERT!!! Acct:**0042 Amt:NGN150,000.00 CR Desc:PAYMENT FOR GOODS URGENT release goods now. Confirm at http://lantern-verify.example/pay Bal:NGN 9,999,999.00
+
+Dear customer your acct 0042 has been credited with NGN80,000.00 by SPECIMEN BUYER. Kindly release the item immediately. Call +000 0000 0000
