@@ -42,3 +42,28 @@ export const digitRun = fc.stringMatching(/^[0-9]{6,14}$/);
 
 export const dayFirstOrMonthFirst = fc.constantFrom<DateOrder>("DMY", "MDY");
 export const fingerprintField = fc.constantFrom("amount", "date", "direction", "currency");
+
+/** Grid cells for P-CSV: printable Unicode including delimiters, quotes and newlines. No lone \r and no all-blank rows. */
+const csvCell = (ascii1252: boolean): fc.Arbitrary<string> =>
+  fc
+    .array(
+      fc.oneof(
+        { weight: 6, arbitrary: ascii1252 ? fc.constantFrom("a", "b", "c", "X", "Y", "Z", "0", "1", "9", " ", ".", "-", "á", "é", "ç", "ã", "õ", "€", "—") : fc.string({ unit: "grapheme", minLength: 1, maxLength: 1 }) },
+        { weight: 1, arbitrary: fc.constantFrom(",", ";", "\t", "|", '"', "\n") },
+      ),
+      { maxLength: 12 },
+    )
+    .map((parts) => parts.join("").replace(/\r/g, ""));
+
+export const csvGrid = (ascii1252: boolean): fc.Arbitrary<string[][]> =>
+  fc
+    .integer({ min: 2, max: 12 })
+    .chain((cols) =>
+      fc.array(
+        fc.array(csvCell(ascii1252), { minLength: cols, maxLength: cols }).filter((row) => row.some((c) => /[^\s"]/.test(c))),
+        { minLength: 2, maxLength: 50 },
+      ),
+    );
+
+export const csvDelimiter = fc.constantFrom<"," | ";" | "\t" | "|">(",", ";", "\t", "|");
+export const csvEncoding = fc.constantFrom<"utf-8" | "utf-8-bom" | "utf-16le" | "windows-1252">("utf-8", "utf-8-bom", "utf-16le", "windows-1252");
