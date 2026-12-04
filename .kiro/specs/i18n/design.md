@@ -16,3 +16,5 @@
 - Per-currency spirit lines are objects: `spirits.kobo-termites.line.{NGN,default}` and `spirits.bush-baby.line.{NGN,EUR,default}`. Every other spirit `line` is a string.
 - Action message keys use the BanishKind. The "send monthly" pledge of the Currency Vampire (`corridor-hint` with `batch: true`) uses `actions.corridor-hint-batch`. Reminder presets share `actions.reminder` per spirit, because each spirit has one preset. The Odds Whisperer support link is `spirits.odds-whisperer.helpline`, since it is not a BanishKind.
 - Roast lines exist for every spirit except `odds-whisperer` and `bunk-shaker`.
+- i18n task 7 needs Dexie `settings.locale` before the ingestion spec creates the full schema. `src/db/db.ts` therefore starts with the `settings` and `meta` tables in version 1, and ingestion task 4 adds the other tables to the same version-1 block. Nothing has shipped yet, so no migration is needed.
+- The language switch keeps the cookie as the source of truth for rendering. When IndexedDB is blocked, the Dexie write fails with a console warning and the switch still completes.
