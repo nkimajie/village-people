@@ -14,8 +14,8 @@
      - `renderCsv.ts`, `renderXlsx.ts`, `renderPdf.ts`, `renderSms.ts`
      `scripts/make-specimens.ts` writes every variant in Part 2 §9.4. Add `tests/unit/specimen/stable.test.ts`.
 - [x] 6. The worker and its RPC: `parse.worker.ts`, `client.ts`, progress events, and the `worker_crash` handling.
-- [ ] 7. `sniff.ts` with its tests.
-- [ ] 8. CSV: `csv/decode.ts`, `csv/readCsv.ts`, with tests and property P-CSV.
+- [x] 7. `sniff.ts` with its tests.
+- [x] 8. CSV: `csv/decode.ts`, `csv/readCsv.ts`, with tests and property P-CSV.
 - [ ] 9. Excel and HTML-as-xls: `excel/readWorkbook.ts` (date serials, HTML tables), with tests.
 - [ ] 10. PDF part 1: `loadPdf.ts` (worker src, cMaps, standard fonts, `onPassword` → the `needPassword` message) and `textItems.ts` (filtering). Tests cover the encrypted specimen.
 - [ ] 11. PDF part 2: `lines.ts`, `columns.ts`, `headerFooter.ts`. Properties P-PDF and P-CHROME.
