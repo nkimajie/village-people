@@ -7,7 +7,7 @@
      - the provider in the root layout
      - `<html lang>`
      Tests: cookie → locale; an unknown cookie falls back to `en`.
-- [ ] 2. `src/i18n/format.ts`: `formatMoney`, `formatDate`, `formatTime`, `formatPercent`, `formatRelativeMonth`. Unit tests in all three locales (`€1,234.56` vs `1234,56 €`, `₦` placement).
+- [x] 2. `src/i18n/format.ts`: `formatMoney`, `formatDate`, `formatTime`, `formatPercent`, `formatRelativeMonth`. Unit tests in all three locales (`€1,234.56` vs `1234,56 €`, `₦` placement).
 - [ ] 3. Create the three message files with the full copy deck of Part 1 §8, and the Pidgin and pt-PT lines given there. Write pt-PT translations following the pt-PT style guide. Every key that Part 1 flags, every Yoruba/Hausa/Igbo phrase, all Pidgin and all pt-PT get `needsNativeReview` in `_meta.json`.
 - [ ] 4. Complete `scripts/check-i18n.ts`:
      - key parity
