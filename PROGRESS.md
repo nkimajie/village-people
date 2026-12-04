@@ -9,7 +9,7 @@ Spec: i18n · Task: 4 · Status: TODO
 ## Specs
 | # | Spec | Tasks done / total | Status |
 |---|---|---|---|
-| 1 | north-star | 11/14 | DOING (tasks 9, 10 TODO; 14 BLOCKED) |
+| 1 | north-star | 13/14 | BLOCKED (task 14: first deploy) |
 | 2 | i18n | 3/9 | DOING |
 | 3 | ingestion | 0/25 | TODO |
 | 4 | spirits-fx | 0/16 | TODO |
