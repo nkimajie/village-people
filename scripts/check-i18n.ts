@@ -134,8 +134,12 @@ export function auditMessages(input: AuditInput): Issue[] {
     }
   }
 
-  for (const k of Object.keys(input.meta)) {
+  for (const [k, v] of Object.entries(input.meta)) {
     if (!enKeys.has(k)) issues.push({ rule: "meta", key: k, detail: "_meta key does not exist in en.json" });
+    const entry = v as { needsNativeReview?: unknown; note?: unknown } | null;
+    if (entry === null || typeof entry !== "object" || typeof entry.needsNativeReview !== "boolean" || typeof entry.note !== "string") {
+      issues.push({ rule: "meta", key: k, detail: "_meta entry needs { needsNativeReview: boolean, note: string }" });
+    }
   }
   return issues;
 }

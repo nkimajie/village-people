@@ -65,4 +65,20 @@ describe("check-i18n", () => {
     const issues = auditMessages({ ...base, meta: { nope: { needsNativeReview: true, note: "x" } } });
     expect(issues.some((i) => i.rule === "meta")).toBe(true);
   });
+
+  it("flags malformed _meta entries", () => {
+    const issues = auditMessages({ ...base, meta: { a: { needsNativeReview: "yes" } } });
+    expect(issues.some((i) => i.rule === "meta" && i.detail.includes("needsNativeReview"))).toBe(true);
+  });
+
+  it("accepts well-formed _meta entries", () => {
+    expect(auditMessages({ ...base, meta: { a: { needsNativeReview: true, note: "tone" } } })).toEqual([]);
+  });
+
+  it("compares slots inside select branches", () => {
+    const en = { a: "{tone, select, roast {Ha {amount}} other {Hi {amount}}}" };
+    const bad = { a: "{tone, select, roast {Ha {total}} other {Hi {total}}}" };
+    const issues = auditMessages({ en, pcm: en, "pt-PT": bad, meta: {} });
+    expect(issues.some((i) => i.rule === "slots")).toBe(true);
+  });
 });
