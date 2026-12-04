@@ -60,6 +60,11 @@ Spec: i18n · Task: - · Status: DONE
 | Hook v1 JSON field names | BUILD.md §4.1 template used as written | Not verified against the Kiro Hook UI (no UI access in this session). Recheck `.kiro/hooks/*.json` against a hook the IDE writes. |
 | Autopilot is on | Session context | Not observable from the agent. The builder must confirm Settings → Agent → Autopilot. |
 
+## UI checks
+- 2026-12-03 (chrome-devtools MCP, 412×915, dev server): `/` renders cleanly with no overflow, readable contrast and a visible focus outline on the language select. The console was clean after a fix.
+- Bug found and fixed: `compiler.define` received `JSON.stringify(false)`, the string "false", which is truthy, so dev tried to register `/sw.js` and logged a 404 and a warning. `next.config.ts` now uses the build phase and real booleans, with a regression test in `tests/unit/config/next-config.test.ts`.
+- Not yet checkable: `/village?demo=1`, `/calm`, `/offering`, `/design` and `/tales/demo` do not exist until village-ui, calm-view-dashboard and tales-and-sharing. The perf trace waits for `/village`.
+
 ## Decisions made during build
 - Spec files were generated mechanically from BUILD.md Part 4 §3 (requirements, design notes, tasks) by splitting each spec section. Requirement bullets became `### Requirement N` headings.
 - Hooks with two entries (secret-sentry, haunt-the-readme) use suffixed names (`-pre`/`-post`, `-create`/`-delete`).

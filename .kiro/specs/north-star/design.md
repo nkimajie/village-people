@@ -24,3 +24,4 @@
 - The service worker source lives in `scripts/sw.template.js`; `prebuild` writes `public/sw.js` with the git sha (git-ignored), and `dev` deletes it so development never runs a stale worker. The precache loop is sequential and cancels the body of every non-OK response: unread 404 bodies held HTTP connections and stalled `install` once the per-host pool filled.
 - Error and 404 copy moved into the message files in i18n task 3 (`404.*`, `err.*`).
 - The worker template is `scripts/sw.template.js`, outside `src/`, because the shipped worker is a public asset (`public/sw.js`) and not page code. Its only network calls are same-origin shell precaches. Registration is gated by the build constant `__VP_PRODUCTION__` from `compiler.define`, so client code never reads `process.env`.
+- `next.config.ts` exports a phase function. `NODE_ENV` is not yet set when `next dev` loads the config, and `compiler.define` takes real booleans (a JSON string "false" is truthy).
